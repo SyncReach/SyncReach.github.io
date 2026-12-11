@@ -16,6 +16,9 @@ layout: layouts/base.njk
 </header>
 
 <article class="article">
+  <aside class="post-disclaimer" role="note" style="border:1px solid var(--border-default);border-left:3px solid var(--brand-red);background:var(--surface-default);border-radius:var(--radius-sm);padding:14px 18px;margin:0 0 28px;font-size:14px;line-height:1.6;color:var(--text-muted);">
+    <strong style="color:var(--text-strong);">Disclaimer:</strong> This article is provided for informational purposes only and is not legal advice. Some articles refer to United States laws or markets for general context. As of December 2026, SyncReach Solutions Inc. serves businesses in Canada only and does not seek an active foothold in the United States.
+  </aside>
   {% if cover %}<img class="cover" src="{{ cover }}" alt="{{ title }}">{% endif %}
   {{ content | safe }}
   <hr>
@@ -25,7 +28,7 @@ layout: layouts/base.njk
 <!-- CTA -->
 <section class="sec sec--tight" style="text-align:center;">
   <span class="eyebrow" style="justify-content:center;">Work with SyncReach</span>
-  <h2 style="font-family:var(--font-sans);font-weight:700;font-size:clamp(24px,3vw,32px);letter-spacing:-.02em;color:var(--text-strong);margin:16px 0 10px;">Let&rsquo;s build a growth system that fits your firm.</h2>
-  <p style="color:var(--text-muted);max-width:520px;margin:0 auto 22px;">A free consultation on your firm&rsquo;s growth — no commitment.</p>
+  <h2 style="font-family:var(--font-sans);font-weight:700;font-size:clamp(24px,3vw,32px);letter-spacing:-.02em;color:var(--text-strong);margin:16px 0 10px;">Let&rsquo;s build a growth system that fits your business.</h2>
+  <p style="color:var(--text-muted);max-width:520px;margin:0 auto 22px;">A free consultation for Canadian businesses. No commitment.</p>
   <a class="btn btn--primary" href="/contact">Book a free consultation</a>
 </section>

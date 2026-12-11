@@ -1,22 +1,57 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-CA">
 <head>
-<!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-PW9V9Z63');</script>
+<!-- Google Tag Manager: loads only after cookie consent (see /assets/site.js) -->
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',functionality_storage:'granted',security_storage:'granted',wait_for_update:500});
+window.srLoadGTM=function(){if(window.__srGTM)return;window.__srGTM=1;
+gtag('consent','update',{analytics_storage:'granted'});
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-PW9V9Z63');};
+try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM();}catch(e){}
+</script>
 <!-- End Google Tag Manager -->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SyncReach — Digital Growth Systems for Law Firms</title>
-<meta name="description" content="From professional websites and client-intake automation to marketing and branding, SyncReach helps attorneys build a stronger online presence, attract more qualified clients, and improve their operations.">
+<title>SyncReach | Websites, Marketing &amp; Automation for Canadian Businesses</title>
+<meta name="description" content="SyncReach is a Canadian team that designs, builds, maintains and markets websites, and automates the work behind them, for small and medium-sized businesses across Canada.">
+<link rel="canonical" href="https://www.syncreach.io/">
+<script type="application/ld+json">
+{
+"@context": "https://schema.org",
+"@graph": [
+{
+"@type": "Organization",
+"@id": "https://www.syncreach.io/#organization",
+"name": "SyncReach Solutions Inc.",
+"alternateName": "SyncReach",
+"url": "https://www.syncreach.io/",
+"logo": "https://www.syncreach.io/favicon.svg",
+"email": "admin@syncreach.io",
+"telephone": "+1-289-270-1009",
+"foundingDate": "2024",
+"address": {"@type": "PostalAddress", "addressLocality": "Vaughan", "addressRegion": "ON", "addressCountry": "CA"},
+"areaServed": {"@type": "Country", "name": "Canada"},
+"knowsAbout": ["Website design and development", "Website maintenance and hosting", "Search engine optimization", "AI search visibility", "Email and SMS marketing", "Social media marketing", "Business process automation", "Branding", "CASL", "PIPEDA", "Quebec Law 25", "AODA", "WCAG"],
+"founder": [{"@id": "https://www.syncreach.io/about#shadan-boroumand"}, {"@id": "https://www.syncreach.io/about#behrad-boroumand"}]
+},
+{
+"@type": "WebSite",
+"@id": "https://www.syncreach.io/#website",
+"url": "https://www.syncreach.io/",
+"name": "SyncReach",
+"inLanguage": "en-CA",
+"publisher": {"@id": "https://www.syncreach.io/#organization"}
+}
+]
+}
+</script>
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <!-- Social / Open Graph -->
 <meta property="og:type" content="website">
-<meta property="og:title" content="SyncReach — Digital Growth Systems for Law Firms">
-<meta property="og:description" content="Your growth, simplified with technology and AI. Websites, intake automation, marketing, and branding for modern law firms.">
+<meta property="og:title" content="SyncReach | The digital team Canadian businesses grow with">
+<meta property="og:description" content="Websites, website care, search and AI visibility, marketing and automation for Canadian SMEs. Billed in CAD, built around Canadian law.">
+<meta property="og:locale" content="en_CA">
 <meta property="og:image" content="og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -162,6 +197,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .svc__tile svg{width:21px;height:21px;}
   .svc__t{font-weight:600;font-size:17px;color:var(--text-strong);line-height:1.2;}
   .svc__d{font-size:13.5px;color:var(--text-muted);line-height:1.55;flex:1;}
+  .svc__from{font-family:var(--font-mono);font-size:12px;font-weight:600;color:var(--text-accent);letter-spacing:0.03em;}
   .svc__list{display:flex;flex-wrap:wrap;gap:5px;margin-top:2px;}
   .svc__chip{font-family:var(--font-mono);font-size:10.5px;letter-spacing:0.02em;color:var(--text-subtle);background:var(--surface-sunken);border:1px solid var(--border-soft);border-radius:var(--radius-xs);padding:3px 7px;}
 
@@ -203,9 +239,24 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .foot__links a{font-size:13px;color:var(--text-muted);}
   .foot__links a:hover{color:var(--text-accent);}
 
+  /* why stats */
+  .stats3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px;}
+  .stat3{border-top:3px solid var(--brand-red);background:var(--surface-canvas);border-left:1px solid var(--border-default);border-right:1px solid var(--border-default);border-bottom:1px solid var(--border-default);border-radius:var(--radius-sm);padding:20px 22px;}
+  .stat3__n{font-family:var(--font-sans);font-weight:700;font-size:38px;letter-spacing:-0.02em;color:var(--text-strong);line-height:1;}
+  .stat3__t{font-size:14.5px;color:var(--text-default);margin-top:10px;line-height:1.5;}
+  .stat3__s{font-family:var(--font-mono);font-size:11px;letter-spacing:0.04em;color:var(--text-faint);margin-top:10px;}
+  /* canada-first */
+  .cf{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px;}
+  .cf__c{background:var(--surface-default);border:1px solid var(--border-default);border-radius:var(--radius-sm);padding:22px;}
+  .cf__k{font-family:var(--font-mono);font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:var(--text-accent);}
+  .cf__t{font-weight:600;font-size:17px;color:var(--text-strong);margin-top:8px;line-height:1.25;}
+  .cf__d{font-size:14px;color:var(--text-muted);margin-top:8px;line-height:1.55;}
+  .cf__note{margin-top:22px;font-size:13.5px;color:var(--text-subtle);max-width:760px;}
+
   /* ===== responsive ===== */
   @media (max-width:980px){
     .svc-grid{grid-template-columns:repeat(2,1fr);}
+    .cf{grid-template-columns:repeat(2,1fr);}
   }
   @media (max-width:860px){
     .nav__links{display:none;}
@@ -214,11 +265,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .why__grid{grid-template-columns:1fr;gap:24px;}
     .gains{grid-template-columns:1fr;}
     .who{grid-template-columns:1fr;}
+    .stats3{grid-template-columns:1fr;}
     .founders{grid-template-columns:1fr;}
     .band{padding:36px 28px;}
   }
   @media (max-width:520px){
     .svc-grid{grid-template-columns:1fr;}
+    .cf{grid-template-columns:1fr;}
     .nav__right .btn--ghost{display:none;}
     .founder{flex-direction:column;text-align:center;align-items:center;}
   }
@@ -260,10 +313,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
-<!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PW9V9Z63"
-height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Manager"></iframe></noscript>
-<!-- End Google Tag Manager (noscript) -->
 
 <!-- ============ NAV ============ -->
 <nav class="nav">
@@ -287,11 +336,11 @@ height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Ma
 <header class="hC">
   <svg class="hC__pat" aria-hidden="true"><defs><pattern id="hcgrid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M.5 44V.5H44" fill="none" stroke="currentColor" stroke-width="1"/></pattern></defs><rect width="100%" height="100%" fill="url(#hcgrid)"/><g id="hcsq" fill="currentColor"></g></svg>
   <div class="hC__in">
-    <div class="hC__top"><span class="eyebrow">Digital growth for law firms</span><span class="hC__rule"></span><span style="font-family:var(--font-mono);font-size:11.5px;letter-spacing:.11em;text-transform:uppercase;color:var(--text-faint)">Est. 2024 · North America</span></div>
-    <h1 class="hC__t"><span class="w" style="animation-delay:0.100s">Helping</span> <span class="w" style="animation-delay:0.155s">law</span> <span class="w" style="animation-delay:0.210s">firms</span> <span class="w" style="animation-delay:0.265s"><em>grow</em></span> <span class="w" style="animation-delay:0.320s">through</span> <span class="w" style="animation-delay:0.375s">smart</span> <span class="w" style="animation-delay:0.430s">digital</span> <span class="w" style="animation-delay:0.485s">systems.</span></h1>
+    <div class="hC__top"><span class="eyebrow">Canadian digital team for SMEs</span><span class="hC__rule"></span><span style="font-family:var(--font-mono);font-size:11.5px;letter-spacing:.11em;text-transform:uppercase;color:var(--text-faint)">Est. 2024 · Ontario, Canada</span></div>
+    <h1 class="hC__t"><span class="w" style="animation-delay:0.100s">The</span> <span class="w" style="animation-delay:0.155s">digital</span> <span class="w" style="animation-delay:0.210s">team</span> <span class="w" style="animation-delay:0.265s">Canadian</span> <span class="w" style="animation-delay:0.320s">businesses</span> <span class="w" style="animation-delay:0.375s"><em>grow</em></span> <span class="w" style="animation-delay:0.430s">with.</span></h1>
     <div class="hC__bot">
       <div>
-        <p class="hC__p">From professional websites and client-intake automation to marketing and branding, we help attorneys build a stronger online presence, attract more qualified clients, and improve their operations.</p>
+        <p class="hC__p">SyncReach designs, builds, maintains and markets websites, and automates the busywork behind them, for small and medium-sized businesses across Canada. One accountable team instead of five vendors.</p>
         <p class="hC__tag">Your growth. Simplified with technology and AI.</p>
       </div>
       <div class="hC__side">
@@ -300,12 +349,12 @@ height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Ma
           <a class="btn btn--secondary" href="#system">See how it works</a>
         </div>
         <div class="hC__trust">
-          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13A4 4 0 0 1 16 11"/></svg>Founded by siblings · 10+ years combined experience</span>
-          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Six published design studies you can judge</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13A4 4 0 0 1 16 11"/></svg>Canadian corporation · Billing in CAD · Canadian clients only</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Built around CASL, PIPEDA, Quebec Law 25 and AODA</span>
         </div>
       </div>
     </div>
-    <div class="mq"><div class="mq__t"><span class="mq__i"><i></i>Websites</span><span class="mq__i"><i></i>Client Intake</span><span class="mq__i"><i></i>Email &amp; SMS</span><span class="mq__i"><i></i>SEO &amp; Content</span><span class="mq__i"><i></i>Social Media</span><span class="mq__i"><i></i>Branding</span><span class="mq__i"><i></i>Automation</span><span class="mq__i"><i></i>Design Studies</span><span class="mq__i"><i></i>Websites</span><span class="mq__i"><i></i>Client Intake</span><span class="mq__i"><i></i>Email &amp; SMS</span><span class="mq__i"><i></i>SEO &amp; Content</span><span class="mq__i"><i></i>Social Media</span><span class="mq__i"><i></i>Branding</span><span class="mq__i"><i></i>Automation</span><span class="mq__i"><i></i>Design Studies</span></div></div>
+    <div class="mq"><div class="mq__t"><span class="mq__i"><i></i>Websites</span><span class="mq__i"><i></i>E-commerce</span><span class="mq__i"><i></i>Website Care</span><span class="mq__i"><i></i>SEO &amp; AI Search</span><span class="mq__i"><i></i>Google Business Profile</span><span class="mq__i"><i></i>Email &amp; SMS</span><span class="mq__i"><i></i>Social Media</span><span class="mq__i"><i></i>Automation &amp; AI</span><span class="mq__i"><i></i>Branding</span><span class="mq__i"><i></i>English &amp; French</span><span class="mq__i"><i></i>Websites</span><span class="mq__i"><i></i>E-commerce</span><span class="mq__i"><i></i>Website Care</span><span class="mq__i"><i></i>SEO &amp; AI Search</span><span class="mq__i"><i></i>Google Business Profile</span><span class="mq__i"><i></i>Email &amp; SMS</span><span class="mq__i"><i></i>Social Media</span><span class="mq__i"><i></i>Automation &amp; AI</span><span class="mq__i"><i></i>Branding</span><span class="mq__i"><i></i>English &amp; French</span></div></div>
   </div>
 </header>
 
@@ -313,18 +362,23 @@ height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Ma
 <section class="why" id="why">
   <div class="why__in">
     <div class="sec__head">
-      <span class="eyebrow">Why we created SyncReach</span>
-      <h2 class="sec__title">Most firms don't have a system — just scattered effort.</h2>
-      <p class="sec__sub">Especially new attorneys and growing firms relying on referrals, outdated websites, or inconsistent advertising — with no clear strategy to turn attention into paying clients.</p>
+      <span class="eyebrow">Why SyncReach</span>
+      <h2 class="sec__title">Canadian businesses are online. Most are not getting the full return.</h2>
+      <p class="sec__sub">Nearly every small business in Canada has a website or a social profile. Far fewer have those tools connected, maintained and working together, and the owner rarely has the hours to fix it.</p>
+    </div>
+    <div class="stats3">
+      <div class="stat3"><div class="stat3__n">10%</div><div class="stat3__t">of small businesses that use digital tools have fully integrated them across their operations.</div><div class="stat3__s">CFIB, Digital Transformation report, 2025</div></div>
+      <div class="stat3"><div class="stat3__n">66%</div><div class="stat3__t">of small businesses using digital channels say lack of time is their biggest challenge.</div><div class="stat3__s">CFIB, Your Voice survey, Sept. 2025</div></div>
+      <div class="stat3"><div class="stat3__n">33%</div><div class="stat3__t">are exploring AI but have not put it to work yet. Only 21% have adopted it.</div><div class="stat3__s">CFIB, Your Voice survey, Aug. 2026</div></div>
     </div>
     <div class="why__grid">
       <div class="why__col why__col--prob">
         <h3><span data-globe-dot></span>The problem</h3>
-        <p>Disconnected marketing rarely produces consistent results. Firms see inconsistent inquiries, low-quality leads, and manual intake that slows everything down. Even when traffic arrives, weak follow-up and a thin digital presence lead to missed opportunities and lost clients.</p>
+        <p>A website from one freelancer, social posts from another, an email tool nobody configured, and no one watching security updates. Disconnected effort produces inconsistent inquiries, slow follow-up and sites that quietly fall behind on speed, search and compliance.</p>
       </div>
       <div class="why__col why__col--sol">
         <h3>Our approach</h3>
-        <p>SyncReach was built to close that gap. Instead of isolated services, we design complete law-firm growth systems that integrate your website, marketing, intake, and client follow-up into a single organized structure — with your firm in full control of it.</p>
+        <p>SyncReach works as your outsourced digital team. We build the website, keep it maintained and secure, get it found in search and AI answers, run the marketing, and connect it all with automation, so your website, marketing and follow-up work as one system that you own.</p>
       </div>
     </div>
   </div>
@@ -336,7 +390,7 @@ height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Ma
     <div class="process__head">
       <span class="eyebrow">How an engagement runs</span>
       <h2 class="sec__title">From discovery to done.</h2>
-      <p class="sec__sub">Every SyncReach engagement follows the same disciplined path — so you always know what's happening and what's next.</p>
+      <p class="sec__sub">Every SyncReach engagement follows the same disciplined path, so you always know what is happening and what comes next.</p>
     </div>
     <div class="flow" id="flow"></div>
     <div class="process__cap">
@@ -352,17 +406,17 @@ height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Ma
 <!-- ============ GAINS ============ -->
 <section class="sec" id="gains">
   <div class="sec__head">
-    <span class="eyebrow">What your firm gains</span>
+    <span class="eyebrow">What your business gains</span>
     <h2 class="sec__title">Not just digital tools — measurable outcomes.</h2>
-    <p class="sec__sub">Our focus is on the business results that directly impact your growth and client acquisition.</p>
+    <p class="sec__sub">Our focus is on the business results that directly drive your growth and customer acquisition.</p>
   </div>
   <ul class="gains">
-    <li class="gain"><span class="gain__ic" data-check></span><span class="gain__t">More consistent and qualified client inquiries</span></li>
-    <li class="gain"><span class="gain__ic" data-check></span><span class="gain__t">Faster response time to new leads and consultations</span></li>
+    <li class="gain"><span class="gain__ic" data-check></span><span class="gain__t">More consistent, qualified inquiries from customers in your market</span></li>
+    <li class="gain"><span class="gain__ic" data-check></span><span class="gain__t">Faster response to every lead, call and booking request</span></li>
     <li class="gain"><span class="gain__ic" data-check></span><span class="gain__t">Reduced administrative workload through automation</span></li>
-    <li class="gain"><span class="gain__ic" data-check></span><span class="gain__t">Higher conversion from website visitors to clients</span></li>
-    <li class="gain"><span class="gain__ic" data-check></span><span class="gain__t">Stronger online authority in your practice area</span></li>
-    <li class="gain"><span class="gain__ic" data-check></span><span class="gain__t">A fully structured, automated intake &amp; follow-up system</span></li>
+    <li class="gain"><span class="gain__ic" data-check></span><span class="gain__t">Higher conversion from website visitors to paying customers</span></li>
+    <li class="gain"><span class="gain__ic" data-check></span><span class="gain__t">Visibility in Google, Google Maps and AI-generated answers</span></li>
+    <li class="gain"><span class="gain__ic" data-check></span><span class="gain__t">A website that stays secure, current and compliant after launch</span></li>
   </ul>
 </section>
 
@@ -371,57 +425,61 @@ height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Ma
   <div class="services__in">
     <div class="sec__head">
       <span class="eyebrow">What SyncReach offers</span>
-      <h2 class="sec__title">Tailored digital solutions for attorneys.</h2>
-      <p class="sec__sub">Everything a modern firm needs to grow efficiently and stand out in a competitive market — under one roof.</p>
+      <h2 class="sec__title">One team for your whole digital presence.</h2>
+      <p class="sec__sub">Hire us for one service or for all of them. Everything is designed to connect, and every engagement is scoped in writing and priced in Canadian dollars. <a href="/services">See all services</a>.</p>
     </div>
     <div class="svc-grid">
       <div class="svc">
         <span class="svc__tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></span>
-        <span class="svc__t">Website Design &amp; Development</span>
-        <span class="svc__d">Modern, high-performing websites built to earn trust, improve visibility, and convert visitors into clients.</span>
-        <div class="svc__list"><span class="svc__chip">SEO</span><span class="svc__chip">Intake forms</span><span class="svc__chip">Scheduling</span><span class="svc__chip">Mobile-first</span></div>
+        <span class="svc__t">Websites &amp; E-commerce</span>
+        <span class="svc__d">Fast, mobile-first websites and online stores that earn trust and turn visitors into customers.</span>
+        <span class="svc__from">From $399 CAD</span>
+        <div class="svc__list"><span class="svc__chip">WordPress</span><span class="svc__chip">Shopify</span><span class="svc__chip">Bookings</span><span class="svc__chip">Mobile-first</span></div>
+      </div>
+      <div class="svc">
+        <span class="svc__tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>
+        <span class="svc__t">Website Care &amp; Security</span>
+        <span class="svc__d">Managed hosting, updates, backups, uptime and security monitoring, with Canadian hosting available.</span>
+        <div class="svc__list"><span class="svc__chip">Updates</span><span class="svc__chip">Backups</span><span class="svc__chip">Monitoring</span><span class="svc__chip">Support</span></div>
+      </div>
+      <div class="svc">
+        <span class="svc__tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.35-4.35"/></svg></span>
+        <span class="svc__t">SEO, Local &amp; AI Search</span>
+        <span class="svc__d">Get found on Google, Google Maps and in AI answers from ChatGPT, Gemini and Perplexity.</span>
+        <span class="svc__from">From $209 CAD/mo</span>
+        <div class="svc__list"><span class="svc__chip">Local SEO</span><span class="svc__chip">Google Business</span><span class="svc__chip">AEO</span><span class="svc__chip">Reporting</span></div>
       </div>
       <div class="svc">
         <span class="svc__tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg></span>
-        <span class="svc__t">Email Marketing</span>
-        <span class="svc__d">Nurture leads and stay connected with clients through strategic, automated email campaigns.</span>
-        <div class="svc__list"><span class="svc__chip">Automated flows</span><span class="svc__chip">Templates</span><span class="svc__chip">A/B testing</span><span class="svc__chip">Newsletters</span></div>
-      </div>
-      <div class="svc">
-        <span class="svc__tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>
-        <span class="svc__t">SMS Marketing</span>
-        <span class="svc__d">Reach prospects and clients instantly with automated reminders, follow-ups, and promotions.</span>
-        <div class="svc__list"><span class="svc__chip">Follow-ups</span><span class="svc__chip">Reminders</span><span class="svc__chip">Nurture</span><span class="svc__chip">Reporting</span></div>
+        <span class="svc__t">Email &amp; SMS Marketing</span>
+        <span class="svc__d">Newsletters, reminders and follow-up sequences, set up with CASL-compliant consent.</span>
+        <div class="svc__list"><span class="svc__chip">Newsletters</span><span class="svc__chip">Reminders</span><span class="svc__chip">CASL</span><span class="svc__chip">Automation</span></div>
       </div>
       <div class="svc">
         <span class="svc__tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg></span>
-        <span class="svc__t">Social Media Marketing</span>
-        <span class="svc__d">Build credibility, increase visibility, and establish authority with professionally managed content.</span>
-        <div class="svc__list"><span class="svc__chip">Strategy</span><span class="svc__chip">Calendar</span><span class="svc__chip">Design</span><span class="svc__chip">LinkedIn</span></div>
-      </div>
-      <div class="svc">
-        <span class="svc__tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h4"/></svg></span>
-        <span class="svc__t">Blog &amp; Content Writing</span>
-        <span class="svc__d">SEO-focused content that lifts rankings, answers client questions, and positions you as an expert.</span>
-        <div class="svc__list"><span class="svc__chip">SEO blogs</span><span class="svc__chip">Practice-area</span><span class="svc__chip">Keywords</span><span class="svc__chip">Human-reviewed</span></div>
+        <span class="svc__t">Social Media &amp; Content</span>
+        <span class="svc__d">Platform-ready content and articles that build credibility and feed your search visibility.</span>
+        <span class="svc__from">From $209 CAD/mo</span>
+        <div class="svc__list"><span class="svc__chip">Reels</span><span class="svc__chip">LinkedIn</span><span class="svc__chip">Blog</span><span class="svc__chip">Calendar</span></div>
       </div>
       <div class="svc">
         <span class="svc__tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M9 2v6M15 2v6M12 8a5 5 0 0 0-5 5v3h10v-3a5 5 0 0 0-5-5zM12 16v6"/></svg></span>
-        <span class="svc__t">Automation &amp; Client Intake</span>
-        <span class="svc__d">Streamline your workflow with automated forms, scheduling, lead tracking, and follow-up.</span>
-        <div class="svc__list"><span class="svc__chip">Intake forms</span><span class="svc__chip">CRM</span><span class="svc__chip">Workflows</span><span class="svc__chip">Docs</span></div>
+        <span class="svc__t">Automation, CRM &amp; AI</span>
+        <span class="svc__d">Online forms, booking, CRM and practical AI assistants that take hours of admin off your week.</span>
+        <span class="svc__from">From $299 CAD</span>
+        <div class="svc__list"><span class="svc__chip">Workflows</span><span class="svc__chip">CRM</span><span class="svc__chip">AI assistants</span><span class="svc__chip">Integrations</span></div>
       </div>
       <div class="svc">
         <span class="svc__tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m12 19 7-7a4 4 0 0 0-5.66-5.66l-7 7a6 6 0 0 0 8.49 8.49"/><circle cx="7.5" cy="14.5" r="1"/></svg></span>
         <span class="svc__t">Branding &amp; Design</span>
-        <span class="svc__d">A professional, memorable brand that builds trust and credibility across every touchpoint.</span>
-        <div class="svc__list"><span class="svc__chip">Logo</span><span class="svc__chip">Identity</span><span class="svc__chip">Stationery</span><span class="svc__chip">Guidelines</span></div>
+        <span class="svc__d">A professional identity applied consistently across your website, social, signage and print.</span>
+        <div class="svc__list"><span class="svc__chip">Logo</span><span class="svc__chip">Identity</span><span class="svc__chip">Templates</span><span class="svc__chip">Guidelines</span></div>
       </div>
       <div class="svc">
-        <span class="svc__tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-2.82 1.17V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 7 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 3.5 14H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 5 8a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 10 3.5V3a2 2 0 0 1 4 0v.09A1.65 1.65 0 0 0 17 5l.06-.06a2 2 0 1 1 2.83 2.83L19.83 8A1.65 1.65 0 0 0 20.5 10H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/><circle cx="12" cy="12" r="3"/></svg></span>
-        <span class="svc__t">Custom Project Solutions</span>
-        <span class="svc__d">Something unique? We build custom, project-based solutions around your firm's specific goals.</span>
-        <div class="svc__list"><span class="svc__chip">Custom dev</span><span class="svc__chip">Automations</span><span class="svc__chip">Integrations</span><span class="svc__chip">Consulting</span></div>
+        <span class="svc__tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span>
+        <span class="svc__t">Compliance-Ready Digital</span>
+        <span class="svc__d">Accessibility, privacy, consent and French-language readiness built into the work, not bolted on.</span>
+        <div class="svc__list"><span class="svc__chip">AODA / WCAG</span><span class="svc__chip">Law 25</span><span class="svc__chip">PIPEDA</span><span class="svc__chip">Bilingual</span></div>
       </div>
     </div>
   </div>
@@ -432,18 +490,36 @@ height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Ma
   <span class="dark__motif" data-globe></span>
   <div class="dark__in">
     <div class="dark__head">
-      <span class="eyebrow">Built for modern law firms</span>
-      <h2 class="dark__t">Designed to help you scale — predictably.</h2>
-      <p class="dark__p">SyncReach is built for firms that want to grow in a scalable way, especially in competitive North American markets.</p>
+      <span class="eyebrow">Who we serve</span>
+      <h2 class="dark__t">Built for Canadian small and medium-sized businesses.</h2>
+      <p class="dark__p">Small and medium-sized businesses make up more than 99% of employer businesses in Canada. We work with owner-led companies and growing teams in every province and territory, and we work only with businesses based in Canada.</p>
     </div>
     <ul class="who">
-      <li class="who__item"><span class="who__ic" data-arrow></span><span class="who__t">New attorneys building their first consistent client base</span></li>
-      <li class="who__item"><span class="who__ic" data-arrow></span><span class="who__t">Small to mid-size firms ready to scale beyond referrals</span></li>
-      <li class="who__item"><span class="who__ic" data-arrow></span><span class="who__t">Solo practitioners who want predictable, automated lead generation</span></li>
-      <li class="who__item"><span class="who__ic" data-arrow></span><span class="who__t">Firms upgrading from outdated websites and manual intake</span></li>
+      <li class="who__item"><span class="who__ic" data-arrow></span><span class="who__t">Professional services: law, accounting, consulting, real estate and insurance</span></li>
+      <li class="who__item"><span class="who__ic" data-arrow></span><span class="who__t">Clinics and wellness: dental, physio, chiropractic, med-spa and fitness</span></li>
+      <li class="who__item"><span class="who__ic" data-arrow></span><span class="who__t">Trades and home services: contractors, HVAC, landscaping and renovation</span></li>
+      <li class="who__item"><span class="who__ic" data-arrow></span><span class="who__t">Retail, e-commerce and Canadian-made brands selling coast to coast</span></li>
+      <li class="who__item"><span class="who__ic" data-arrow></span><span class="who__t">Restaurants, hospitality, tourism and local services</span></li>
+      <li class="who__item"><span class="who__ic" data-arrow></span><span class="who__t">Manufacturers, distributors and B2B firms building their domestic pipeline</span></li>
     </ul>
-    <p class="dark__note">If your firm still relies mainly on referrals or inconsistent marketing, you're leaving significant growth on the table.</p>
+    <p class="dark__note">If your website is outdated, your marketing is inconsistent, or you are spending evenings on admin a system could handle, we should talk.</p>
   </div>
+</section>
+
+<!-- ============ CANADA FIRST ============ -->
+<section class="sec" id="canada">
+  <div class="sec__head">
+    <span class="eyebrow">Canada-first by design</span>
+    <h2 class="sec__title">A Canadian company, working under Canadian rules.</h2>
+    <p class="sec__sub">SyncReach Solutions Inc. is incorporated in Ontario and serves clients in Canada exclusively. That focus shapes how we price, build and protect your work.</p>
+  </div>
+  <div class="cf">
+    <div class="cf__c"><div class="cf__k">Billing</div><div class="cf__t">Canadian dollars, Canadian taxes</div><div class="cf__d">Every proposal and invoice is in CAD, with GST/HST (and QST where applicable) shown separately. No exchange-rate surprises.</div></div>
+    <div class="cf__c"><div class="cf__k">Compliance</div><div class="cf__t">Built around Canadian law</div><div class="cf__d">Forms, email and SMS set up for CASL. Privacy notices and consent for PIPEDA and Quebec&rsquo;s Law 25. Accessibility work aligned to AODA and WCAG.</div></div>
+    <div class="cf__c"><div class="cf__k">Data</div><div class="cf__t">Canadian hosting options</div><div class="cf__d">Where your data lives matters to your customers. We can host your website and choose tools with Canadian data residency when you need it.</div></div>
+    <div class="cf__c"><div class="cf__k">Language</div><div class="cf__t">English and French ready</div><div class="cf__d">Bilingual site structures and professionally translated French content for businesses serving Quebec and francophone communities.</div></div>
+  </div>
+  <p class="cf__note">SyncReach is a digital services company, not a law firm. We build compliance-ready systems, but we do not provide legal advice. Your own legal advisor should confirm your obligations.</p>
 </section>
 
 <!-- ============ ABOUT ============ -->
@@ -451,7 +527,7 @@ height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Ma
   <div class="sec__head">
     <span class="eyebrow">About us</span>
     <h2 class="sec__title">Founded by siblings who build growth systems.</h2>
-    <p class="sec__sub">With over 10 years of combined experience helping businesses scale through technology, marketing, and process optimization — SyncReach pairs business shrewdness with real technical depth.</p>
+    <p class="sec__sub">With over 10 years of combined experience helping businesses scale through technology, marketing and process optimization, SyncReach pairs business development with real technical depth. You work directly with the founders.</p>
   </div>
   <div class="founders">
     <div class="founder">
@@ -460,7 +536,7 @@ height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Ma
       <div>
         <div class="founder__name">Shadan Boroumand</div>
         <div class="founder__role">Co-Founder</div>
-        <div class="founder__bio">Combines business development and negotiation with hands-on systems work to help firms turn attention into clients.</div>
+        <div class="founder__bio">Leads client partnerships and strategy, combining business development with hands-on project delivery to turn attention into customers.</div>
       </div>
     </div>
     <div class="founder">
@@ -469,7 +545,7 @@ height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Ma
       <div>
         <div class="founder__name">Behrad Boroumand</div>
         <div class="founder__role">Co-Founder</div>
-        <div class="founder__bio">Leads integrations and automation — wiring websites, intake, and follow-up into one system firms control.</div>
+        <div class="founder__bio">Leads websites, integrations and automation, wiring your site, marketing and follow-up into one system you control.</div>
       </div>
     </div>
   </div>
@@ -481,7 +557,7 @@ height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Ma
     <span class="band__motif" data-globe></span>
     <div>
       <h3 class="band__t">See how we think, before you commission anything.</h3>
-      <p class="band__s">Our <a href="/design-studies/">design studies</a> take a firm in the legal industry, work the brief through to a finished, functioning site, and leave the reasoning on the table.</p>
+      <p class="band__s">Our <a href="/design-studies/">design studies</a> take a real-world brief, work it through to a finished, functioning site, and leave the reasoning on the table.</p>
     </div>
     <div class="band__r"><a class="btn btn--light" href="/design-studies/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>View design studies</a></div>
   </div>
@@ -492,10 +568,10 @@ height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Ma
   <div class="band">
     <span class="band__motif" data-globe></span>
     <div>
-      <h3 class="band__t">Let's discuss your vision and build a system that fits.</h3>
-      <p class="band__s">A free consultation on your firm's growth — no commitment.</p>
+      <h3 class="band__t">Let's build the digital system your business needs.</h3>
+      <p class="band__s">A free consultation for Canadian businesses. No commitment.</p>
     </div>
-    <div class="band__r"><a class="btn btn--light" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Book a free consultation</a></div>
+    <div class="band__r"><a class="btn btn--light" href="/contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Book a free consultation</a></div>
   </div>
 </section>
 
@@ -508,9 +584,9 @@ height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Ma
     <span class="brand__name"><b>SYNC</b><span>REACH</span></span>
   </a>
   <div class="foot__links">
-    <a href="/">Home</a><a href="/services">Services</a><a href="/pricing">Pricing</a><a href="/blog">Blog</a><a href="/about">About</a><a href="/contact">Contact</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/security">Security</a><a href="/accessibility">Accessibility</a><a href="mailto:admin@syncreach.io">admin@syncreach.io</a><a href="tel:+12892701009">+1 (289) 270-1009</a>
+    <a href="/">Home</a><a href="/services">Services</a><a href="/pricing">Pricing</a><a href="/blog">Blog</a><a href="/about">About</a><a href="/contact">Contact</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/security">Security</a><a href="/accessibility">Accessibility</a><a href="#" data-cookie-settings>Cookie settings</a><a href="mailto:admin@syncreach.io">admin@syncreach.io</a><a href="tel:+12892701009">+1 (289) 270-1009</a>
   </div>
-  <span class="foot__c">© 2026 SyncReach Solutions Inc.</span>
+  <span class="foot__c">© 2026 SyncReach Solutions Inc. · Ontario, Canada · Serving Canadian businesses only</span>
 </footer>
 
 <script>
@@ -530,10 +606,10 @@ height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Ma
     {label:'Discovery', desc:"Map your workflows, your tools, and the busywork eating the week."},
     {label:'Inventory', desc:"Catalog every system, integration point, and data source you run on."},
     {label:'Planning', desc:"Design the automations and the rules they follow — reviewed with you."},
-    {label:'Execution', desc:"Build it and wire it into your existing stack. No rip-and-replace."},
-    {label:'Evaluation', desc:"Test against real matters and tune until every run is reliable."},
+    {label:'Execution', desc:"Build it and wire it into your existing tools. No rip-and-replace."},
+    {label:'Evaluation', desc:"Test with real customers and real workflows, and tune until it is reliable."},
     {label:'Launch', desc:"Go live with your team, with guardrails and approvals in place."},
-    {label:'Monitoring', desc:"Watch every run, measure the hours saved, and keep refining."}
+    {label:'Care', desc:"Maintain, monitor and report: updates, security, results and hours saved."}
   ];
   var flow = document.getElementById('flow');
   STAGES.forEach(function(s,i){

@@ -11,14 +11,16 @@
   fill('[data-check]', CHECK);
   fill('[data-arrow]', ARROW);
 
-  /* ---- Cookie consent banner ----
+  /* ---- Cookie consent banner (PIPEDA / Quebec Law 25) ----
      Stores choice in localStorage ('sr-cookie-consent' = 'accepted' | 'declined').
-     Shows once until a choice is made. Wire your analytics to load only when accepted:
-       if (localStorage.getItem('sr-cookie-consent') === 'accepted') { loadAnalytics(); }
+     Google Tag Manager is NOT loaded until the visitor accepts: the loader in each
+     page <head> defines window.srLoadGTM() and only runs it when consent is stored.
+     Any element with [data-cookie-settings] reopens the banner so a choice can be changed.
   */
   (function(){
     var KEY = 'sr-cookie-consent';
-    try { if (localStorage.getItem(KEY)) return; } catch(e){ return; }
+    var stored = null;
+    try { stored = localStorage.getItem(KEY); } catch(e){ return; }
 
     var CSS = ''
       + '.sr-cookie{position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:680px;margin:0 auto;'
@@ -53,7 +55,8 @@
     bar.setAttribute('role', 'dialog');
     bar.setAttribute('aria-label', 'Cookie notice');
     bar.innerHTML = ''
-      + '<div class="sr-cookie__txt"><b>We use cookies.</b> We use cookies to run this site and understand how it&rsquo;s used. '
+      + '<div class="sr-cookie__txt"><b>Optional analytics cookies.</b> We would like to use analytics cookies (Google Tag Manager) to understand how this site is used. '
+      + 'They stay off unless you accept, and you can change your choice anytime under &ldquo;Cookie settings&rdquo; in the footer. '
       + 'See our <a href="/privacy">Privacy Policy</a>.</div>'
       + '<div class="sr-cookie__btns">'
       + '<button type="button" class="sr-cookie__b sr-cookie__b--no" data-cc="declined">Decline</button>'
@@ -61,17 +64,30 @@
       + '</div>';
 
     function mount(){
+      if (bar.parentNode) return;
       document.body.appendChild(bar);
       requestAnimationFrame(function(){ requestAnimationFrame(function(){ bar.classList.add('in'); }); });
     }
-    if (document.body) mount(); else document.addEventListener('DOMContentLoaded', mount);
+    function ready(fn){ if (document.body) fn(); else document.addEventListener('DOMContentLoaded', fn); }
+    if (!stored) ready(mount);
 
     bar.addEventListener('click', function(e){
       var b = e.target.closest('[data-cc]');
       if (!b) return;
-      try { localStorage.setItem(KEY, b.getAttribute('data-cc')); } catch(err){}
+      var choice = b.getAttribute('data-cc');
+      var prev = null;
+      try { prev = localStorage.getItem(KEY); localStorage.setItem(KEY, choice); } catch(err){}
       bar.classList.remove('in');
-      setTimeout(function(){ bar.remove(); }, 420);
+      setTimeout(function(){ if (bar.parentNode) bar.parentNode.removeChild(bar); }, 420);
+      if (choice === 'accepted' && typeof window.srLoadGTM === 'function') window.srLoadGTM();
+      // Withdrawing consent after tags have loaded: reload so no tracking scripts keep running.
+      if (choice === 'declined' && (prev === 'accepted' || window.__srGTM)) setTimeout(function(){ location.reload(); }, 450);
+    });
+
+    ready(function(){
+      document.querySelectorAll('[data-cookie-settings]').forEach(function(el){
+        el.addEventListener('click', function(e){ e.preventDefault(); mount(); });
+      });
     });
   })();
 })();
