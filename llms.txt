@@ -1,27 +1,27 @@
 # SyncReach Solutions
 
-> SyncReach Solutions Inc. builds digital growth systems for law firms in North America, combining website design, client intake automation, marketing, branding, content, and custom technology solutions.
+> SyncReach Solutions Inc. is a Canadian digital services company, incorporated in Ontario, that designs, builds, maintains and markets websites, and automates the work behind them, for small and medium-sized businesses across Canada. SyncReach serves clients established in Canada only and bills in Canadian dollars (CAD).
 
-SyncReach helps attorneys and law firms turn their online presence, lead capture, client follow-up, and internal workflows into one connected growth system. The company serves new attorneys, solo practitioners, and small to mid-size firms that want more qualified inquiries, faster lead response, and more efficient intake operations.
+SyncReach works as an outsourced digital team for Canadian SMEs: professional services firms, clinics, trades and home services, retail and e-commerce, hospitality, real estate, manufacturers and B2B companies. Services are delivered with Canadian requirements built in, including CASL for email and SMS, PIPEDA and Quebec's Law 25 for privacy, AODA and WCAG for accessibility, and English/French readiness for businesses serving Quebec.
 
 ## Core Pages
 
-- [Home](https://www.syncreach.io/): Overview of SyncReach's law firm growth systems, positioning, services, founders, and consultation CTA.
-- [Services](https://www.syncreach.io/services): Full service list, including website design and development, email marketing, SMS marketing, social media marketing, blog and content writing, automation and client intake, branding and design, and custom project solutions.
-- [Pricing](https://www.syncreach.io/pricing): Interactive calculator for estimating website, marketing, automation, and branding costs by service and add-on.
-- [About](https://www.syncreach.io/about): Company story, founder information, principles, and the law-firm growth-system approach.
-- [Contact](https://www.syncreach.io/contact): Consultation request form, email, phone, service area, and response expectations.
+- [Home](https://www.syncreach.io/): Overview of SyncReach, who it serves in Canada, services, the Canada-first approach, founders, and consultation CTA.
+- [Services](https://www.syncreach.io/services): Eight services: websites and e-commerce; website care, hosting and security; SEO, local search and AI visibility; email and SMS marketing; social media and content; automation, CRM and practical AI; branding and design; compliance-ready digital and bilingual websites.
+- [Pricing](https://www.syncreach.io/pricing): Interactive estimate calculator in Canadian dollars, before applicable GST/HST, QST or PST.
+- [About](https://www.syncreach.io/about): Company story, founders, principles, and the Canada-only focus.
+- [Contact](https://www.syncreach.io/contact): Free consultation request for businesses based in Canada.
 
 ## Services
 
-- Website design and development for law firms.
-- Client intake automation, scheduling, CRM workflows, and follow-up systems.
-- Email marketing and lead nurture sequences.
-- SMS marketing for reminders, confirmations, and follow-ups.
-- Social media marketing and authority-building content.
-- SEO-focused blog and content writing for legal audiences.
-- Branding and design for law firms.
-- Custom technology, integration, automation, and consulting projects.
+- Website design and development, including WordPress, Shopify and custom builds.
+- Website care: managed hosting (Canadian hosting available), updates, backups, uptime and security monitoring.
+- SEO, local SEO, Google Business Profile optimization, and answer engine optimization (AEO) for AI assistants.
+- CASL-compliant email marketing and SMS reminders and follow-up.
+- Social media content and SEO-focused articles.
+- Workflow automation, online booking, CRM integration and practical AI assistants.
+- Branding and visual identity.
+- Accessibility reviews (WCAG, AODA), privacy and cookie-consent setup (PIPEDA, Law 25), and bilingual English/French websites.
 
 ## Company Information
 
@@ -29,12 +29,15 @@ SyncReach helps attorneys and law firms turn their online presence, lead capture
 - Website: https://www.syncreach.io/
 - Email: admin@syncreach.io
 - Phone: +1 (289) 270-1009
-- Area served: North America
-- Audience: Attorneys, solo practitioners, new law firms, and small to mid-size law firms.
+- Based in: Vaughan, Ontario, Canada
+- Area served: Canada only (all provinces and territories)
+- Currency: Canadian dollars (CAD)
+- Audience: Small and medium-sized businesses and other organizations established in Canada.
 - Founders: Shadan Boroumand and Behrad Boroumand.
 
 ## Legal and Policy Pages
 
-- [Privacy Policy](https://www.syncreach.io/privacy): Privacy and personal information handling practices.
-- [Terms of Service](https://www.syncreach.io/terms): Terms governing website use and SyncReach services.
+- [Privacy Policy](https://www.syncreach.io/privacy): PIPEDA, Quebec Law 25 and provincial privacy practices.
+- [Terms of Service](https://www.syncreach.io/terms): Canada-only service area, business-clients-only, CAD billing, Ontario governing law.
+- [Accessibility](https://www.syncreach.io/accessibility): Accessibility statement and Canadian regulatory context.
 - [Sitemap](https://www.syncreach.io/sitemap.xml): XML sitemap for indexable public pages.
