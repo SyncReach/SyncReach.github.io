@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pilote heating concept</title>
+<meta name="claude:search" content="A concept website for Pilote, a fictional bilingual heating company in Ottawa. A visitor whose furnace has quit turns a large thermostat dial to their room temperature, sees how urgent it is and what a visit costs, works through five safe checks, compares repair prices and books. The whole page switches between English and French. Cobalt blue, white and flame orange with winter night photography.">
+<meta name="description" content="Concept study by SyncReach: a bilingual website for a fictional Ottawa heating company, built for the night the furnace quits.">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/svg+xml" href="logos/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..850&display=swap">
+<style>
+/* English lives in the HTML. The French for each element is in its data-fr attribute, and the script swaps them. */
+:root{color-scheme:light;--blue:#1733d6;--ink:#0d1233;--hot:#ff5a1f;--ice:#a9c4ff;--line:#c9d0ea}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip;font-variant-numeric:tabular-nums}
+.in{max-width:1240px;margin:auto;padding-inline:max(5vw,18px)}
+section{padding-block:clamp(56px,7vw,100px)}
+h1,h2{font-weight:850;font-stretch:118%;letter-spacing:-.03em;line-height:1.02;margin:0;text-wrap:balance}
+h2{font-size:clamp(31px,4.200vw,50px);max-width:20ch}
+h3{font-size:21px;font-weight:750;line-height:1.25;margin:0}
+p{margin:0;max-width:60ch}.lead{font-size:19px;margin-top:16px}
+a{color:inherit;text-underline-offset:3px}img{max-width:100%;display:block}
+button,input,select{font:inherit}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:10px 24px;border:0;border-radius:99px;background:var(--hot);color:var(--ink);font-weight:750;text-decoration:none;cursor:pointer}
+.btn:hover{background:#ff7a48}.btn.alt{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}.btn.alt:hover{background:#ffffff22}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.ph{margin:0;border-radius:20px;overflow:hidden;background:var(--blue)}.ph img{width:100%;height:100%;object-fit:cover}
+.eg{font-size:14px;margin-top:20px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.skip{position:absolute;left:-999px;top:0;background:#fff;color:var(--ink);padding:12px;z-index:9}.skip:focus{left:12px}
+.gas{background:var(--hot);padding-block:12px;font-size:16px}.gas p{max-width:none}
+.gas a{font-weight:750;white-space:nowrap}
+.top{position:sticky;top:0;z-index:5;background:var(--blue);color:#fff}
+.top .in{display:flex;align-items:center;gap:24px;min-height:78px}
+.top img{height:50px;width:auto}.logo{margin-right:auto}
+.top nav{display:flex;gap:24px}.top nav a{text-decoration:none;font-weight:600;padding-block:12px}.top nav a:hover{text-decoration:underline}
+.lang{display:flex;border-radius:99px;box-shadow:inset 0 0 0 2px #fff}
+.lang button{min-height:44px;padding:6px 16px;border:0;border-radius:99px;background:transparent;color:#fff;font-weight:700;cursor:pointer}
+.lang button[aria-pressed=true]{background:#fff;color:var(--blue)}
+@media(max-width:960px){.top nav{display:none}}@media(max-width:480px){.top img{height:42px}.top .in{gap:10px}.lang button{padding-inline:12px;font-size:15px}}
+#start{background:var(--blue);color:#fff;padding-block:clamp(30px,4vw,60px) clamp(48px,6vw,84px)}
+.hero{display:grid;grid-template-columns:minmax(0,1.100fr) minmax(0,1fr);gap:36px 72px;align-items:center}
+h1{font-size:clamp(42px,6.200vw,80px)}
+.hero .lead{max-width:40ch}
+.ver{margin-top:30px;padding-top:24px;border-top:2px solid var(--ice);min-height:236px}
+.ver h2{font-size:clamp(24px,2.600vw,32px);max-width:none;letter-spacing:-.02em}
+.ver p{margin-top:10px}.ver b{font-weight:750}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.dial{max-width:470px;margin:auto;width:100%;text-align:center}
+.dial svg{display:block;width:100%;height:auto;touch-action:none;cursor:grab;user-select:none}
+.dial label{display:block;font-weight:650}
+.set{display:grid;grid-template-columns:52px 1fr 52px;gap:14px;align-items:center;margin-top:10px}
+.set button{height:52px;border:0;border-radius:50%;background:#fff;color:var(--blue);font-size:28px;font-weight:700;line-height:1;cursor:pointer}
+.set input{width:100%;height:44px;accent-color:var(--hot);cursor:pointer}
+@media(max-width:880px){.hero{grid-template-columns:minmax(0,1fr)}.dial{max-width:380px}.ver{min-height:0}}
+</style>
+<a class="skip" href="#main" data-fr="Aller au contenu">Skip to the page</a>
+<header class="top"><div class="in">
+  <a class="logo" href="#main"><img id="logo" src="logos/pilote-en-reversed.svg" alt="Pilote Heating, Ottawa" width="172" height="50"></a>
+  <nav aria-label="Main"><a href="#checks" data-fr="À vérifier">Check first</a><a href="#prices" data-fr="Prix">Prices</a><a href="#who" data-fr="Qui vient">Who comes</a><a href="#book" data-fr="Réserver">Book</a></nav>
+  <div class="lang" role="group" aria-label="Language / Langue"><button type="button" data-l="en" aria-pressed="true" lang="en">English</button><button type="button" data-l="fr" aria-pressed="false" lang="fr">Français</button></div>
+</div></header>
+<div class="gas"><div class="in"><p data-fr="&lt;b&gt;Odeur de gaz, ou alarme de monoxyde de carbone?&lt;/b&gt; Faites sortir tout le monde maintenant. Une fois dehors, composez le &lt;a href='tel:911'&gt;911&lt;/a&gt;. Pour une fuite de gaz, vous pouvez aussi appeler Enbridge Gas au &lt;a href='tel:18667635427'&gt;1-866-763-5427&lt;/a&gt;, jour et nuit."><b>Smell gas, or a carbon monoxide alarm sounding?</b> Get everyone out now. Once you're outside, call <a href="tel:911">911</a>. For a gas leak you can also call Enbridge Gas at <a href="tel:18667635427">1-866-763-5427</a>, day or night.</p></div></div>
+
+<main id="main">
+<section id="start"><div class="in hero">
+  <div>
+    <h1 data-fr="Plus de chauffage? Commencez ici.">No heat? Start here.</h1>
+    <p class="lead" data-fr="Tournez le cadran à la température de votre maison. On vous dira si ça peut attendre à demain, et combien ça coûte.">Turn the dial to the temperature in your house. We'll tell you if it can wait until morning, and what it costs.</p>
+    <div class="ver" role="status"><h2 id="vh"></h2><p id="vp"></p><p id="vc"></p>
+      <div class="acts"><a class="btn" href="#book" data-fr="Réserver une visite">Book a visit</a><a class="btn alt" href="#checks" data-fr="Cinq vérifications d'abord">Try five checks first</a></div></div>
+  </div>
+  <div class="dial">
+    <svg id="dial" viewBox="0 0 400 372" aria-hidden="true"></svg>
+    <label for="temp" data-fr="Température dans la maison">Temperature in the house</label>
+    <div class="set"><button type="button" id="less" aria-label="One degree colder">&minus;</button><input type="range" id="temp" min="4" max="22" value="13"><button type="button" id="more" aria-label="One degree warmer">+</button></div>
+  </div>
+</div></section>
+
+<style>
+.street{height:clamp(260px,44vw,640px);border-radius:0}.street img{object-position:62% 60%}
+#checks .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.350fr);gap:36px 72px;align-items:start}
+.step{background:var(--ink);color:#fff;border-radius:24px;padding:clamp(24px,3.500vw,46px)}
+.pips{display:flex;gap:10px;margin-bottom:26px}.pips svg{width:30px;height:38px}
+.step h3{font-size:clamp(25px,3vw,36px);font-weight:850;font-stretch:112%;letter-spacing:-.02em;line-height:1.1}
+.step p{font-size:19px;margin-top:14px;min-height:6.200em}
+.step .btn.alt:hover{background:#ffffff1f}
+#back{background:none;border:0;color:#fff;text-decoration:underline;min-height:44px;margin-top:12px;padding:0;cursor:pointer}
+@media(max-width:820px){ #checks .two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<figure class="ph street"><img src="images/01-night-street.jpg" width="1344" height="754" alt="A blue service van parked on a snowy street of brick houses at night, outside the one house with its lights on" data-fr-alt="Une fourgonnette bleue stationnée la nuit dans une rue enneigée, devant la seule maison éclairée"></figure>
+
+<section id="checks"><div class="in two">
+  <div><h2 data-fr="Cinq vérifications qui pourraient vous éviter une visite">Five checks that could save you the visit</h2>
+    <p class="lead" data-fr="Aucune ne demande d'outil. Si vous sentez une odeur de gaz ou si une alarme se déclenche, arrêtez et sortez.">None of them needs a tool. If you smell gas or an alarm goes off, stop and get out.</p></div>
+  <div class="step"><div class="pips" id="pips" aria-hidden="true"></div><div aria-live="polite"><h3 id="ch"></h3><p id="cp"></p></div>
+    <div class="acts" id="ca"></div><button type="button" id="back"></button></div>
+</div></section>
+
+<style>
+#prices{background:var(--blue);color:#fff}
+.vis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 40px;margin-top:40px}
+.vis div{border-top:3px solid #fff;padding-top:16px}
+.vis strong{display:block;font-size:clamp(40px,5.600vw,72px);font-weight:850;font-stretch:112%;letter-spacing:-.04em;line-height:1.05}
+.vis small{font-size:17px;font-weight:600;letter-spacing:0}
+.fix{display:grid;grid-template-columns:minmax(0,1.500fr) minmax(0,1fr);gap:40px 72px;margin-top:60px;align-items:center}
+.bars{list-style:none;margin:22px 0 0;padding:0}
+.bars li{display:grid;grid-template-columns:10em 1fr;gap:4px 20px;padding:11px 0;border-top:1px solid #6d82ee;align-items:center}
+.bars i{position:relative;display:block;height:46px}.bars i::before{content:"";position:absolute;left:var(--a);width:var(--w);top:28px;height:14px;border-radius:9px;background:var(--hot)}
+.bars i span{position:absolute;left:var(--a);top:0;font-style:normal;font-weight:700;font-size:16px;white-space:nowrap}
+.fix .ph{aspect-ratio:4/3}
+@media(max-width:820px){.fix{grid-template-columns:minmax(0,1fr)}.vis{grid-template-columns:minmax(0,1fr);gap:24px}.bars li{grid-template-columns:1fr}}
+</style>
+<section id="prices"><div class="in">
+  <h2 data-fr="Le prix, avant qu'on parte">The price, before we leave the shop</h2>
+  <p class="lead" data-fr="Tous les prix sont en dollars canadiens. La TVH de 13&nbsp;% est en sus. La visite comprend le diagnostic et la première heure de travail.">All prices are in Canadian dollars, plus 13% HST. A visit covers the diagnosis and the first hour of work.</p>
+  <div class="vis">
+    <div><strong>$129 <small>CAD</small></strong><p data-fr="Le jour, du lundi au vendredi, de 8&nbsp;h à 17&nbsp;h">Daytime, Monday to Friday, 8 to 5</p></div>
+    <div><strong>$169 <small>CAD</small></strong><p data-fr="Le soir jusqu'à 22&nbsp;h, et la fin de semaine">Evenings until 10, and weekends</p></div>
+    <div><strong>$249 <small>CAD</small></strong><p data-fr="La nuit, de 22&nbsp;h à 8&nbsp;h, tous les jours">Overnight, 10 pm to 8 am, any day</p></div>
+  </div>
+  <div class="fix">
+    <div><h3 data-fr="Réparations courantes, pièces et main-d'œuvre">Common repairs, parts and labour</h3><ul class="bars" id="bars"></ul>
+      <p style="margin-top:18px" data-fr="Si une réparation dépasse le tiers du prix d'une fournaise neuve, on vous le dit avant que vous payiez.">If a repair costs more than a third of a new furnace, we tell you before you pay for it.</p></div>
+    <figure class="ph"><img src="images/02-furnace.jpg" width="898" height="671" loading="lazy" alt="Gloved hands hold a flashlight and a screwdriver inside an open furnace with blue burner flames" data-fr-alt="Des mains gantées tiennent une lampe et un tournevis dans une fournaise ouverte aux flammes bleues"></figure>
+  </div>
+  <p class="eg" data-fr="Pilote est fictive&nbsp;: les prix, les délais et les numéros sont des exemples.">Pilote is fictional, so its prices, times and phone number are sample content.</p>
+</div></section>
+
+<style>
+.who{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.150fr);gap:40px 72px;align-items:center}
+.who .ph{aspect-ratio:4/3}
+.askus{margin:26px 0 0;padding:0;list-style:none}.askus li{padding:16px 0;border-top:2px solid var(--ink)}.askus p{margin-top:4px}
+.far{margin-top:clamp(56px,7vw,90px)}
+.far ul{list-style:none;padding:0;margin:26px 0 0}.far li{display:grid;grid-template-columns:8em 1fr;gap:16px;align-items:center;padding:7px 0}
+.far i{display:flex;align-items:center;justify-content:flex-end;width:var(--w);min-width:84px;height:40px;border-radius:99px;background:var(--blue);color:#fff;font-style:normal;font-weight:700;padding-inline:16px;white-space:nowrap}
+@media(max-width:820px){.who{grid-template-columns:minmax(0,1fr)}.far li{grid-template-columns:6.500em 1fr}}
+</style>
+<section id="who"><div class="in">
+  <div class="who">
+    <figure class="ph"><img src="images/03-doorstep.jpg" width="898" height="671" loading="lazy" alt="A technician in a blue parka pulls covers over his boots on a snowy porch before going in" data-fr-alt="Un technicien en parka bleu enfile des couvre-chaussures sur un perron enneigé avant d'entrer"></figure>
+    <div><h2 data-fr="Vérifiez qui vous laissez entrer">Check who you're letting in</h2>
+      <p class="lead" data-fr="En Ontario, seuls les entrepreneurs inscrits auprès de la TSSA et leurs techniciens certifiés peuvent réparer une fournaise au gaz. Demandez ces trois choses à toute entreprise, y compris la nôtre.">In Ontario, only TSSA-registered contractors and certified technicians may repair a gas furnace. Ask any company for these three things, including us.</p>
+      <ul class="askus">
+        <li><h3 data-fr="Son numéro d'inscription à la TSSA">Its TSSA registration number</h3><p data-fr="Le nôtre figure sur chaque facture et sur la fourgonnette.">Ours is on every invoice and on the van.</p></li>
+        <li><h3 data-fr="Son nom complet et son adresse">Its full business name and address</h3><p data-fr="Une case postale ne suffit pas.">A post office box isn't enough.</p></li>
+        <li><h3 data-fr="Le nom et le numéro de certificat du technicien">The technician's name and certificate number</h3><p data-fr="On vous les envoie par texto avant de partir.">We text you both before we set out.</p></li>
+      </ul>
+      <p style="margin-top:14px"><a href="https://www.tssa.org/fraud-prevention-month-trunk-slammer-campaign-resources" data-fr="Lire les conseils de la TSSA (en anglais)">Read the TSSA's advice for homeowners</a></p></div>
+  </div>
+  <div class="far"><h2 data-fr="La nuit, combien de temps pour arriver">How long we take to reach you at night</h2>
+    <p class="lead" data-fr="Temps de route habituel depuis notre garage de Vanier, sur des rues déneigées. Pendant une tempête, comptez le double.">Usual drive from our Vanier garage on cleared roads. In a storm, expect double.</p><ul id="far"></ul></div>
+</div></section>
+
+<style>
+#book{background:var(--ink);color:#fff}
+.bk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.200fr);gap:36px 72px;align-items:start}
+.call{font-size:clamp(30px,4vw,46px);font-weight:850;font-stretch:112%;letter-spacing:-.03em;display:inline-block;margin-top:22px;text-decoration-color:var(--hot)}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+form label{display:grid;gap:6px;font-weight:650;align-content:start}form input,form select{width:100%;min-height:52px;border:0;border-radius:12px;padding:8px 14px;font-size:17px;background:#fff;color:var(--ink)}
+form .btn{justify-self:start}#done{grid-column:1/-1;font-size:19px}
+@media(max-width:820px){.bk{grid-template-columns:minmax(0,1fr)}}@media(max-width:480px){form{grid-template-columns:minmax(0,1fr)}}
+footer{background:var(--blue);color:#fff;padding-block:48px 92px}
+footer .in{display:flex;flex-wrap:wrap;gap:24px 64px;justify-content:space-between;align-items:center}footer img{height:64px;width:auto}
+.pill{position:fixed;left:14px;bottom:14px;z-index:6;background:#fff;color:var(--ink);border-radius:99px;padding:9px 16px;font-size:14px;text-decoration:none;box-shadow:0 2px 10px #0005}
+</style>
+<section id="book"><div class="in bk">
+  <div><h2 data-fr="Dites-nous où il fait froid">Tell us where it's cold</h2>
+    <p class="lead" data-fr="On rappelle en dix minutes, dans la langue de votre choix. Si c'est urgent, le téléphone va plus vite.">We call back within ten minutes, in the language you choose. If it's urgent, the phone is faster.</p>
+    <a class="call" href="tel:+16135550142">613-555-0142</a></div>
+  <form id="f">
+    <label for="nm"><span data-fr="Votre nom">Your name</span><input id="nm" autocomplete="name" required></label>
+    <label for="ph"><span data-fr="Téléphone">Phone</span><input id="ph" type="tel" autocomplete="tel" required></label>
+    <label for="wh"><span data-fr="Quand venir">When to come</span><select id="wh"></select></label>
+    <label for="ln"><span data-fr="On vous rappelle en">Call me back in</span><select id="ln"><option value="en">English</option><option value="fr">Français</option></select></label>
+    <button class="btn" data-fr="Demander la visite">Request the visit</button>
+    <p id="done" role="status"></p>
+  </form>
+</div></section>
+</main>
+<footer><div class="in"><img id="flogo" src="logos/pilote-en-reversed.svg" alt="Pilote Heating, Ottawa" width="220" height="64">
+  <p data-fr="Pilote est une entreprise fictive, créée comme étude de concept par SyncReach. Les consignes de sécurité et les règles de la TSSA sont réelles. Le reste est fourni à titre d'exemple, et les photos ont été générées par IA.">Pilote is a fictional company, made as a SyncReach concept study. The safety steps and TSSA rules are real. The rest is illustrative, and the photographs are AI-generated.</p></div></footer>
+<a class="pill" href="https://www.syncreach.io/design-studies/" data-fr="Concept de &lt;b&gt;SyncReach&lt;/b&gt;">Concept by <b>SyncReach</b></a>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+let L='en', at=0;
+const T={
+en:{title:'Pilote heating concept',logo:'Pilote Heating, Ottawa',less:'One degree colder',more:'One degree warmer',
+ v:[['Tonight. Don\'t wait.','Below 12 degrees, pipes near outside walls are the worry. Open a tap to a slow trickle and keep cupboard doors under sinks open.','Overnight visit: <b>$249 CAD</b>. Evenings and weekends: <b>$169 CAD</b>.'],
+  ['Today, if you can','You have a few hours. Close the doors to rooms you aren\'t using, and never heat the house with an oven or a barbecue.','Evening or weekend visit: <b>$169 CAD</b>. Daytime: <b>$129 CAD</b>.'],
+  ['This can wait until morning','The house is holding its heat. Run the five checks, then book the cheaper daytime visit.','Daytime visit: <b>$129 CAD</b>, Monday to Friday.']],
+ c:[['Is the thermostat asking for heat?','Set it to Heat, then five degrees above the room. If the screen is blank, change the batteries. Give it five minutes.'],
+  ['Is the furnace switch on?','It looks like a light switch, on the furnace or on the wall close to it. It gets knocked off by accident more often than you\'d think.'],
+  ['Has the breaker tripped?','Find the one marked furnace. Turn it fully off, then on, once. If it trips again, leave it off and book a visit.'],
+  ['Can you see light through the filter?','Switch the furnace off and slide the filter out. If no light comes through, put in a new one, then switch the furnace back on.'],
+  ['Is the outside vent clear?','Look for the plastic pipes on an outside wall. Clear loose snow away by hand, gently. If they\'re iced over, leave them and call us.']],
+ yes:'The heat\'s back',no:'Still cold',back:'Back one step',
+ won:['Good. You owe us nothing.','Watch it for an hour. If it quits again, there\'s a reason, and a daytime visit will find it.'],again:'Start over',
+ lost:['Then it\'s our turn','You\'ve ruled out the easy ones, so we\'ll start past them. Tell us you did all five when we call.'],book:'Book a visit',
+ fix:['Flame sensor cleaned','Igniter','Pressure switch','Control board','Blower motor'],free:'Included in the visit',min:'min',
+ w:['As soon as possible','This evening','Tomorrow, daytime'],
+ done:(w,t)=>`On a real site, we'd be calling you back now: ${w.toLowerCase()}, house at ${t} degrees. This is a concept, so nothing was sent or saved.`},
+fr:{title:'Pilote, concept de chauffage',logo:'Pilote Chauffage, Ottawa',less:'Un degré de moins',more:'Un degré de plus',
+ v:[['Cette nuit. N\'attendez pas.','Sous 12 degrés, ce sont les tuyaux près des murs extérieurs qui inquiètent. Laissez couler un mince filet d\'eau et ouvrez les armoires sous les éviers.','Visite de nuit&nbsp;: <b>249&nbsp;$&nbsp;CA</b>. Soir et fin de semaine&nbsp;: <b>169&nbsp;$&nbsp;CA</b>.'],
+  ['Aujourd\'hui, si possible','Vous avez quelques heures. Fermez les portes des pièces inutilisées, et ne chauffez jamais la maison avec un four ou un barbecue.','Visite le soir ou la fin de semaine&nbsp;: <b>169&nbsp;$&nbsp;CA</b>. Le jour&nbsp;: <b>129&nbsp;$&nbsp;CA</b>.'],
+  ['Ça peut attendre à demain','La maison garde sa chaleur. Faites les cinq vérifications, puis réservez la visite de jour, moins chère.','Visite de jour&nbsp;: <b>129&nbsp;$&nbsp;CA</b>, du lundi au vendredi.']],
+ c:[['Le thermostat demande-t-il de la chaleur?','Mettez-le en mode chauffage, cinq degrés au-dessus de la pièce. Si l\'écran est vide, changez les piles. Attendez cinq minutes.'],
+  ['L\'interrupteur de la fournaise est-il allumé?','Il ressemble à un interrupteur de lumière, sur la fournaise ou sur le mur à côté. On l\'éteint par accident plus souvent qu\'on pense.'],
+  ['Le disjoncteur a-t-il sauté?','Trouvez celui de la fournaise. Mettez-le à OFF, puis à ON, une seule fois. S\'il saute encore, laissez-le à OFF et réservez une visite.'],
+  ['Voyez-vous la lumière à travers le filtre?','Éteignez la fournaise et retirez le filtre. Si la lumière ne passe pas, mettez-en un neuf, puis rallumez la fournaise.'],
+  ['La sortie extérieure est-elle dégagée?','Cherchez les tuyaux de plastique sur un mur extérieur. Enlevez la neige à la main, doucement. S\'ils sont pris dans la glace, n\'y touchez pas et appelez-nous.']],
+ yes:'Le chauffage est revenu',no:'Toujours froid',back:'Étape précédente',
+ won:['Parfait. Vous ne nous devez rien.','Surveillez-la pendant une heure. Si elle s\'arrête encore, il y a une raison, et une visite de jour la trouvera.'],again:'Recommencer',
+ lost:['Alors, c\'est à nous','Vous avez éliminé les causes simples, on commencera donc plus loin. Dites-nous que vous avez fait les cinq quand on appellera.'],book:'Réserver une visite',
+ fix:['Nettoyage du détecteur de flamme','Allumeur','Pressostat','Carte de contrôle','Moteur du ventilateur'],free:'Compris dans la visite',min:'min',
+ w:['Le plus tôt possible','Ce soir','Demain, le jour'],
+ done:(w,t)=>`Sur un vrai site, on vous rappellerait maintenant : ${w.toLowerCase()}, maison à ${t} degrés. Ceci est un concept : rien n'a été envoyé ni conservé.`}};
+const money=n=>L==='fr'?n.toLocaleString('fr-CA')+' $':'$'+n.toLocaleString('en-CA');
+
+// Thermostat dial, 270 degrees from 4 to 22
+const A=t=>(-225+(t-4)/18*270)*Math.PI/180, P=(r,a)=>`${(200+r*Math.cos(a)).toFixed(1)} ${(196+r*Math.sin(a)).toFixed(1)}`;
+const arc=(r,a,b)=>`M${P(r,a)}A${r} ${r} 0 ${b-a>Math.PI?1:0} 1 ${P(r,b)}`;
+const dial=()=>{
+  const t=+$('temp').value, s=t<12?0:t<18?1:2, v=T[L].v[s];
+  let k=''; for(let i=4;i<=22;i++) k+=`<path d="M${P(186,A(i))}L${P(i%6===4?166:174,A(i))}" stroke="${i<=t?'#ff5a1f':'#a9c4ff'}" stroke-width="${i%6===4?6:4}" stroke-linecap="round"/>`;
+  $('dial').innerHTML=`<circle cx="200" cy="196" r="152" fill="#0d1233"/><circle cx="200" cy="196" r="146" fill="#fff"/><path d="${arc(130,A(4),A(22))}" fill="none" stroke="#dfe6fb" stroke-width="18" stroke-linecap="round"/><path d="${arc(130,A(4),Math.max(A(t),A(4)+.01))}" fill="none" stroke="#ff5a1f" stroke-width="18" stroke-linecap="round"/><circle cx="${P(130,A(t)).split(' ')[0]}" cy="${P(130,A(t)).split(' ')[1]}" r="17" fill="#0d1233" stroke="#fff" stroke-width="5"/>${k}`+
+  `<text x="200" y="234" text-anchor="middle" font-size="118" font-weight="850" letter-spacing="-6" fill="#0d1233" style="font-stretch:112%">${t}°</text><path transform="translate(172 262) scale(.56)" d="M50 0c3 14 20 24 20 43a20 20 0 0 1-40 0c0-10 6-14 9-21 2 5 4 7 6 8 5-9 5-20 5-30z" fill="#1733d6" opacity="${s===2?1:s===1?.45:.15}"/>`;
+  $('vh').innerHTML=v[0]; $('vp').innerHTML=v[1]; $('vc').innerHTML=v[2]; $('temp').setAttribute('aria-valuetext',t+'°C');
+};
+$('temp').oninput=dial;
+$('less').onclick=()=>{$('temp').stepDown();dial()}; $('more').onclick=()=>{$('temp').stepUp();dial()};
+const turn=e=>{const b=$('dial').getBoundingClientRect(), k=400/b.width; let g=Math.atan2((e.clientY-b.top)*k-196,(e.clientX-b.left)*k-200)*180/Math.PI; if(g>90) g-=360; if(g>=-270&&g<=90){$('temp').value=Math.round(4+(Math.max(-225,Math.min(45,g))+225)/270*18);dial()}};
+$('dial').onpointerdown=e=>{$('dial').setPointerCapture(e.pointerId);turn(e)}; $('dial').onpointermove=e=>{if(e.buttons) turn(e)};
+
+// Five checks. at = 0 to 4 for a step, 5 for still cold, -1 for heat's back
+const check=()=>{
+  const t=T[L], s=at===5?t.lost:at===-1?t.won:t.c[at], n=at===-1?5:at;
+  $('pips').innerHTML=[0,1,2,3,4].map(i=>`<svg viewBox="28 -2 44 68"><path d="M50 0c3 14 20 24 20 43a20 20 0 0 1-40 0c0-10 6-14 9-21 2 5 4 7 6 8 5-9 5-20 5-30z" fill="${at===-1?'#ff5a1f':i===n?'#ff5a1f':i<n?'#a9c4ff':'#343b69'}"/></svg>`).join('');
+  $('ch').textContent=s[0]; $('cp').textContent=s[1];
+  $('ca').innerHTML=at===5?`<a class="btn" href="#book">${t.book}</a>`:at===-1?`<button type="button" class="btn alt" data-go="0">${t.again}</button>`:`<button type="button" class="btn" data-go="${at+1}">${t.no}</button><button type="button" class="btn alt" data-go="-1">${t.yes}</button>`;
+  $('back').textContent=t.back; $('back').style.visibility=at>0?'visible':'hidden';
+};
+$('ca').onclick=e=>{const g=e.target.dataset.go; if(g!==undefined){at=+g;check()}}; $('back').onclick=()=>{at--;check()};
+
+const cost=[0,[280,360],[310,420],[650,900],[780,1150]];
+const lists=()=>{
+  const t=T[L];
+  $('bars').innerHTML=t.fix.map((n,i)=>{const c=cost[i]; return c?`<li><span>${n}</span><i style="--a:${c[0]/16}%;--w:${(c[1]-c[0])/16}%"><span>${L==='fr'?`${c[0]} à ${money(c[1])} CA`:`${money(c[0])} to ${money(c[1])} CAD`}</span></i></li>`:`<li><span>${n}</span><b>${t.free}</b></li>`}).join('');
+  $('far').innerHTML=[['Vanier',10],['Centretown',15],['Nepean',25],['Orléans',25],['Kanata',35],['Barrhaven',35]].map(([p,m])=>`<li><b>${p==='Centretown'&&L==='fr'?'Centre-ville':p}</b><i style="--w:${m/35*100}%">${m} ${t.min}</i></li>`).join('');
+  const k=$('wh').selectedIndex; $('wh').innerHTML=t.w.map(x=>`<option>${x}</option>`).join(''); $('wh').selectedIndex=Math.max(0,k);
+};
+
+const nodes=[...document.querySelectorAll('[data-fr]')]; nodes.forEach(n=>n.dataset.en=n.innerHTML);
+const alts=[...document.querySelectorAll('[data-fr-alt]')]; alts.forEach(n=>n.dataset.enAlt=n.alt);
+const visits=[...document.querySelectorAll('.vis strong')], fees=[129,169,249];
+const speak=l=>{
+  L=l; const t=T[l]; document.documentElement.lang=l+'-CA'; document.title=t.title;
+  nodes.forEach(n=>n.innerHTML=n.dataset[l]); alts.forEach(n=>n.alt=l==='fr'?n.dataset.frAlt:n.dataset.enAlt);
+  visits.forEach((n,i)=>n.innerHTML=l==='fr'?`${fees[i]}&nbsp;$ <small>CA</small>`:`$${fees[i]} <small>CAD</small>`);
+  for(const i of ['logo','flogo']){$(i).src=`logos/pilote-${l}-reversed.svg`;$(i).alt=t.logo}
+  $('less').ariaLabel=t.less; $('more').ariaLabel=t.more; $('ln').value=l; $('done').textContent='';
+  document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));
+  dial(); check(); lists();
+};
+document.querySelector('.lang').onclick=e=>{const l=e.target.dataset.l; if(l){speak(l);history.replaceState(null,'',l==='fr'?'#fr':'#en')}};
+$('f').onsubmit=e=>{e.preventDefault(); $('done').textContent=T[L].done($('wh').value,$('temp').value); $('nm').value=$('ph').value=''};
+speak(location.hash==='#fr'?'fr':'en');
+}
+</script>
+</body>
+</html>

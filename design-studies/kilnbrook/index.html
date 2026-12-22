@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kilnbrook School concept</title>
+<meta name="claude:search" content="A concept website for Kilnbrook, a fictional independent JK to Grade 8 school on the edge of a Toronto ravine. Parents check open places by birth year, work out the full yearly fee, follow one school day as an elevation line, and choose a visit morning. It carries a kiln-arch logo, four house badges and ravine photography. Illustrated in October blue, maple gold and brick red, with sections coloured like layers of earth.">
+<meta name="description" content="Concept study by SyncReach: a website for a fictional JK to Grade 8 school on the edge of a Toronto ravine.">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/svg+xml" href="logos/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;500;700;800&display=swap">
+<style>
+/* The page is a section through the ground: sky, topsoil, sand, blue clay, till, shale, creek. */
+:root{color-scheme:light;--sky:#8fd2f2;--ink:#1b2420;--soil:#38271f;--sand:#f6cf78;--clay:#2c5570;--till:#fff;--shale:#1f2d35;--gold:#ffc02e;--red:#c4301b;--creek:#1f7fae}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--sky);color:var(--ink);font:17px/1.55 "Atkinson Hyperlegible Next","Atkinson Hyperlegible",Verdana,sans-serif;overflow-x:clip;font-variant-numeric:tabular-nums}
+.in{max-width:1240px;margin:auto;padding-inline:max(5vw,18px)}
+h1,h2{font-weight:800;letter-spacing:-.025em;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,50px);max-width:18ch}
+h3{font-size:20px;line-height:1.25;margin:0}
+p{margin:0;max-width:62ch}
+a{color:inherit;text-underline-offset:3px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 22px;border:0;border-radius:6px;background:var(--red);color:#fff;font-family:inherit;font-size:17px;font-weight:700;line-height:1.2;text-decoration:none;cursor:pointer}
+.btn:hover{background:#9f2412}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+select,input{font:inherit;font-size:17px;min-height:48px;border-radius:6px;padding:8px 12px;border:2px solid currentColor;background:#fff;color:var(--ink);max-width:100%}
+img{max-width:100%;display:block}
+.ph{margin:0;background:var(--clay) url(logos/kilnbrook-mark.svg) center/72px no-repeat;border-radius:8px;overflow:hidden}.ph img{width:100%;height:100%;object-fit:cover}
+.layer{position:relative;padding-block:clamp(56px,7vw,96px)}
+.edge{position:absolute;left:0;bottom:calc(100% - 1px);width:100%;height:26px;display:block}
+.lead{margin-top:16px;font-size:18px}
+.eg{font-size:14px;margin-top:22px;opacity:.85}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.skip{position:absolute;left:-999px;top:0;background:#fff;padding:12px;z-index:9}.skip:focus{left:12px}
+.top{position:sticky;top:0;z-index:5;background:var(--sky);border-bottom:2px solid var(--ink)}
+.top .in{display:flex;align-items:center;gap:26px;min-height:68px}
+.logo{margin-right:auto;display:flex;padding-block:10px}.logo img{height:48px;width:auto}
+.top nav{display:flex;gap:24px}
+.top nav a{text-decoration:none;font-weight:500;padding-block:12px}.top nav a:hover{text-decoration:underline}
+@media(max-width:820px){.top nav{display:none}}
+.hero{position:relative;overflow:hidden}
+.hero .in{position:relative;z-index:1;padding-top:clamp(32px,3.4vw,48px)}
+h1{font-size:clamp(42px,6.4vw,82px);max-width:14ch}
+.hero p{font-size:clamp(18px,1.6vw,20px);max-width:58ch;margin-top:18px}
+.acts{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;margin-top:26px}
+.acts a:last-child{font-weight:700;padding-block:12px}
+.scene{display:block;--w:max(100%,900px);width:var(--w);margin-left:calc((100% - var(--w))*.8);height:auto;margin-top:18px}
+@media(min-width:1000px){.scene{margin-top:-24px}}
+.scene text{font:700 17px "Atkinson Hyperlegible Next",Verdana,sans-serif}
+.walk{animation:bob 1.6s ease-in-out infinite alternate}.walk:nth-of-type(2n){animation-delay:-.8s}
+@keyframes bob{to{transform:translate(2px,-3px)}}
+</style>
+<a class="skip" href="#main">Skip to the page</a>
+<header class="top"><div class="in">
+  <a class="logo" href="#main"><img src="logos/kilnbrook-horizontal.svg" alt="Kilnbrook School, home" width="220" height="48"></a>
+  <nav aria-label="Main"><a href="#places">Places</a><a href="#day">A school day</a><a href="#fees">Fees</a><a href="#questions">Questions</a></nav>
+  <a class="btn" href="#visit">Visit</a>
+</div></header>
+
+<main id="main">
+<section class="hero">
+  <div class="in">
+    <h1>Half the classroom is downhill.</h1>
+    <p>Kilnbrook is a school for 160 children, JK to Grade 8, on the edge of a Toronto ravine. Every class walks down to the creek and comes back up with something to work on.</p>
+    <div class="acts"><a class="btn" href="#visit">Book a morning visit</a><a href="#places">Is there a place for my child?</a></div>
+  </div>
+  <svg class="scene" viewBox="0 0 1440 560" role="img" aria-label="A cutaway of the school site: a red-brick school at street level, children in yellow raincoats walking down the ravine, and a creek 28 metres below.">
+    <defs>
+      <clipPath id="g"><path d="M0 250H930C1005 250 1025 330 1075 400C1105 445 1125 464 1165 466H1250C1300 462 1320 400 1360 345C1390 305 1410 290 1440 286V560H0Z"/></clipPath>
+      <symbol id="t" viewBox="0 0 100 150" overflow="visible"><path d="M46 150V70h8v80z" fill="#4a3226"/><path d="M50 110 30 84M52 100l20-22" stroke="#4a3226" stroke-width="5"/><circle cx="50" cy="40" r="36" fill="currentColor"/><circle cx="24" cy="66" r="24" fill="currentColor"/><circle cx="76" cy="64" r="26" fill="currentColor"/><path d="M76 38a26 26 0 0 1-8 51 60 60 0 0 1-52-1 24 24 0 0 0 28-10 40 40 0 0 0 32-40z" fill="#5a1c0a" opacity=".2"/></symbol>
+      <symbol id="k" viewBox="0 0 30 56" overflow="visible"><path d="M10 42v11M20 42v11" stroke="#1b2420" stroke-width="5" stroke-linecap="round"/><path d="M5 44 9 22q6-5 12 0l4 22z" fill="#ffc02e"/><path d="M21 22l4 22h-7l-1-22z" fill="#d18f0b"/><circle cx="15" cy="13" r="8" fill="currentColor"/><path d="M6 13a9 9 0 0 1 18 0l2 1H15z" fill="#ffc02e"/></symbol>
+    </defs>
+    <!-- far city -->
+    <g fill="#6fb9de"><path d="M0 250V170h60v-34h54v52h40v-70h46v90h60v-44h70v86zM880 250v-60h50v-46h44v70h36v-96h52v120h40v-60h60v90h50v-120h46v80h60v-46h50v80h72v60H880z"/><path d="M1166 250V96h4V40h3v56h4v154z"/><path d="M1156 92h31l-6 12h-19z"/></g>
+    <!-- far bank -->
+    <path d="M1030 400q90-150 210-176t200 20v160H1030z" fill="#d9891c"/>
+    <g color="#e9a21f"><use href="#t" x="1140" y="196" width="80" height="120"/><use href="#t" x="1290" y="150" width="90" height="135"/></g>
+    <g color="#d4571d"><use href="#t" x="1215" y="180" width="86" height="129"/><use href="#t" x="1366" y="160" width="86" height="129"/></g>
+    <!-- school -->
+    <g>
+      <path d="M590 250V24h34l5 226z" fill="#a52a18"/><path d="M612 24h12l5 226h-15z" fill="#7d1c0f"/><path d="M584 18h46v14h-46z" fill="#1b2420"/>
+      <path d="M560 250V140l64-40v40l64-40v40l64-40v40l64-40v40l64-40v150z" fill="#c4301b"/>
+      <path d="M624 100v40l-18-29zM688 100v40l-18-29zM752 100v40l-18-29zM816 100v40l-18-29zM880 100v150h-20V112z" fill="#8f2212"/>
+      <path d="M560 182h320v7H560z" fill="#8f2212"/>
+      <g fill="#ffe9ad"><path d="M578 148h26v24h-26zM642 148h26v24h-26zM706 148h26v24h-26zM770 148h26v24h-26zM828 148h22v24h-22z"/><path d="M578 200h38v32h-38zM634 200h38v32h-38zM770 200h38v32h-38z"/></g>
+      <path d="M590 148v24M654 148v24M718 148v24M782 148v24M597 200v32M653 200v32M789 200v32M578 216h38M634 216h38M770 216h38" stroke="#7d1c0f" stroke-width="3"/>
+      <path d="M700 250v-36a19 19 0 0 1 38 0v36z" fill="#1b2420"/><path d="M705 250v-35a14 14 0 0 1 14-14v49z" fill="#ffc02e"/>
+      <path d="M832 250v-42h30v42z" fill="#ffc02e"/>
+    </g>
+    <!-- street trees -->
+    <g color="#ffc02e"><use href="#t" x="470" y="112" width="92" height="138"/><use href="#t" x="196" y="136" width="76" height="114"/></g>
+    <g color="#e2601c"><use href="#t" x="386" y="128" width="82" height="123"/><use href="#t" x="40" y="118" width="88" height="132"/></g>
+    <!-- ground, cut open -->
+    <g clip-path="url(#g)">
+      <path d="M0 240h1440v320H0z" fill="#38271f"/>
+      <path d="M0 292q200-14 400 2t420-4 380 6 240-2v266H0z" fill="#f6cf78"/>
+      <path d="M0 372q240 14 460-2t460 6 520-6v190H0z" fill="#2c5570"/>
+      <path d="M0 392q240 14 460-2t460 6 520-6v8q-300 0-520 6t-460-6-460 2z" fill="#4b7893"/>
+      <path d="M0 470q300-12 600 2t840-4v92H0z" fill="#1f2d35"/>
+      <path d="M0 500h380l60 5h500M140 528h520l40-5h480" stroke="#3a4d58" stroke-width="4" fill="none"/>
+      <g fill="#d9a842"><circle cx="120" cy="330" r="5"/><circle cx="310" cy="344" r="7"/><circle cx="520" cy="322" r="5"/><circle cx="760" cy="346" r="6"/><circle cx="900" cy="326" r="5"/></g>
+    </g>
+    <path d="M930 250C1005 250 1025 330 1075 400C1105 445 1125 464 1165 466H1250C1300 462 1320 400 1360 345C1390 305 1410 290 1440 286" fill="none" stroke="#6f8f2f" stroke-width="12"/>
+    <path d="M0 251H934" stroke="#1b2420" stroke-width="6"/>
+    <path d="M1108 442q100 14 192 0-22 44-96 44t-96-44z" fill="#1f7fae"/><path d="M1140 454h50M1210 460h44M1166 470h50" stroke="#bfe8fa" stroke-width="4" stroke-linecap="round"/>
+    <g color="#d4571d"><use href="#t" x="1322" y="236" width="74" height="111"/></g>
+    <!-- children -->
+    <g class="walk" color="#8a5a3c"><use href="#k" x="905" y="196" width="28" height="52"/></g>
+    <g class="walk" color="#f0c6a0"><use href="#k" x="970" y="214" width="28" height="52"/></g>
+    <g class="walk" color="#5b3826"><use href="#k" x="1004" y="252" width="28" height="52"/></g>
+    <g class="walk" color="#d9a273"><use href="#k" x="1036" y="304" width="28" height="52"/></g>
+    <g class="walk" color="#8a5a3c"><use href="#k" x="1088" y="386" width="28" height="52"/></g>
+    <text x="700" y="276" fill="#fff">Street, 112 m</text><text x="1146" y="520" fill="#fff">Creek, 84 m</text>
+  </svg>
+</section>
+
+<style>
+#places{background:var(--soil);color:#fff}
+.ask{display:flex;flex-wrap:wrap;gap:14px 40px;align-items:end;justify-content:space-between}
+.ask label{display:grid;gap:6px;font-weight:700}
+.board{list-style:none;margin:34px 0 0;padding:0;border-top:2px solid #8b7263}
+.board li{display:grid;grid-template-columns:7.500em 1fr 8.500em;gap:8px 20px;align-items:center;padding:11px 14px;border-bottom:1px solid #6b5447}
+.board b{font-size:20px}
+.seats{display:flex;gap:4px}.seats i{flex:1;max-width:44px;height:20px;border-radius:4px 4px 0 0;background:#6b5447}.seats i.o{background:var(--gold)}
+.board li>span:last-child{text-align:right;font-weight:700}
+.board li.me{background:var(--gold);color:var(--ink)}.board li.me .seats i{background:#c98f0a}.board li.me .seats i.o{background:var(--ink)}
+#verdict{min-height:3.200em;margin-top:22px;font-size:20px;font-weight:500}
+@media(max-width:560px){.board li{grid-template-columns:1fr auto;padding-inline:10px}.seats{grid-row:2;grid-column:1/-1}.seats i{height:14px}}
+</style>
+<section class="layer" id="places">
+  <svg class="edge" viewBox="0 0 1440 26" preserveAspectRatio="none" aria-hidden="true"><path d="M0 14q180-14 380 0t400-2 360 4 300-4v14H0z" fill="#38271f"/></svg>
+  <div class="in">
+    <div class="ask">
+      <div><h2>Places for September <span data-y>2027</span></h2><p class="lead">Sixteen children a grade. The gold seats are open.</p></div>
+      <label for="born">My child was born in<select id="born"></select></label>
+    </div>
+    <p id="verdict" role="status"></p>
+    <ul class="board" id="board"></ul>
+    <p class="eg">Kilnbrook is fictional, so every place, fee, name, time and photo on this site is sample content.</p>
+  </div>
+</section>
+
+<style>
+.wide{position:relative;border-radius:0;height:clamp(280px,46vw,680px)}.wide img{object-position:50% 62%}
+.wide .edge{bottom:auto;top:-1px}
+</style>
+<figure class="ph wide"><img src="images/01-ravine-walk.jpg" alt="Eight children in yellow raincoats follow their teacher down timber steps into a ravine in fall colour" width="1344" height="756" onerror="this.remove()"></figure>
+
+<style>
+#day{background:var(--sand)}
+.prof{display:block;width:100%;height:clamp(230px,30vw,340px);margin-top:28px;overflow:visible}
+.prof text{font:700 15px "Atkinson Hyperlegible Next",Verdana,sans-serif;fill:var(--ink);stroke:var(--sand);stroke-width:7px;stroke-linejoin:round;paint-order:stroke}
+.stops{display:flex;gap:8px;overflow-x:auto;padding:4px 4px 10px;margin:14px -4px 0}
+.stops button{flex:1 0 auto;min-height:48px;padding:8px 14px;border:2px solid var(--ink);border-radius:6px;background:transparent;color:var(--ink);font-family:inherit;font-size:16px;font-weight:700;line-height:1;cursor:pointer}
+.stops button[aria-pressed=true]{background:var(--ink);color:#fff}
+.now{display:grid;grid-template-columns:minmax(0,1.150fr) minmax(0,1fr);gap:20px 56px;margin-top:22px;align-items:center}
+.now .ph{aspect-ratio:4/3;background-color:var(--soil)}.now h3{margin-bottom:12px}
+.now h3{font-size:clamp(26px,3vw,34px);letter-spacing:-.02em;line-height:1.1}
+.now p{font-size:19px}
+@media(max-width:700px){.now{grid-template-columns:minmax(0,1fr);}}
+</style>
+<section class="layer" id="day">
+  <svg class="edge" viewBox="0 0 1440 26" preserveAspectRatio="none" aria-hidden="true"><path d="M0 8q240 18 460 4t420 6 560-8v16H0z" fill="#f6cf78"/></svg>
+  <div class="in">
+    <h2>One Tuesday in October, by altitude</h2>
+    <p class="lead">Grade 4, with Ms. Okafor. The line shows how high above sea level the class is, from drop-off to pick-up.</p>
+    <svg class="prof" id="prof" role="img" aria-label="Line chart of the class's altitude through the day: 112 metres at the gate, down to 84 metres at the creek at 10:30, back up for lunch, and down to the kiln terrace at 98 metres in the afternoon."></svg>
+    <div class="stops" id="stops" role="group" aria-label="Choose a time of day"></div>
+    <div class="now" aria-live="polite"><figure class="ph"><img id="ni" src="images/03-creek-timing.jpg" alt="" width="1152" height="864"></figure><div><h3 id="nh"></h3><p id="np"></p></div></div>
+  </div>
+</section>
+
+<style>
+#fees{background:var(--clay);color:#fff}
+.sum{display:grid;grid-template-columns:minmax(0,1.150fr) minmax(0,1fr);gap:40px 72px;margin-top:34px;align-items:start}
+.sum>div:first-child{background:var(--gold);color:var(--ink);border-radius:8px;padding:clamp(22px,3vw,36px)}
+#year{display:block;font-size:clamp(50px,7vw,88px);font-weight:800;letter-spacing:-.04em;line-height:1;margin-top:20px}#year small{font-size:.32em;letter-spacing:0;white-space:nowrap}
+#month{font-size:19px;margin-top:8px}
+.row{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:end}
+.row label{display:grid;gap:6px;font-weight:700}
+.row .tick{display:flex;align-items:center;gap:10px;min-height:48px}.tick input{width:24px;min-height:24px;height:24px;accent-color:var(--ink);margin:0}
+#work{margin:18px 0 0;padding:14px 0 0;border-top:2px solid var(--ink);list-style:none}
+#work li{display:flex;justify-content:space-between;gap:16px;padding:4px 0}
+.inc h3{margin-bottom:8px}.inc ul{margin:0 0 26px;padding-left:1.100em}.inc li{padding:3px 0}
+@media(max-width:820px){.sum{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="layer" id="fees">
+  <svg class="edge" viewBox="0 0 1440 26" preserveAspectRatio="none" aria-hidden="true"><path d="M0 16q300-18 560-2t480 0 400-4v16H0z" fill="#2c5570"/></svg>
+  <div class="in">
+    <h2>One fee, and it's on this page</h2>
+    <p class="lead">Every grade costs the same, and every price here is in Canadian dollars. No application fee, no building levy, no request for donations in your first year.</p>
+    <div class="sum">
+      <div>
+        <div class="row">
+          <label for="kids">Children<select id="kids"><option>1</option><option>2</option><option>3</option></select></label>
+          <label class="tick" for="after"><input type="checkbox" id="after">After school until 6:00</label>
+        </div>
+        <output id="year" for="kids after">$21,600<small> CAD</small></output>
+        <p id="month">a year, or 10 payments of $2,160 CAD</p>
+        <ul id="work"></ul>
+      </div>
+      <div class="inc">
+        <h3>The fee covers</h3>
+        <ul><li>Hot lunch and two snacks, every day</li><li>A rain suit and boots, swapped as they're outgrown</li><li>Every trip, book and art supply</li></ul>
+        <h3>You pay separately for</h3>
+        <ul><li>After school until 6:00, $2,400 CAD a child</li><li>Private music lessons, if you want them</li></ul>
+        <h3>If the fee is too much</h3>
+        <p>One family in five pays less. Tell us at the visit or by email. The bursary decision comes with the offer of a place, so you never have to accept before you know the number.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+#houses{background:var(--red);color:#fff}
+.hs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px 40px;margin-top:40px}
+.hs img{width:132px;height:132px;margin-bottom:16px;filter:drop-shadow(0 0 0 #fff)}
+@media(max-width:900px){.hs{grid-template-columns:repeat(2,minmax(0,1fr))}.hs img{width:104px;height:104px}}
+</style>
+<section class="layer" id="houses">
+  <svg class="edge" viewBox="0 0 1440 26" preserveAspectRatio="none" aria-hidden="true"><path d="M0 12q260 14 520 0t460 6 460-8v16H0z" fill="#c4301b"/></svg>
+  <div class="in">
+    <h2>Four houses, every age in each</h2>
+    <p class="lead">Your child joins a house in their first week and stays in it to Grade 8. Older children learn to look after younger ones, and siblings are always together.</p>
+    <div class="hs">
+      <div><img src="logos/house-kiln.svg" alt="Kiln house badge: a flame" width="132" height="132"><h3>Kiln</h3><p>Keeps the workshop, and lights the first firing each fall.</p></div>
+      <div><img src="logos/house-creek.svg" alt="Creek house badge: three waves" width="132" height="132"><h3>Creek</h3><p>Measures the water every Friday and keeps the record.</p></div>
+      <div><img src="logos/house-maple.svg" alt="Maple house badge: a leaf" width="132" height="132"><h3>Maple</h3><p>Looks after the path, the steps and the tree labels.</p></div>
+      <div><img src="logos/house-heron.svg" alt="Heron house badge: a wading bird" width="132" height="132"><h3>Heron</h3><p>Logs every bird and animal the school sees.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+#questions{background:var(--till)}
+.qs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.700fr);gap:30px 72px}
+.feb{margin-top:28px;aspect-ratio:4/5;max-width:420px}@media(max-width:820px){.feb{aspect-ratio:4/3;max-width:none}.feb img{object-position:50% 70%}}
+details{border-bottom:2px solid var(--ink)}details:first-child{border-top:2px solid var(--ink)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;font-weight:700;font-size:20px;line-height:1.3;padding:18px 0}
+summary::-webkit-details-marker{display:none}summary::after{content:"+";font-size:28px;line-height:.9;color:var(--red)}details[open] summary::after{content:"\2212"}
+details p{padding-bottom:20px}
+@media(max-width:820px){.qs{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="layer" id="questions">
+  <svg class="edge" viewBox="0 0 1440 26" preserveAspectRatio="none" aria-hidden="true"><path d="M0 10q200 14 420 2t460 4 560-6v16H0z" fill="#fff"/></svg>
+  <div class="in qs">
+    <div><h2>What parents ask at the gate</h2><p class="lead">Including the ones they ask quietly.</p><figure class="ph feb"><img src="images/04-winter-walk.jpg" alt="Children in yellow snowsuits walk down the snowy ravine path behind their teacher" width="864" height="1152" loading="lazy" onerror="this.remove()"></figure></div>
+    <div>
+      <details open><summary>Does the province inspect you?</summary><p>No. Ontario doesn't inspect private elementary schools, and they don't have to follow the provincial curriculum. That's true of every one you visit, so ask each of them what they do instead. We follow the Ontario curriculum, and an outside reviewer spends three days here every second year. Their full report is at the front desk. <a href="https://www.ontario.ca/page/private-schools-0">Read the province's advice to parents</a>.</p></details>
+      <details><summary>What happens in February?</summary><p>They still go down. Below minus 15 with wind chill, the walk is 20 minutes instead of an hour. Below minus 25, or when the path is iced over, the class stays up top and works with what it brought back that week.</p></details>
+      <details><summary>Is the creek safe?</summary><p>Three adults go with every class of 16. The water by the path is ankle deep most of the year. After heavy rain the lower path is closed, and the decision is made before 8:00 so you know what to pack.</p></details>
+      <details><summary>My child needs extra support. Will you be honest with me?</summary><p>Yes. We have two learning-support teachers and no on-site therapists. The lower path has 140 steps, and a level route down adds 15 minutes, which the whole class takes together when one child needs it. If we aren't the right place, we'll say so at the visit.</p></details>
+      <details><summary>Where do children go after Grade 8?</summary><p>Most go to their neighbourhood public high school. We help every family with the applications they choose, starting in the fall of Grade 8.</p></details>
+      <details><summary>How do we get there without a car?</summary><p>The subway is a nine-minute walk. A teacher meets the 8:05 train on the platform and walks children over. Bikes and scooters lock up inside the old kiln.</p></details>
+    </div>
+  </div>
+</section>
+
+<style>
+#visit{background:var(--shale);color:#fff}
+.go{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.250fr);gap:36px 72px}
+.gate{margin-top:28px;aspect-ratio:16/9}
+.go ol{list-style:none;padding:0;margin:28px 0 0}.go ol li{display:grid;grid-template-columns:4em 1fr;padding:10px 0;border-top:1px solid #50636e}
+.go ol b{color:var(--gold)}
+fieldset{border:0;margin:0;padding:0}legend{font-weight:700;padding:0;margin-bottom:10px}
+.dates{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.dates label{position:relative;display:grid;place-content:center;text-align:center;min-height:72px;border:2px solid #7b909c;border-radius:6px;cursor:pointer;line-height:1.25}
+.dates input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer}
+.dates label:has(:checked){background:var(--gold);border-color:var(--gold);color:var(--ink)}.dates label:has(:focus-visible){outline:3px solid #fff;outline-offset:3px}
+.dates b{font-size:20px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:22px 0}.two label{display:grid;gap:6px;font-weight:700}.two input{width:100%;border-color:#fff}
+#done{font-size:19px;margin-top:18px}
+@media(max-width:820px){.go{grid-template-columns:minmax(0,1fr)}}@media(max-width:480px){.two{grid-template-columns:minmax(0,1fr)}}
+footer{position:relative;background:#14638b;color:#fff;padding-block:52px 88px}
+footer .in{display:flex;flex-wrap:wrap;gap:20px 60px;justify-content:space-between}
+.pill{position:fixed;left:14px;bottom:14px;z-index:6;background:#fff;color:var(--ink);border-radius:99px;padding:9px 16px;font-size:14px;text-decoration:none;box-shadow:0 2px 10px #0004}
+.gauge{position:fixed;right:14px;bottom:14px;z-index:6;background:var(--ink);color:#fff;border-radius:6px;padding:8px 14px;font-weight:700;font-size:15px}@media(max-width:900px){.gauge{display:none}}
+</style>
+<section class="layer" id="visit">
+  <svg class="edge" viewBox="0 0 1440 26" preserveAspectRatio="none" aria-hidden="true"><path d="M0 14h300l40-8h420l30 10h390l24-8h236v18H0z" fill="#1f2d35"/></svg>
+  <div class="in go">
+    <div>
+      <h2>Come on an ordinary morning</h2>
+      <p class="lead">We don't hold open houses. You'll see a normal day, with a few families at most.</p>
+      <figure class="ph gate"><img src="images/02-school-building.jpg" alt="The red-brick school building in October, with bikes and scooters by the door" width="1344" height="756" loading="lazy" onerror="this.remove()"></figure>
+      <ol><li><b>9:00</b>Coffee, and the questions you came with</li><li><b>9:30</b>Sit in on your child's grade</li><li><b>10:15</b>Walk down to the creek with a class</li><li><b>11:15</b>Back at the gate. Bring boots</li></ol>
+    </div>
+    <form id="f">
+      <fieldset><legend>Pick a morning</legend><div class="dates" id="dates"></div></fieldset>
+      <div class="two"><label for="nm">Your name<input id="nm" autocomplete="name" required></label><label for="em">Email<input id="em" type="email" autocomplete="email" required></label></div>
+      <button class="btn">Book this morning</button>
+      <p id="done" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <svg class="edge" viewBox="0 0 1440 26" preserveAspectRatio="none" aria-hidden="true"><path d="M0 14q60-14 120 0t120 0 120 0 120 0 120 0 120 0 120 0 120 0 120 0 120 0 120 0 120 0v12H0z" fill="#14638b"/></svg>
+  <div class="in"><img src="logos/kilnbrook-stacked-reversed.svg" alt="Kilnbrook School, Toronto" width="200" height="141"><p>Kilnbrook is a fictional school, made as a SyncReach concept study. The Ontario inspection and age rules are real. The rest is illustrative, and the photographs are AI-generated.</p></div>
+</footer>
+<a class="pill" href="https://www.syncreach.io/design-studies/">Concept by <b>SyncReach</b></a>
+<div class="gauge" id="gauge" aria-hidden="true">112 m</div>
+
+<script>
+{
+const $=i=>document.getElementById(i), money=n=>'$'+n.toLocaleString('en-CA')+' CAD', today=new Date();
+// Admissions roll over each September. JK is the calendar year a child turns four.
+const Y=today.getMonth()>=8?today.getFullYear()+1:today.getFullYear();
+document.querySelectorAll('[data-y]').forEach(e=>e.textContent=Y);
+
+const grades=[['JK',9],['SK',3],['Grade 1',2],['Grade 2',0,4],['Grade 3',1],['Grade 4',5],['Grade 5',0,2],['Grade 6',3],['Grade 7',6],['Grade 8',1]];
+$('born').innerHTML='<option value="">Choose a year</option>'+grades.map((g,i)=>`<option value="${i}">${Y-4-i}</option>`).join('');
+const open=g=>g[1]?`${g[1]} open`:`Full, ${g[2]} waiting`;
+const board=()=>{
+  const v=$('born').value, g=grades[v];
+  $('board').innerHTML=grades.map((g,i)=>`<li class="${v===''+i?'me':''}"><b>${g[0]}</b><span class="seats" aria-hidden="true">${Array.from({length:16},(_,s)=>`<i class="${s>=16-g[1]?'o':''}"></i>`).join('')}</span><span>${open(g)}</span></li>`).join('');
+  $('verdict').textContent=!g?'Choose a birth year to find the right grade.':g[1]?`That's ${g[0]} in September ${Y}. ${g[1]===1?'One place is':g[1]+' places are'} open today.`:`That's ${g[0]} in September ${Y}. It's full, with ${g[2]} families waiting. Places usually open up in May, so a visit is still worth it.`;
+};
+$('born').onchange=board; board();
+
+const day=[[8.5,112,'8:30','The gate','Children come in through the old kiln door. Phones go in the box and boots go on the rack.','02-school-building','The red-brick school with its saw-tooth roof and tall chimney'],
+[9,112,'9:00','Reading','Forty minutes, no interruptions. Half the class reads alone, and half reads with Ms. Okafor.','06-reading-corner','Two children read on floor cushions beside a tall window, with raincoats on hooks behind them'],
+[10.5,84,'10:30','The creek','They measure how fast the water moves by timing a stick over ten metres. It takes three tries to agree on a fair start.','03-creek-timing','Three children time a floating stick at the edge of the creek'],
+[11.5,98,'11:30','The kiln terrace','Halfway up, everyone draws what they saw before talking about it. Arguments are settled by the drawings.','01-ravine-walk','The class on the timber steps between the creek and the school'],
+[12.25,112,'12:15','Lunch','Soup, bread and whatever the Grade 7s cooked. Then 40 minutes outside.','02-school-building','The red-brick school with its saw-tooth roof and tall chimney'],
+[13.25,112,'1:15','Maths','The stick timings from this morning become a page of division, then a graph on the wall.','03-creek-timing','Three children time a floating stick at the edge of the creek'],
+[14.5,98,'2:30','Workshop','Clay from the bank, dug by the class last week. Today it becomes tiles.','05-clay-workshop','Clay tiles printed with maple leaves dry in rows on a wooden workshop table'],
+[15.5,112,'3:30','Home','A two-line note goes to parents: what we did, and one thing to ask about at dinner.','06-reading-corner','Two children read on floor cushions beside a tall window, with raincoats on hooks behind them']];
+let at=2;
+const draw=()=>{
+  const s=$('prof'), W=s.clientWidth, H=s.clientHeight; if(!W) return;
+  const x=t=>14+(t-8.5)/7*(W-28), y=a=>44+(112-a)/28*(H-92);
+  let d=`M${x(8.5)} ${y(112)}`;
+  day.slice(1).forEach((p,i)=>{const q=day[i], m=(x(q[0])+x(p[0]))/2; d+=`C${m} ${y(q[1])} ${m} ${y(p[1])} ${x(p[0])} ${y(p[1])}`});
+  const p=day[at], cx=x(p[0]), cy=y(p[1]), a=cx<70?'start':cx>W-70?'end':'middle';
+  s.innerHTML=`<path d="${d}V${H}H${x(8.5)}Z" fill="#38271f"/><path d="${d}" fill="none" stroke="#6f8f2f" stroke-width="8"/>`+
+   day.map((q,i)=>`<circle cx="${x(q[0])}" cy="${y(q[1])}" r="${i===at?13:7}" fill="${i===at?'#c4301b':'#fff'}" stroke="#1b2420" stroke-width="3" data-i="${i}" style="cursor:pointer"/>`).join('')+
+   `<text x="${cx}" y="${cy-24}" text-anchor="${a}">${p[2]}, ${p[1]} m</text>`;
+  $('nh').textContent=p[3]; $('np').textContent=p[4];
+  const im=$('ni'), src=`images/${p[5]}.jpg`; if(!im.src.endsWith(src)) im.src=src; im.alt=p[6];
+  [...$('stops').children].forEach((b,i)=>b.setAttribute('aria-pressed',i===at));
+};
+$('stops').innerHTML=day.map((p,i)=>`<button type="button" data-i="${i}">${p[2]}</button>`).join('');
+for(const id of ['stops','prof']) $(id).onclick=e=>{if(e.target.dataset.i){at=+e.target.dataset.i;draw()}};
+$('ni').onerror=e=>e.target.style.opacity=0; $('ni').onload=e=>e.target.style.opacity=1;
+const ro=new ResizeObserver(draw); ro.observe($('prof')); draw();
+
+const fee=()=>{
+  const n=+$('kids').value, c=$('after').checked, rows=[['First child',21600]];
+  if(n>1) rows.push([n>2?'Two more children, 10% off each':'Second child, 10% off',19440*(n-1)]);
+  if(c) rows.push([`After school, ${n===1?'one child':n+' children'}`,2400*n]);
+  const t=rows.reduce((s,r)=>s+r[1],0);
+  $('year').firstChild.data='$'+t.toLocaleString('en-CA'); $('month').textContent=`a year, or 10 payments of ${money(t/10)}`;
+  $('work').innerHTML=rows.map(r=>`<li><span>${r[0]}</span><b>${money(r[1])}</b></li>`).join('');
+};
+$('kids').onchange=$('after').onchange=fee; fee();
+
+// Visits run Tuesdays and Thursdays in term time, at least a week out.
+const dates=[], d=new Date(today.getFullYear(),today.getMonth(),today.getDate()+7);
+while(dates.length<6){const m=d.getMonth(), n=d.getDate(); if([2,4].includes(d.getDay())&&!(m===6||m===7||(m===5&&n>20)||(m===8&&n<15)||(m===11&&n>17)||(m===0&&n<8))) dates.push(new Date(d)); d.setDate(n+1)}
+const f=(d,o)=>d.toLocaleDateString('en-CA',o);
+$('dates').innerHTML=dates.map((d,i)=>`<label><input type="radio" name="d" id="d${i}" value="${f(d,{weekday:'long',month:'long',day:'numeric'})}"${i?'':' checked'}><span>${f(d,{weekday:'long'})}</span><b>${f(d,{month:'short',day:'numeric'})}</b></label>`).join('');
+$('f').onsubmit=e=>{e.preventDefault(); $('done').textContent=`On a real site, ${document.querySelector('[name=d]:checked').value} at 9:00 would now be held for you. This is a concept, so nothing was sent or saved.`; $('nm').value=$('em').value=''};
+
+const depth=()=>{const r=document.documentElement, p=Math.min(1,scrollY/Math.max(1,r.scrollHeight-innerHeight)); $('gauge').textContent=Math.round(112-28*p)+' m'};
+addEventListener('scroll',depth,{passive:true}); depth();
+}
+</script>
+</body>
+</html>
