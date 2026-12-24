@@ -35,6 +35,15 @@ SyncReach works as an outsourced digital team for Canadian SMEs: professional se
 - Audience: Small and medium-sized businesses and other organizations established in Canada.
 - Founders: Shadan Boroumand and Behrad Boroumand.
 
+## Starting prices (CAD, before tax)
+
+- Websites: from $399 (a focused one-page site); multi-page business websites from $1,799
+- Monthly growth plans (SEO, local search and AI visibility): from $249/month (Visibility); Growth $799/month; Scale $1,599/month
+- Social media: from $209/month
+- Automation, CRM and AI projects: from $299
+- Website care: from $129/month
+- Full price list and estimate calculator: https://www.syncreach.io/pricing
+
 ## Legal and Policy Pages
 
 - [Privacy Policy](https://www.syncreach.io/privacy): PIPEDA, Quebec Law 25 and provincial privacy practices.

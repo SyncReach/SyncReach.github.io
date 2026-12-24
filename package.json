@@ -5,7 +5,10 @@
   "description": "SyncReach marketing site + Markdown blog (Eleventy)",
   "scripts": {
     "build": "eleventy",
-    "serve": "eleventy --serve"
+    "serve": "eleventy --serve",
+    "test": "node --test test/*.test.js",
+    "pricing": "node scripts/render-pricing.js",
+    "pricing:check": "node scripts/render-pricing.js --check"
   },
   "devDependencies": {
     "@11ty/eleventy": "^3.0.0"
