@@ -128,34 +128,41 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
   /* puzzle panels in the beliefs section */
   .pz{display:block;width:100%;height:auto;margin:0 0 22px;overflow:visible;}
   .pz__board{fill:rgba(255,255,255,.09);stroke:rgba(255,255,255,.16);stroke-width:1;}
-  .pz__slot{fill:rgba(0,0,0,.14);stroke:rgba(255,255,255,.6);stroke-width:1.5;stroke-dasharray:5 5;transition:stroke .4s,stroke-dasharray .4s;}
-  .pz__piece path:first-child,.pz__wrong path{fill:#fff;}
-  .pz__piece{filter:drop-shadow(0 6px 10px rgba(40,0,0,.28));}
-  .pz__wrong path{fill:#F1CFC8;}
+  .pz__slot{fill:rgba(0,0,0,.14);stroke:rgba(255,255,255,.6);stroke-width:1.5;stroke-dasharray:5 5;}
+  .pz__face{fill:#fff;}
+  .pz__shadow{fill:rgba(40,0,0,.28);}
+  .pz__wrong .pz__face{fill:#F1CFC8;}
   .pz__wrong{opacity:0;}
   .pz__person circle,.pz__person path{fill:var(--brand-red);}
   .pz__check{fill:none;stroke:var(--brand-red);stroke-width:9;stroke-linecap:round;stroke-linejoin:round;}
-  .pz g,.pz__check{transform-box:view-box;transform-origin:160px 100px;}
+  .pz g,.pz__check{transform-box:view-box;transform-origin:160px 100px;will-change:transform,opacity;}
+  .pz__slot-done{opacity:0;fill:none;stroke:#fff;stroke-width:1.5;}
   /* JS sets .pz-ready (hidden start) then .pz-play when the section scrolls into view */
   .pz-ready .pz__piece{opacity:0;}
-  .pz-ready .pz__person{transform:scale(0);opacity:0;}
+  .pz-ready .pz__person{opacity:0;transform:scale(.4);}
   .pz-ready .pz__check{stroke-dasharray:70;stroke-dashoffset:70;}
-  .pz-play .pz--1 .pz__wrong{animation:pzWrong 1.5s cubic-bezier(.3,.7,.3,1) .1s both;}
-  .pz-play .pz--1 .pz__piece{animation:pzIn1 1.1s cubic-bezier(.2,.9,.25,1.15) 1.35s both;}
-  .pz-play .pz--2 .pz__piece{animation:pzIn2 1.1s cubic-bezier(.2,.9,.25,1.15) .55s both;}
-  .pz-play .pz--2 .pz__person{animation:pzPop .45s cubic-bezier(.3,1.6,.5,1) 1.8s both;}
-  .pz-play .pz--3 .pz__piece{animation:pzIn3 1.3s cubic-bezier(.2,.9,.25,1.12) 1s both;}
-  .pz-play .pz--3 .pz__check{animation:pzDraw .5s ease-out 2.4s both;}
-  .pz-play .pz--1 .pz__slot{animation:pzSolid .4s 2.4s both;}
-  .pz-play .pz--2 .pz__slot{animation:pzSolid .4s 1.6s both;}
-  .pz-play .pz--3 .pz__slot{animation:pzSolid .4s 2.3s both;}
-  @keyframes pzWrong{0%{opacity:0;transform:translate(-150px,-14px) rotate(-14deg)}25%{opacity:1}55%{transform:translate(-10px,0) rotate(-2deg)}65%{transform:translate(-24px,-2px) rotate(-5deg)}100%{opacity:0;transform:translate(-160px,46px) rotate(-24deg)}}
-  @keyframes pzIn1{0%{opacity:0;transform:translate(160px,-34px) rotate(18deg)}35%{opacity:1}100%{opacity:1;transform:none}}
-  @keyframes pzIn2{0%{opacity:0;transform:translate(0,-130px) rotate(-28deg)}30%{opacity:1}100%{opacity:1;transform:none}}
-  @keyframes pzIn3{0%{opacity:0;transform:translate(150px,10px) rotate(90deg)}30%{opacity:1}100%{opacity:1;transform:none}}
-  @keyframes pzPop{from{opacity:0;transform:scale(0)}to{opacity:1;transform:scale(1)}}
+  .pz-play .pz--1 .pz__wrong{animation:pzWrong 2.1s cubic-bezier(.45,0,.25,1) .1s both;}
+  .pz-play .pz--1 .pz__piece{animation:pzIn1 1.7s cubic-bezier(.16,1,.3,1) 1.7s both;}
+  .pz-play .pz--2 .pz__piece{animation:pzIn2 1.7s cubic-bezier(.16,1,.3,1) .7s both;}
+  .pz-play .pz--2 .pz__person{animation:pzPop .7s cubic-bezier(.16,1,.3,1) 2.2s both;}
+  .pz-play .pz--3 .pz__piece{animation:pzIn3 1.9s cubic-bezier(.16,1,.3,1) 1.2s both;}
+  .pz-play .pz--3 .pz__check{animation:pzDraw .8s cubic-bezier(.65,0,.35,1) 2.9s both;}
+  .pz-play .pz--1 .pz__slot-done{animation:pzSolid .8s ease 3.1s both;}
+  .pz-play .pz--2 .pz__slot-done{animation:pzSolid .8s ease 2.1s both;}
+  .pz-play .pz--3 .pz__slot-done{animation:pzSolid .8s ease 2.8s both;}
+  @keyframes pzWrong{
+    0%{opacity:0;transform:translate(-140px,-30px) rotate(-16deg)}
+    18%{opacity:1}
+    50%{transform:translate(-12px,-2px) rotate(-3deg)}
+    62%{transform:translate(-22px,-4px) rotate(-5deg)}
+    82%{opacity:.9}
+    100%{opacity:0;transform:translate(-150px,52px) rotate(-22deg)}}
+  @keyframes pzIn1{0%{opacity:0;transform:translate(150px,-46px) rotate(16deg)}25%{opacity:1}60%{transform:translate(18px,-6px) rotate(2deg)}100%{opacity:1;transform:none}}
+  @keyframes pzIn2{0%{opacity:0;transform:translate(-26px,-120px) rotate(-22deg)}25%{opacity:1}60%{transform:translate(-3px,-12px) rotate(-3deg)}100%{opacity:1;transform:none}}
+  @keyframes pzIn3{0%{opacity:0;transform:translate(140px,30px) rotate(90deg)}25%{opacity:1}60%{transform:translate(14px,3px) rotate(12deg)}100%{opacity:1;transform:none}}
+  @keyframes pzPop{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:scale(1)}}
   @keyframes pzDraw{to{stroke-dashoffset:0}}
-  @keyframes pzSolid{to{stroke:#fff;stroke-dasharray:none}}
+  @keyframes pzSolid{to{opacity:1}}
   @media (prefers-reduced-motion:reduce){.pz-ready .pz__piece,.pz-ready .pz__person{opacity:1;transform:none}.pz-ready .pz__check{stroke-dashoffset:0}.pz-play *{animation:none!important}}
 
   /* offers */
@@ -287,8 +294,9 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
         <svg class="pz pz--1" viewBox="0 0 320 200" aria-hidden="true" focusable="false">
           <path class="pz__board" fill-rule="evenodd" d="M24,14 H296 a14,14 0 0 1 14,14 V172 a14,14 0 0 1 -14,14 H24 a14,14 0 0 1 -14,-14 V28 a14,14 0 0 1 14,-14 Z M110.0,50.0L210.0,50.0L210.0,85.0C210.0,89.0 214.0,90.0 218.0,88.0C224.0,85.0 232.0,90.0 232.0,100.0C232.0,110.0 224.0,115.0 218.0,112.0C214.0,110.0 210.0,111.0 210.0,115.0L210.0,150.0L175.0,150.0C171.0,150.0 170.0,146.0 172.0,142.0C175.0,136.0 170.0,128.0 160.0,128.0C150.0,128.0 145.0,136.0 148.0,142.0C150.0,146.0 149.0,150.0 145.0,150.0L110.0,150.0L110.0,50.0Z"/>
           <path class="pz__slot" d="M110.0,50.0L210.0,50.0L210.0,85.0C210.0,89.0 214.0,90.0 218.0,88.0C224.0,85.0 232.0,90.0 232.0,100.0C232.0,110.0 224.0,115.0 218.0,112.0C214.0,110.0 210.0,111.0 210.0,115.0L210.0,150.0L175.0,150.0C171.0,150.0 170.0,146.0 172.0,142.0C175.0,136.0 170.0,128.0 160.0,128.0C150.0,128.0 145.0,136.0 148.0,142.0C150.0,146.0 149.0,150.0 145.0,150.0L110.0,150.0L110.0,50.0Z"/>
-          <g class="pz__wrong"><path d="M110.0,50.0L210.0,50.0L210.0,85.0C210.0,89.0 206.0,90.0 202.0,88.0C196.0,85.0 188.0,90.0 188.0,100.0C188.0,110.0 196.0,115.0 202.0,112.0C206.0,110.0 210.0,111.0 210.0,115.0L210.0,150.0L175.0,150.0C171.0,150.0 170.0,154.0 172.0,158.0C175.0,164.0 170.0,172.0 160.0,172.0C150.0,172.0 145.0,164.0 148.0,158.0C150.0,154.0 149.0,150.0 145.0,150.0L110.0,150.0L110.0,50.0Z"/></g>
-          <g class="pz__piece"><path d="M110.0,50.0L210.0,50.0L210.0,85.0C210.0,89.0 214.0,90.0 218.0,88.0C224.0,85.0 232.0,90.0 232.0,100.0C232.0,110.0 224.0,115.0 218.0,112.0C214.0,110.0 210.0,111.0 210.0,115.0L210.0,150.0L175.0,150.0C171.0,150.0 170.0,146.0 172.0,142.0C175.0,136.0 170.0,128.0 160.0,128.0C150.0,128.0 145.0,136.0 148.0,142.0C150.0,146.0 149.0,150.0 145.0,150.0L110.0,150.0L110.0,50.0Z"/></g>
+          <path class="pz__slot-done" d="M110.0,50.0L210.0,50.0L210.0,85.0C210.0,89.0 214.0,90.0 218.0,88.0C224.0,85.0 232.0,90.0 232.0,100.0C232.0,110.0 224.0,115.0 218.0,112.0C214.0,110.0 210.0,111.0 210.0,115.0L210.0,150.0L175.0,150.0C171.0,150.0 170.0,146.0 172.0,142.0C175.0,136.0 170.0,128.0 160.0,128.0C150.0,128.0 145.0,136.0 148.0,142.0C150.0,146.0 149.0,150.0 145.0,150.0L110.0,150.0L110.0,50.0Z"/>
+          <g class="pz__wrong"><path class="pz__shadow" d="M110.0,50.0L210.0,50.0L210.0,85.0C210.0,89.0 206.0,90.0 202.0,88.0C196.0,85.0 188.0,90.0 188.0,100.0C188.0,110.0 196.0,115.0 202.0,112.0C206.0,110.0 210.0,111.0 210.0,115.0L210.0,150.0L175.0,150.0C171.0,150.0 170.0,154.0 172.0,158.0C175.0,164.0 170.0,172.0 160.0,172.0C150.0,172.0 145.0,164.0 148.0,158.0C150.0,154.0 149.0,150.0 145.0,150.0L110.0,150.0L110.0,50.0Z" transform="translate(0 5)"/><path class="pz__face" d="M110.0,50.0L210.0,50.0L210.0,85.0C210.0,89.0 206.0,90.0 202.0,88.0C196.0,85.0 188.0,90.0 188.0,100.0C188.0,110.0 196.0,115.0 202.0,112.0C206.0,110.0 210.0,111.0 210.0,115.0L210.0,150.0L175.0,150.0C171.0,150.0 170.0,154.0 172.0,158.0C175.0,164.0 170.0,172.0 160.0,172.0C150.0,172.0 145.0,164.0 148.0,158.0C150.0,154.0 149.0,150.0 145.0,150.0L110.0,150.0L110.0,50.0Z"/></g>
+          <g class="pz__piece"><path class="pz__shadow" d="M110.0,50.0L210.0,50.0L210.0,85.0C210.0,89.0 214.0,90.0 218.0,88.0C224.0,85.0 232.0,90.0 232.0,100.0C232.0,110.0 224.0,115.0 218.0,112.0C214.0,110.0 210.0,111.0 210.0,115.0L210.0,150.0L175.0,150.0C171.0,150.0 170.0,146.0 172.0,142.0C175.0,136.0 170.0,128.0 160.0,128.0C150.0,128.0 145.0,136.0 148.0,142.0C150.0,146.0 149.0,150.0 145.0,150.0L110.0,150.0L110.0,50.0Z" transform="translate(0 5)"/><path class="pz__face" d="M110.0,50.0L210.0,50.0L210.0,85.0C210.0,89.0 214.0,90.0 218.0,88.0C224.0,85.0 232.0,90.0 232.0,100.0C232.0,110.0 224.0,115.0 218.0,112.0C214.0,110.0 210.0,111.0 210.0,115.0L210.0,150.0L175.0,150.0C171.0,150.0 170.0,146.0 172.0,142.0C175.0,136.0 170.0,128.0 160.0,128.0C150.0,128.0 145.0,136.0 148.0,142.0C150.0,146.0 149.0,150.0 145.0,150.0L110.0,150.0L110.0,50.0Z"/></g>
         </svg>
         <h3>Start with the job, not the tool.</h3>
         <p>We look at what eats your week first. Then we pick the smallest tool that fixes it, and often that's one you already pay for.</p>
@@ -297,7 +305,8 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
         <svg class="pz pz--2" viewBox="0 0 320 200" aria-hidden="true" focusable="false">
           <path class="pz__board" fill-rule="evenodd" d="M24,14 H296 a14,14 0 0 1 14,14 V172 a14,14 0 0 1 -14,14 H24 a14,14 0 0 1 -14,-14 V28 a14,14 0 0 1 14,-14 Z M110.0,50.0L145.0,50.0C149.0,50.0 150.0,46.0 148.0,42.0C145.0,36.0 150.0,28.0 160.0,28.0C170.0,28.0 175.0,36.0 172.0,42.0C170.0,46.0 171.0,50.0 175.0,50.0L210.0,50.0L210.0,150.0L175.0,150.0C171.0,150.0 170.0,154.0 172.0,158.0C175.0,164.0 170.0,172.0 160.0,172.0C150.0,172.0 145.0,164.0 148.0,158.0C150.0,154.0 149.0,150.0 145.0,150.0L110.0,150.0L110.0,115.0C110.0,111.0 114.0,110.0 118.0,112.0C124.0,115.0 132.0,110.0 132.0,100.0C132.0,90.0 124.0,85.0 118.0,88.0C114.0,90.0 110.0,89.0 110.0,85.0L110.0,50.0Z"/>
           <path class="pz__slot" d="M110.0,50.0L145.0,50.0C149.0,50.0 150.0,46.0 148.0,42.0C145.0,36.0 150.0,28.0 160.0,28.0C170.0,28.0 175.0,36.0 172.0,42.0C170.0,46.0 171.0,50.0 175.0,50.0L210.0,50.0L210.0,150.0L175.0,150.0C171.0,150.0 170.0,154.0 172.0,158.0C175.0,164.0 170.0,172.0 160.0,172.0C150.0,172.0 145.0,164.0 148.0,158.0C150.0,154.0 149.0,150.0 145.0,150.0L110.0,150.0L110.0,115.0C110.0,111.0 114.0,110.0 118.0,112.0C124.0,115.0 132.0,110.0 132.0,100.0C132.0,90.0 124.0,85.0 118.0,88.0C114.0,90.0 110.0,89.0 110.0,85.0L110.0,50.0Z"/>
-          <g class="pz__piece"><path d="M110.0,50.0L145.0,50.0C149.0,50.0 150.0,46.0 148.0,42.0C145.0,36.0 150.0,28.0 160.0,28.0C170.0,28.0 175.0,36.0 172.0,42.0C170.0,46.0 171.0,50.0 175.0,50.0L210.0,50.0L210.0,150.0L175.0,150.0C171.0,150.0 170.0,154.0 172.0,158.0C175.0,164.0 170.0,172.0 160.0,172.0C150.0,172.0 145.0,164.0 148.0,158.0C150.0,154.0 149.0,150.0 145.0,150.0L110.0,150.0L110.0,115.0C110.0,111.0 114.0,110.0 118.0,112.0C124.0,115.0 132.0,110.0 132.0,100.0C132.0,90.0 124.0,85.0 118.0,88.0C114.0,90.0 110.0,89.0 110.0,85.0L110.0,50.0Z"/><g class="pz__person"><circle cx="160" cy="88" r="9"/><path d="M142,122 a18,16 0 0 1 36,0 Z"/></g></g>
+          <path class="pz__slot-done" d="M110.0,50.0L145.0,50.0C149.0,50.0 150.0,46.0 148.0,42.0C145.0,36.0 150.0,28.0 160.0,28.0C170.0,28.0 175.0,36.0 172.0,42.0C170.0,46.0 171.0,50.0 175.0,50.0L210.0,50.0L210.0,150.0L175.0,150.0C171.0,150.0 170.0,154.0 172.0,158.0C175.0,164.0 170.0,172.0 160.0,172.0C150.0,172.0 145.0,164.0 148.0,158.0C150.0,154.0 149.0,150.0 145.0,150.0L110.0,150.0L110.0,115.0C110.0,111.0 114.0,110.0 118.0,112.0C124.0,115.0 132.0,110.0 132.0,100.0C132.0,90.0 124.0,85.0 118.0,88.0C114.0,90.0 110.0,89.0 110.0,85.0L110.0,50.0Z"/>
+          <g class="pz__piece"><path class="pz__shadow" d="M110.0,50.0L145.0,50.0C149.0,50.0 150.0,46.0 148.0,42.0C145.0,36.0 150.0,28.0 160.0,28.0C170.0,28.0 175.0,36.0 172.0,42.0C170.0,46.0 171.0,50.0 175.0,50.0L210.0,50.0L210.0,150.0L175.0,150.0C171.0,150.0 170.0,154.0 172.0,158.0C175.0,164.0 170.0,172.0 160.0,172.0C150.0,172.0 145.0,164.0 148.0,158.0C150.0,154.0 149.0,150.0 145.0,150.0L110.0,150.0L110.0,115.0C110.0,111.0 114.0,110.0 118.0,112.0C124.0,115.0 132.0,110.0 132.0,100.0C132.0,90.0 124.0,85.0 118.0,88.0C114.0,90.0 110.0,89.0 110.0,85.0L110.0,50.0Z" transform="translate(0 5)"/><path class="pz__face" d="M110.0,50.0L145.0,50.0C149.0,50.0 150.0,46.0 148.0,42.0C145.0,36.0 150.0,28.0 160.0,28.0C170.0,28.0 175.0,36.0 172.0,42.0C170.0,46.0 171.0,50.0 175.0,50.0L210.0,50.0L210.0,150.0L175.0,150.0C171.0,150.0 170.0,154.0 172.0,158.0C175.0,164.0 170.0,172.0 160.0,172.0C150.0,172.0 145.0,164.0 148.0,158.0C150.0,154.0 149.0,150.0 145.0,150.0L110.0,150.0L110.0,115.0C110.0,111.0 114.0,110.0 118.0,112.0C124.0,115.0 132.0,110.0 132.0,100.0C132.0,90.0 124.0,85.0 118.0,88.0C114.0,90.0 110.0,89.0 110.0,85.0L110.0,50.0Z"/><g class="pz__person"><circle cx="160" cy="88" r="9"/><path d="M142,122 a18,16 0 0 1 36,0 Z"/></g></g>
         </svg>
         <h3>A person stays in charge.</h3>
         <p>AI can draft, sort and remind. Anything that reaches a customer or costs money gets checked by someone on your team.</p>
@@ -306,7 +315,8 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
         <svg class="pz pz--3" viewBox="0 0 320 200" aria-hidden="true" focusable="false">
           <path class="pz__board" fill-rule="evenodd" d="M24,14 H296 a14,14 0 0 1 14,14 V172 a14,14 0 0 1 -14,14 H24 a14,14 0 0 1 -14,-14 V28 a14,14 0 0 1 14,-14 Z M110.0,50.0L145.0,50.0C149.0,50.0 150.0,54.0 148.0,58.0C145.0,64.0 150.0,72.0 160.0,72.0C170.0,72.0 175.0,64.0 172.0,58.0C170.0,54.0 171.0,50.0 175.0,50.0L210.0,50.0L210.0,85.0C210.0,89.0 214.0,90.0 218.0,88.0C224.0,85.0 232.0,90.0 232.0,100.0C232.0,110.0 224.0,115.0 218.0,112.0C214.0,110.0 210.0,111.0 210.0,115.0L210.0,150.0L110.0,150.0L110.0,115.0C110.0,111.0 106.0,110.0 102.0,112.0C96.0,115.0 88.0,110.0 88.0,100.0C88.0,90.0 96.0,85.0 102.0,88.0C106.0,90.0 110.0,89.0 110.0,85.0L110.0,50.0Z"/>
           <path class="pz__slot" d="M110.0,50.0L145.0,50.0C149.0,50.0 150.0,54.0 148.0,58.0C145.0,64.0 150.0,72.0 160.0,72.0C170.0,72.0 175.0,64.0 172.0,58.0C170.0,54.0 171.0,50.0 175.0,50.0L210.0,50.0L210.0,85.0C210.0,89.0 214.0,90.0 218.0,88.0C224.0,85.0 232.0,90.0 232.0,100.0C232.0,110.0 224.0,115.0 218.0,112.0C214.0,110.0 210.0,111.0 210.0,115.0L210.0,150.0L110.0,150.0L110.0,115.0C110.0,111.0 106.0,110.0 102.0,112.0C96.0,115.0 88.0,110.0 88.0,100.0C88.0,90.0 96.0,85.0 102.0,88.0C106.0,90.0 110.0,89.0 110.0,85.0L110.0,50.0Z"/>
-          <g class="pz__piece"><path d="M110.0,50.0L145.0,50.0C149.0,50.0 150.0,54.0 148.0,58.0C145.0,64.0 150.0,72.0 160.0,72.0C170.0,72.0 175.0,64.0 172.0,58.0C170.0,54.0 171.0,50.0 175.0,50.0L210.0,50.0L210.0,85.0C210.0,89.0 214.0,90.0 218.0,88.0C224.0,85.0 232.0,90.0 232.0,100.0C232.0,110.0 224.0,115.0 218.0,112.0C214.0,110.0 210.0,111.0 210.0,115.0L210.0,150.0L110.0,150.0L110.0,115.0C110.0,111.0 106.0,110.0 102.0,112.0C96.0,115.0 88.0,110.0 88.0,100.0C88.0,90.0 96.0,85.0 102.0,88.0C106.0,90.0 110.0,89.0 110.0,85.0L110.0,50.0Z"/><path class="pz__check" d="M140,101 l13,13 l27,-28"/></g>
+          <path class="pz__slot-done" d="M110.0,50.0L145.0,50.0C149.0,50.0 150.0,54.0 148.0,58.0C145.0,64.0 150.0,72.0 160.0,72.0C170.0,72.0 175.0,64.0 172.0,58.0C170.0,54.0 171.0,50.0 175.0,50.0L210.0,50.0L210.0,85.0C210.0,89.0 214.0,90.0 218.0,88.0C224.0,85.0 232.0,90.0 232.0,100.0C232.0,110.0 224.0,115.0 218.0,112.0C214.0,110.0 210.0,111.0 210.0,115.0L210.0,150.0L110.0,150.0L110.0,115.0C110.0,111.0 106.0,110.0 102.0,112.0C96.0,115.0 88.0,110.0 88.0,100.0C88.0,90.0 96.0,85.0 102.0,88.0C106.0,90.0 110.0,89.0 110.0,85.0L110.0,50.0Z"/>
+          <g class="pz__piece"><path class="pz__shadow" d="M110.0,50.0L145.0,50.0C149.0,50.0 150.0,54.0 148.0,58.0C145.0,64.0 150.0,72.0 160.0,72.0C170.0,72.0 175.0,64.0 172.0,58.0C170.0,54.0 171.0,50.0 175.0,50.0L210.0,50.0L210.0,85.0C210.0,89.0 214.0,90.0 218.0,88.0C224.0,85.0 232.0,90.0 232.0,100.0C232.0,110.0 224.0,115.0 218.0,112.0C214.0,110.0 210.0,111.0 210.0,115.0L210.0,150.0L110.0,150.0L110.0,115.0C110.0,111.0 106.0,110.0 102.0,112.0C96.0,115.0 88.0,110.0 88.0,100.0C88.0,90.0 96.0,85.0 102.0,88.0C106.0,90.0 110.0,89.0 110.0,85.0L110.0,50.0Z" transform="translate(0 5)"/><path class="pz__face" d="M110.0,50.0L145.0,50.0C149.0,50.0 150.0,54.0 148.0,58.0C145.0,64.0 150.0,72.0 160.0,72.0C170.0,72.0 175.0,64.0 172.0,58.0C170.0,54.0 171.0,50.0 175.0,50.0L210.0,50.0L210.0,85.0C210.0,89.0 214.0,90.0 218.0,88.0C224.0,85.0 232.0,90.0 232.0,100.0C232.0,110.0 224.0,115.0 218.0,112.0C214.0,110.0 210.0,111.0 210.0,115.0L210.0,150.0L110.0,150.0L110.0,115.0C110.0,111.0 106.0,110.0 102.0,112.0C96.0,115.0 88.0,110.0 88.0,100.0C88.0,90.0 96.0,85.0 102.0,88.0C106.0,90.0 110.0,89.0 110.0,85.0L110.0,50.0Z"/><path class="pz__check" d="M140,101 l13,13 l27,-28"/></g>
         </svg>
         <h3>Teach it so it lasts.</h3>
         <p>Every setup ends with a handover: a short written guide, and your team running it once while we watch.</p>
