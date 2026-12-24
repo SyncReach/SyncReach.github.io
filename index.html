@@ -13,8 +13,8 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
 <!-- End Google Tag Manager -->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SyncReach | Websites, Marketing &amp; Automation for Canadian Businesses</title>
-<meta name="description" content="SyncReach is a Canadian team that designs, builds, maintains and markets websites, and automates the work behind them, for small and medium-sized businesses across Canada.">
+<title>SyncReach | The right tools for Canadian businesses, set up and used well</title>
+<meta name="description" content="SyncReach helps Canadian businesses choose the right website, marketing and AI tools, set them up, and teach their team to use them well. Fixed prices in CAD.">
 <link rel="canonical" href="https://www.syncreach.io/">
 <script type="application/ld+json">
 {
@@ -49,533 +49,262 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <!-- Social / Open Graph -->
 <meta property="og:type" content="website">
-<meta property="og:title" content="SyncReach | The digital team Canadian businesses grow with">
-<meta property="og:description" content="Websites, website care, search and AI visibility, marketing and automation for Canadian SMEs. Billed in CAD, built around Canadian law.">
+<meta property="og:title" content="SyncReach | Find the right tools. Then actually use them.">
+<meta property="og:description" content="Websites, marketing and AI for Canadian businesses, set up around how your team works and taught so it lasts. Fixed prices in CAD.">
 <meta property="og:locale" content="en_CA">
 <meta property="og:image" content="og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
 <style>
-  /* ===== Design tokens (SyncReach design system) ===== */
-  :root {
-    --brand-red:#840902; --red-600:#6E0701; --red-700:#5E0701; --red-50:#F8E7E3; --red-100:#F1CFC8;
-    --brand-navy:#252740; --brand-ink:#02020E; --brand-cream:#FFFDF6;
-    --slate-300:#9A9FB8; --slate-400:#7A80A0; --stone-300:#E4DECF;
-    --surface-canvas:#FAF7EE; --surface-default:#FFFDF6; --surface-raised:#FFFFFF; --surface-sunken:#F1EDE0; --surface-inverse:#02020E;
-    --text-strong:#02020E; --text-default:#14130E; --text-muted:#5B6183; --text-subtle:#6B6F88; --text-faint:#6F6A57;
-    --text-accent:#840902; --text-on-accent:#FFFDF6; --text-on-inverse:#EDEAE0; --text-on-inverse-muted:#9A9FB8; --text-on-inverse-accent:#E5483D;
-    --border-soft:#EAE5D7; --border-default:#D9D3C3; --border-strong:#B8B2A0; --border-inverse-strong:#3A3C52;
-    --success:#2E6049;
-    --font-sans:'IBM Plex Sans',system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;
-    --font-mono:'IBM Plex Mono','SFMono-Regular',Menlo,Consolas,monospace;
-    --font-serif:'IBM Plex Serif',Georgia,'Times New Roman',serif;
-    --radius-xs:2px; --radius-sm:4px; --radius-md:6px; --radius-pill:999px;
-    --shadow-raised:0 1px 1px rgba(20,19,14,0.04),0 1px 0 rgba(20,19,14,0.03);
-    --shadow-overlay:0 12px 32px -8px rgba(12,13,23,0.24),0 3px 8px rgba(12,13,23,0.12);
-    --ease:cubic-bezier(0.2,0,0,1);
-  }
-  *,*::before,*::after{box-sizing:border-box;}
-  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;}
-  body{margin:0;background:var(--surface-canvas);color:var(--text-default);font-family:var(--font-sans);font-size:16px;line-height:1.6;font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased;}
-  a{color:var(--text-accent);text-decoration:none;}
-  img{max-width:100%;display:block;}
-  ul{margin:0;padding:0;list-style:none;}
-  :focus-visible{outline:2px solid var(--brand-red);outline-offset:2px;}
-
-  /* buttons */
-  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:48px;padding:0 20px;font-family:var(--font-sans);font-weight:600;font-size:15px;border:1px solid transparent;border-radius:var(--radius-xs);cursor:pointer;white-space:nowrap;transition:background var(--ease) .12s,border-color var(--ease) .12s,color var(--ease) .12s;}
-  .btn svg{width:17px;height:17px;}
-  .btn--sm{height:38px;padding:0 14px;font-size:14px;}
-  .btn--primary{background:var(--brand-red);color:var(--text-on-accent);border-color:var(--brand-red);}
-  .btn--primary:hover{background:var(--red-600);border-color:var(--red-600);}
-  .btn--secondary{background:var(--surface-default);color:var(--text-strong);border-color:var(--border-strong);}
-  .btn--secondary:hover{border-color:var(--brand-red);color:var(--brand-red);}
-  .btn--ghost{background:transparent;color:var(--text-default);}
-  .btn--ghost:hover{color:var(--text-accent);}
-  .btn--light{background:var(--brand-cream);color:var(--brand-red);border-color:var(--brand-cream);}
-  .btn--light:hover{background:#fff;}
-
-  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-family:var(--font-mono);font-size:12px;font-weight:500;letter-spacing:0.12em;text-transform:uppercase;color:var(--text-accent);}
-  .eyebrow::before{content:"";width:22px;height:2px;background:var(--brand-red);}
-
-  /* nav */
-  .nav{display:flex;align-items:center;gap:26px;padding:16px 24px;max-width:1200px;margin:0 auto;border-bottom:1px solid var(--border-soft);}
-  .brand{display:flex;align-items:center;gap:10px;}
-  .brand__mark{width:28px;height:28px;color:var(--brand-red);flex:none;}
-  .brand__name{display:flex;flex-direction:column;line-height:1;}
-  .brand__name b{font-family:var(--font-sans);font-weight:700;font-size:15px;color:var(--text-strong);}
-  .brand__name span{font-family:var(--font-serif);font-size:9px;letter-spacing:4px;color:var(--text-muted);margin-top:2px;}
-  .nav__links{display:flex;gap:22px;margin-left:10px;}
-  .nav__links a{font-size:14px;color:var(--text-muted);}
-  .nav__links a:hover{color:var(--text-accent);}
-  .nav__sp{flex:1;}
-  .nav__right{display:flex;align-items:center;gap:10px;}
+  .wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px;}
 
   /* hero */
-  .hero{position:relative;overflow:hidden;}
-  .hero__motif{position:absolute;top:-120px;right:-160px;width:600px;height:600px;color:var(--stone-300);opacity:0.5;pointer-events:none;}
-  .hero__grid{position:relative;display:grid;grid-template-columns:1.05fr 0.95fr;gap:48px;align-items:center;padding:60px 24px 52px;max-width:1200px;margin:0 auto;}
-  .h1{font-family:var(--font-sans);font-weight:700;font-size:clamp(36px,5.2vw,52px);line-height:1.05;letter-spacing:-0.025em;color:var(--text-strong);margin:18px 0 0;}
-  .lead{font-size:17px;color:var(--text-muted);margin:20px 0 0;max-width:480px;}
-  .tagline{font-family:var(--font-serif);font-style:italic;font-size:17px;color:var(--text-accent);margin:18px 0 0;}
-  .cta-row{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap;}
-  .trust{display:flex;gap:18px;align-items:center;margin-top:26px;font-family:var(--font-mono);font-size:12px;color:var(--text-faint);flex-wrap:wrap;}
-  .trust span{display:inline-flex;align-items:center;gap:7px;}
-  .trust svg{width:15px;height:15px;}
+  .hero{padding:72px 0 88px;border-bottom:1px solid var(--border-soft);}
+  .hero h1{font-family:var(--font-display);font-weight:700;font-size:clamp(46px,8.2vw,104px);line-height:.95;letter-spacing:-0.025em;margin:0;max-width:12.5ch;}
+  .hero__lede{font-size:clamp(18px,1.6vw,21px);line-height:1.55;color:var(--gray-700);max-width:34em;margin:32px 0 0;}
+  .hero__act{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px;}
+  .hero__note{font-size:15px;color:var(--gray-600);margin:18px 0 0;}
 
-  /* photo placeholder — replace the .photo div with <img class="photo ..."> when you have real images */
-  .photo{position:relative;overflow:hidden;background:var(--brand-navy);display:flex;align-items:center;justify-content:center;border-radius:var(--radius-sm);}
-  .photo__motif{position:absolute;inset:0;color:var(--slate-400);opacity:0.28;display:flex;align-items:center;justify-content:center;}
-  .photo__motif svg{width:130%;height:130%;}
-  .photo__tint{position:absolute;inset:0;background:var(--brand-red);opacity:0.14;mix-blend-mode:multiply;}
-  .photo__cap{position:relative;display:flex;flex-direction:column;align-items:center;gap:7px;color:var(--slate-300);font-family:var(--font-mono);font-size:11px;letter-spacing:0.08em;text-transform:uppercase;text-align:center;padding:0 12px;}
-  .photo__cap svg{width:22px;height:22px;}
-  .hero__photo{min-height:466px;border:1px solid var(--border-default);box-shadow:var(--shadow-overlay);}
+  /* beliefs (the one loud section) */
+  .belief{background:var(--brand-red);color:#fff;}
+  .belief .wrap{padding-top:96px;padding-bottom:96px;}
+  .belief h2{color:#fff;font-family:var(--font-display);font-weight:700;font-size:clamp(34px,5vw,64px);line-height:1;letter-spacing:-0.02em;margin:0;max-width:15ch;}
+  .belief__intro{font-size:19px;line-height:1.55;color:#F6DCD6;max-width:36em;margin:28px 0 0;}
+  .belief__list{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:64px;padding-top:32px;border-top:1px solid rgba(255,255,255,.3);}
+  .belief__list h3{color:#fff;font-size:20px;font-weight:600;line-height:1.3;margin:0;}
+  .belief__list p{color:#F6DCD6;font-size:16.5px;margin:10px 0 0;}
+  .belief__src{font-size:13.5px;color:#EDBCB2;margin:48px 0 0;}
 
-  /* capability strip */
-  .caps{display:flex;align-items:center;gap:26px;padding:20px 24px;max-width:1200px;margin:0 auto;border-top:1px solid var(--border-soft);border-bottom:1px solid var(--border-soft);flex-wrap:wrap;}
-  .caps__lab{font-family:var(--font-mono);font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:var(--text-faint);}
-  .caps__row{display:flex;gap:24px;flex-wrap:wrap;}
-  .cap{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:14px;color:var(--text-subtle);}
-  .cap i{width:6px;height:6px;border-radius:2px;background:var(--brand-red);opacity:0.7;}
+  /* offers */
+  .offers{padding:96px 0 40px;}
+  .offers h2,.work h2,.steps h2,.team h2,.canada h2{font-family:var(--font-display);font-weight:700;font-size:clamp(32px,4.2vw,48px);line-height:1.02;letter-spacing:-0.015em;margin:0;}
+  .offers__sub{font-size:17px;color:var(--gray-600);max-width:36em;margin:16px 0 0;}
+  .olist{margin-top:44px;border-top:1px solid var(--gray-900);}
+  .orow{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,5fr) minmax(0,2fr) auto;gap:32px;align-items:start;padding:28px 0;border-bottom:1px solid var(--border-default);}
+  .orow h3{font-size:21px;font-weight:600;line-height:1.25;margin:0;}
+  .orow__for{font-size:15.5px;color:var(--gray-600);margin:6px 0 0;}
+  .orow__what{font-size:16px;color:var(--gray-700);margin:0;}
+  .orow__when{font-size:14.5px;color:var(--gray-600);margin:8px 0 0;}
+  .orow__price{font-family:var(--font-display);font-weight:700;font-size:28px;line-height:1;color:var(--text-strong);}
+  .orow__price small{display:block;font-family:var(--font-sans);font-weight:400;font-size:14px;color:var(--gray-600);margin-top:6px;}
+  .orow .btn{margin-top:-4px;}
+  .offers__more{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;padding:28px 0 0;}
+  .offers__more p{margin:0;font-size:16px;color:var(--gray-700);max-width:40em;}
 
-  /* sections */
-  .sec{padding:72px 24px;max-width:1200px;margin:0 auto;}
-  .sec__head{max-width:660px;}
-  .sec__title{font-family:var(--font-sans);font-weight:700;font-size:clamp(28px,4vw,38px);letter-spacing:-0.018em;color:var(--text-strong);margin:12px 0 0;line-height:1.1;}
-  .sec__sub{font-size:16px;color:var(--text-muted);margin:14px 0 0;}
+  /* work */
+  .work{padding:96px 0;}
+  .work__grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:44px;align-items:start;}
+  .study{display:block;color:inherit;text-decoration:none!important;}
+  .study img{width:100%;height:auto;border-radius:12px;border:1px solid var(--border-default);}
+  .study h3{font-size:19px;font-weight:600;margin:18px 0 0;}
+  .study p{font-size:16px;color:var(--gray-600);margin:6px 0 0;}
+  .study:hover h3{color:var(--brand-red);}
+  .work__note{font-size:15px;color:var(--gray-600);margin:32px 0 0;max-width:44em;}
 
-  /* why — problem / solution */
-  .why{background:var(--surface-default);border-top:1px solid var(--border-soft);border-bottom:1px solid var(--border-soft);}
-  .why__in{max-width:1200px;margin:0 auto;padding:72px 24px;}
-  .why__grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:36px;align-items:start;}
-  .why__col h3{display:flex;align-items:center;gap:10px;font-family:var(--font-mono);font-size:12px;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;margin:0 0 14px;}
-  .why__col p{font-size:15px;color:var(--text-muted);margin:0;line-height:1.65;}
-  .why__col--prob h3{color:var(--text-faint);}
-  .why__col--sol{background:var(--surface-canvas);border:1px solid var(--border-default);border-top:3px solid var(--brand-red);border-radius:var(--radius-sm);padding:26px 28px;}
-  .why__col--sol h3{color:var(--text-accent);}
-  .why__col--sol p{color:var(--text-default);}
+  /* steps */
+  .steps{padding:96px 0;background:var(--gray-50);}
+  .steps ol{list-style:none;margin:44px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:40px;counter-reset:s;}
+  .steps li{counter-increment:s;border-top:2px solid var(--gray-900);padding-top:20px;}
+  .steps li::before{content:counter(s);display:block;font-family:var(--font-display);font-weight:700;font-size:44px;line-height:1;color:var(--brand-red);margin-bottom:14px;}
+  .steps h3{font-size:20px;font-weight:600;margin:0;}
+  .steps p{font-size:16px;color:var(--gray-700);margin:8px 0 0;}
 
-  /* growth system — animated */
-  .process{background:var(--surface-canvas);}
-  .process__in{max-width:1200px;margin:0 auto;padding:72px 24px;}
-  .process__head{max-width:660px;margin-bottom:42px;}
-  .flow{display:flex;align-items:center;flex-wrap:wrap;gap:6px 0;}
-  .flow__step{display:flex;align-items:center;gap:10px;flex:none;}
-  .flow__node{width:34px;height:34px;border-radius:var(--radius-xs);display:flex;align-items:center;justify-content:center;font-family:var(--font-mono);font-size:14px;font-weight:600;border:1.5px solid var(--border-strong);background:var(--surface-default);color:var(--text-muted);transition:background .3s var(--ease),border-color .3s var(--ease),color .3s var(--ease);}
-  .flow__node svg{width:16px;height:16px;display:none;}
-  .flow__name{font-size:15px;font-weight:600;color:var(--text-strong);white-space:nowrap;}
-  .flow__conn{flex:1;min-width:24px;height:1.5px;background:var(--border-default);margin:0 12px;transition:background .3s var(--ease);}
-  .flow__step.done .flow__node{background:var(--text-strong);border-color:var(--text-strong);color:var(--surface-default);}
-  .flow__step.done .flow__node .num{display:none;}
-  .flow__step.done .flow__node svg{display:block;}
-  .flow__step.done + .flow__conn{background:var(--text-strong);}
-  .flow__step.active .flow__node{background:var(--brand-red);border-color:var(--brand-red);color:var(--text-on-accent);animation:pulse 1.5s ease-out infinite;}
-  .flow__step.idle .flow__name{color:var(--text-subtle);font-weight:500;}
-  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(132,9,2,0.4);}70%{box-shadow:0 0 0 10px rgba(132,9,2,0);}100%{box-shadow:0 0 0 0 rgba(132,9,2,0);}}
-  .process__cap{display:flex;align-items:baseline;gap:16px;margin-top:34px;padding-top:24px;border-top:1px solid var(--border-soft);min-height:60px;}
-  .process__now{font-family:var(--font-mono);font-size:11px;font-weight:500;letter-spacing:0.12em;text-transform:uppercase;color:var(--text-accent);flex:none;padding-top:4px;width:64px;}
-  .process__capt{font-family:var(--font-sans);font-weight:700;font-size:19px;color:var(--text-strong);}
-  .process__capd{font-size:15px;color:var(--text-muted);max-width:620px;}
+  /* team */
+  .team{padding:96px 0;}
+  .team__grid{display:grid;grid-template-columns:6fr 5fr;gap:48px;margin-top:44px;align-items:center;}
+  .team__photo{width:100%;height:auto;border-radius:12px;border:1px solid var(--border-default);background:#fff;}
+  .team__people{display:grid;gap:32px;}
+  .person h3{font-size:20px;font-weight:600;margin:0;}
+  .person__role{font-size:15px;color:var(--gray-600);margin:2px 0 0;}
+  .person p{font-size:16px;color:var(--gray-700);margin:10px 0 0;}
 
-  /* gains checklist */
-  .gains{display:grid;grid-template-columns:1fr 1fr;gap:14px 32px;margin-top:40px;}
-  .gain{display:flex;gap:13px;align-items:flex-start;padding:16px 0;border-top:1px solid var(--border-soft);}
-  .gain__ic{flex:none;width:22px;height:22px;border-radius:var(--radius-xs);background:var(--red-50);color:var(--brand-red);display:flex;align-items:center;justify-content:center;margin-top:1px;}
-  .gain__ic svg{width:14px;height:14px;}
-  .gain__t{font-size:16px;color:var(--text-default);font-weight:500;}
+  /* canada */
+  .canada{padding:80px 0;border-top:1px solid var(--border-soft);}
+  .canada__grid{display:grid;grid-template-columns:5fr 7fr;gap:56px;align-items:start;}
+  .canada ul{display:grid;gap:0;margin:0;}
+  .canada li{padding:16px 0;border-bottom:1px solid var(--border-default);font-size:16.5px;color:var(--gray-700);}
+  .canada li:first-child{border-top:1px solid var(--border-default);}
+  .canada li b{color:var(--text-strong);font-weight:600;}
+  .canada__fine{font-size:14.5px;color:var(--gray-600);margin:20px 0 0;}
 
-  /* services */
-  .services{background:var(--surface-default);border-top:1px solid var(--border-soft);border-bottom:1px solid var(--border-soft);}
-  .services__in{max-width:1200px;margin:0 auto;padding:72px 24px;}
-  .svc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:44px;}
-  .svc{background:var(--surface-canvas);border:1px solid var(--border-default);border-radius:var(--radius-sm);padding:24px 22px;display:flex;flex-direction:column;gap:12px;transition:border-color var(--ease) .12s;}
-  .svc:hover{border-color:var(--brand-red);}
-  .svc__tile{width:42px;height:42px;border-radius:var(--radius-xs);background:var(--brand-red);color:var(--brand-cream);display:flex;align-items:center;justify-content:center;}
-  .svc__tile svg{width:21px;height:21px;}
-  .svc__t{font-weight:600;font-size:17px;color:var(--text-strong);line-height:1.2;}
-  .svc__d{font-size:13.5px;color:var(--text-muted);line-height:1.55;flex:1;}
-  .svc__from{font-family:var(--font-mono);font-size:12px;font-weight:600;color:var(--text-accent);letter-spacing:0.03em;}
-  .svc__list{display:flex;flex-wrap:wrap;gap:5px;margin-top:2px;}
-  .svc__chip{font-family:var(--font-mono);font-size:10.5px;letter-spacing:0.02em;color:var(--text-subtle);background:var(--surface-sunken);border:1px solid var(--border-soft);border-radius:var(--radius-xs);padding:3px 7px;}
-
-  /* who — dark band */
-  .dark{background:var(--brand-navy);position:relative;overflow:hidden;}
-  .dark__motif{position:absolute;top:50%;right:-180px;transform:translateY(-50%);width:560px;height:560px;color:var(--slate-400);opacity:0.16;}
-  .dark__in{position:relative;max-width:1200px;margin:0 auto;padding:72px 24px;}
-  .dark__head{max-width:660px;}
-  .dark .eyebrow{color:var(--text-on-inverse-accent);}
-  .dark__t{font-family:var(--font-sans);font-weight:700;font-size:clamp(26px,4vw,34px);line-height:1.12;letter-spacing:-0.015em;color:var(--brand-cream);margin:12px 0 0;}
-  .dark__p{font-size:16px;color:var(--slate-300);margin:14px 0 0;max-width:620px;}
-  .who{display:grid;grid-template-columns:1fr 1fr;gap:12px 32px;margin-top:36px;}
-  .who__item{display:flex;gap:12px;align-items:flex-start;padding:15px 0;border-top:1px solid var(--border-inverse-strong);}
-  .who__ic{flex:none;width:22px;height:22px;color:var(--text-on-inverse-accent);margin-top:1px;}
-  .who__ic svg{width:18px;height:18px;}
-  .who__t{font-size:15.5px;color:var(--text-on-inverse);}
-  .dark__note{margin-top:30px;font-size:15px;color:var(--slate-300);font-style:italic;font-family:var(--font-serif);}
-
-  /* about / founders */
-  .founders{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:42px;}
-  .founder{display:flex;gap:20px;align-items:center;background:var(--surface-default);border:1px solid var(--border-default);border-radius:var(--radius-sm);padding:22px;}
-  .founder__photo{width:104px;height:104px;flex:none;border-radius:var(--radius-sm);}
-  .founder__name{font-family:var(--font-sans);font-weight:700;font-size:20px;color:var(--text-strong);}
-  .founder__role{font-family:var(--font-mono);font-size:12px;letter-spacing:0.06em;text-transform:uppercase;color:var(--text-accent);margin-top:4px;}
-  .founder__bio{font-size:14px;color:var(--text-muted);margin-top:10px;line-height:1.55;}
-
-  /* CTA */
-  .ctasec{max-width:1200px;margin:0 auto;padding:72px 24px;}
-  .band{position:relative;overflow:hidden;background:var(--surface-inverse);border-radius:var(--radius-md);padding:54px 44px;display:flex;align-items:center;justify-content:space-between;gap:32px;flex-wrap:wrap;}
-  .band__motif{position:absolute;top:-120px;right:-100px;width:420px;height:420px;color:var(--border-inverse-strong);opacity:0.5;}
-  .band__t{position:relative;font-family:var(--font-sans);font-weight:700;font-size:clamp(26px,4vw,32px);letter-spacing:-0.015em;color:var(--text-on-inverse);margin:0;max-width:560px;line-height:1.12;}
-  .band__s{position:relative;font-size:15px;color:var(--text-on-inverse-muted);margin:12px 0 0;}
-  .band__r{position:relative;}
-
-  /* footer */
-  .foot{display:flex;justify-content:space-between;align-items:center;max-width:1200px;margin:0 auto;padding:28px 24px;border-top:1px solid var(--border-soft);gap:16px;flex-wrap:wrap;}
-  .foot__c{font-family:var(--font-mono);font-size:12px;color:var(--text-faint);}
-  .foot__links{display:flex;gap:20px;flex-wrap:wrap;}
-  .foot__links a{font-size:13px;color:var(--text-muted);}
-  .foot__links a:hover{color:var(--text-accent);}
-
-  /* why stats */
-  .stats3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px;}
-  .stat3{border-top:3px solid var(--brand-red);background:var(--surface-canvas);border-left:1px solid var(--border-default);border-right:1px solid var(--border-default);border-bottom:1px solid var(--border-default);border-radius:var(--radius-sm);padding:20px 22px;}
-  .stat3__n{font-family:var(--font-sans);font-weight:700;font-size:38px;letter-spacing:-0.02em;color:var(--text-strong);line-height:1;}
-  .stat3__t{font-size:14.5px;color:var(--text-default);margin-top:10px;line-height:1.5;}
-  .stat3__s{font-family:var(--font-mono);font-size:11px;letter-spacing:0.04em;color:var(--text-faint);margin-top:10px;}
-  /* canada-first */
-  .cf{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px;}
-  .cf__c{background:var(--surface-default);border:1px solid var(--border-default);border-radius:var(--radius-sm);padding:22px;}
-  .cf__k{font-family:var(--font-mono);font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:var(--text-accent);}
-  .cf__t{font-weight:600;font-size:17px;color:var(--text-strong);margin-top:8px;line-height:1.25;}
-  .cf__d{font-size:14px;color:var(--text-muted);margin-top:8px;line-height:1.55;}
-  .cf__note{margin-top:22px;font-size:13.5px;color:var(--text-subtle);max-width:760px;}
-
-  /* ===== responsive ===== */
-  @media (max-width:980px){
-    .svc-grid{grid-template-columns:repeat(2,1fr);}
-    .cf{grid-template-columns:repeat(2,1fr);}
+  @media (max-width:900px){
+    .hero{padding:48px 0 64px;}
+    .belief__list,.steps ol{grid-template-columns:1fr;gap:28px;}
+    .orow{grid-template-columns:1fr;gap:12px;padding:24px 0;}
+    .orow .btn{margin-top:8px;justify-self:start;}
+    .work__grid,.team__grid,.canada__grid{grid-template-columns:1fr;gap:36px;}
+    .belief .wrap,.offers,.work,.steps,.team{padding-top:64px;padding-bottom:64px;}
   }
-  @media (max-width:860px){
-    .nav__links{display:none;}
-    .hero__grid{grid-template-columns:1fr;gap:32px;padding:44px 24px;}
-    .hero__photo{min-height:300px;}
-    .why__grid{grid-template-columns:1fr;gap:24px;}
-    .gains{grid-template-columns:1fr;}
-    .who{grid-template-columns:1fr;}
-    .stats3{grid-template-columns:1fr;}
-    .founders{grid-template-columns:1fr;}
-    .band{padding:36px 28px;}
-  }
-  @media (max-width:520px){
-    .svc-grid{grid-template-columns:1fr;}
-    .cf{grid-template-columns:1fr;}
-    .nav__right .btn--ghost{display:none;}
-    .founder{flex-direction:column;text-align:center;align-items:center;}
-  }
-  @media (prefers-reduced-motion:reduce){
-    html{scroll-behavior:auto;}
-    .flow__step.active .flow__node{animation:none;}
-  }
-</style>
-<style>
-
-.hC{position:relative;overflow:hidden;background:var(--surface-default);border-bottom:1px solid var(--border-soft);}
-.hC__pat{position:absolute;inset:0;width:100%;height:100%;color:var(--stone-300);opacity:.75;pointer-events:none;}
-.hC__in{position:relative;max-width:1200px;margin:0 auto;padding:78px 24px 26px;}
-.hC__top{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap;animation:cRise .8s cubic-bezier(.16,.84,.3,1) both;}
-.hC__top .eyebrow{white-space:nowrap}
-.hC__rule{flex:1;min-width:60px;height:1px;background:var(--border-default);transform-origin:left;animation:cRule 1.4s cubic-bezier(.16,.84,.3,1) .2s both;}
-@keyframes cRule{from{transform:scaleX(0)}to{transform:scaleX(1)}}
-.hC__t{font-family:var(--font-sans);font-weight:700;font-size:clamp(42px,8.2vw,104px);line-height:.94;letter-spacing:-.042em;color:var(--text-strong);margin:26px 0 0;max-width:16ch;}
-.hC__t .w{display:inline-block;animation:cRise .85s cubic-bezier(.16,.84,.3,1) both;}
-.hC__t em{font-family:var(--font-serif);font-style:italic;font-weight:400;color:var(--brand-red);}
-@keyframes cRise{from{opacity:0;transform:translate3d(0,26px,0)}to{opacity:1;transform:none}}
-.hC__bot{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:end;margin:40px 0 0;}
-.hC__p{font-size:17.5px;line-height:1.6;color:var(--text-muted);margin:0;max-width:52ch;animation:cRise .9s cubic-bezier(.16,.84,.3,1) .5s both;}
-.hC__tag{font-family:var(--font-serif);font-style:italic;font-size:18px;color:var(--text-accent);margin:14px 0 0;}
-.hC__side{animation:cRise .9s cubic-bezier(.16,.84,.3,1) .62s both;}
-.hC__cta{display:flex;gap:12px;flex-wrap:wrap;}
-.hC__trust{display:grid;gap:9px;margin:22px 0 0;font-size:13.5px;color:var(--text-muted);}
-.hC__trust span{display:inline-flex;align-items:center;gap:8px}
-.hC__trust svg{width:15px;height:15px;color:var(--brand-red)}
-.mq{position:relative;margin-top:44px;padding:16px 0;border-top:1px solid var(--border-soft);overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);}
-.mq__t{display:flex;width:max-content;gap:0;animation:mqRun 34s linear infinite;}
-.mq:hover .mq__t{animation-play-state:paused}
-@keyframes mqRun{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
-.mq__i{display:inline-flex;align-items:center;gap:12px;padding:0 26px;font-family:var(--font-sans);font-weight:600;font-size:clamp(17px,2.1vw,24px);letter-spacing:-.015em;color:var(--text-strong);white-space:nowrap;}
-.mq__i i{width:6px;height:6px;border-radius:50%;background:var(--brand-red);flex:none;}
-@media (max-width:900px){.hC__in{padding:56px 22px 20px}.hC__bot{grid-template-columns:1fr;gap:26px}.hC__t{max-width:none}}
-@media (prefers-reduced-motion:reduce){.hC__top,.hC__rule,.hC__t .w,.hC__p,.hC__side{animation:none!important}.mq__t{animation:none!important}}
 </style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
 
-<!-- ============ NAV ============ -->
-<nav class="nav">
+<nav class="nav" aria-label="Main">
   <a class="brand" href="/" aria-label="SyncReach home">
     <span class="brand__mark" data-globe-mark></span>
     <span class="brand__name"><b>SYNC</b><span>REACH</span></span>
   </a>
   <div class="nav__links">
-    <a href="/#system" aria-current="page">Growth System</a><a href="/services">Services</a><a href="/pricing">Pricing</a><a href="/blog">Blog</a><a href="/about">About</a><a href="/contact">Contact</a>
+    <a href="/services">Offers</a><a href="/design-studies/">Work</a><a href="/pricing">Pricing</a><a href="/about">About</a><a href="/blog">Blog</a>
   </div>
   <span class="nav__sp"></span>
   <div class="nav__right">
-    <a class="btn btn--sm btn--primary" href="/contact">Book a free consultation</a>
+    <a class="btn btn--sm btn--primary" href="/contact">Book a free call</a>
   </div>
 </nav>
 
 <main id="main">
 
+<section class="hero">
+  <div class="wrap">
+    <h1>Find the right tools. Then actually use them.</h1>
+    <p class="hero__lede">Most businesses don't need more software. They need the few tools that fit how they work, set up properly, and a team that knows how to use them. SyncReach does that for small and medium-sized businesses across Canada: websites, marketing and AI.</p>
+    <div class="hero__act">
+      <a class="btn btn--primary" href="/contact">Book a free call</a>
+      <a class="btn btn--secondary" href="#offers">See what we offer</a>
+    </div>
+    <p class="hero__note">Fixed prices in Canadian dollars. Websites start at $399.</p>
+  </div>
+</section>
 
-<!-- ============ HERO ============ -->
-<header class="hC">
-  <svg class="hC__pat" aria-hidden="true"><defs><pattern id="hcgrid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M.5 44V.5H44" fill="none" stroke="currentColor" stroke-width="1"/></pattern></defs><rect width="100%" height="100%" fill="url(#hcgrid)"/><g id="hcsq" fill="currentColor"></g></svg>
-  <div class="hC__in">
-    <div class="hC__top"><span class="eyebrow">Canadian digital team for SMEs</span><span class="hC__rule"></span><span style="font-family:var(--font-mono);font-size:11.5px;letter-spacing:.11em;text-transform:uppercase;color:var(--text-faint)">Est. 2024 · Ontario, Canada</span></div>
-    <h1 class="hC__t"><span class="w" style="animation-delay:0.100s">The</span> <span class="w" style="animation-delay:0.155s">digital</span> <span class="w" style="animation-delay:0.210s">team</span> <span class="w" style="animation-delay:0.265s">Canadian</span> <span class="w" style="animation-delay:0.320s">businesses</span> <span class="w" style="animation-delay:0.375s"><em>grow</em></span> <span class="w" style="animation-delay:0.430s">with.</span></h1>
-    <div class="hC__bot">
+<section class="belief" aria-labelledby="belief-title">
+  <div class="wrap">
+    <h2 id="belief-title">AI is a habit, not a purchase.</h2>
+    <p class="belief__intro">We don't just switch AI on and leave. We help your team build good habits around it: what to hand off, what to check, and what stays human. That is what makes it stick after we've gone.</p>
+    <div class="belief__list">
       <div>
-        <p class="hC__p">SyncReach designs, builds, maintains and markets websites, and automates the busywork behind them, for small and medium-sized businesses across Canada. One accountable team instead of five vendors.</p>
-        <p class="hC__tag">Your growth. Simplified with technology and AI.</p>
+        <h3>Start with the job, not the tool.</h3>
+        <p>We look at what eats your week first. Then we pick the smallest tool that fixes it, and often that's one you already pay for.</p>
       </div>
-      <div class="hC__side">
-        <div class="hC__cta">
-          <a class="btn btn--primary" href="/contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Book a free consultation</a>
-          <a class="btn btn--secondary" href="#system">See how it works</a>
-        </div>
-        <div class="hC__trust">
-          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13A4 4 0 0 1 16 11"/></svg>Canadian corporation · Billing in CAD · Canadian clients only</span>
-          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Built around CASL, PIPEDA, Quebec Law 25 and AODA</span>
-        </div>
+      <div>
+        <h3>A person stays in charge.</h3>
+        <p>AI can draft, sort and remind. Anything that reaches a customer or costs money gets checked by someone on your team.</p>
+      </div>
+      <div>
+        <h3>Teach it so it lasts.</h3>
+        <p>Every setup ends with a handover: a short written guide, and your team running it once while we watch.</p>
       </div>
     </div>
-    <div class="mq"><div class="mq__t"><span class="mq__i"><i></i>Websites</span><span class="mq__i"><i></i>E-commerce</span><span class="mq__i"><i></i>Website Care</span><span class="mq__i"><i></i>SEO &amp; AI Search</span><span class="mq__i"><i></i>Google Business Profile</span><span class="mq__i"><i></i>Email &amp; SMS</span><span class="mq__i"><i></i>Social Media</span><span class="mq__i"><i></i>Automation &amp; AI</span><span class="mq__i"><i></i>Branding</span><span class="mq__i"><i></i>English &amp; French</span><span class="mq__i"><i></i>Websites</span><span class="mq__i"><i></i>E-commerce</span><span class="mq__i"><i></i>Website Care</span><span class="mq__i"><i></i>SEO &amp; AI Search</span><span class="mq__i"><i></i>Google Business Profile</span><span class="mq__i"><i></i>Email &amp; SMS</span><span class="mq__i"><i></i>Social Media</span><span class="mq__i"><i></i>Automation &amp; AI</span><span class="mq__i"><i></i>Branding</span><span class="mq__i"><i></i>English &amp; French</span></div></div>
+    <p class="belief__src">About one in five Canadian small businesses has adopted AI, and another third are still exploring it (CFIB, August 2026). The gap is rarely the software.</p>
   </div>
-</header>
+</section>
 
-<!-- ============ WHY ============ -->
-<section class="why" id="why">
-  <div class="why__in">
-    <div class="sec__head">
-      <span class="eyebrow">Why SyncReach</span>
-      <h2 class="sec__title">Canadian businesses are online. Most are not getting the full return.</h2>
-      <p class="sec__sub">Nearly every small business in Canada has a website or a social profile. Far fewer have those tools connected, maintained and working together, and the owner rarely has the hours to fix it.</p>
-    </div>
-    <div class="stats3">
-      <div class="stat3"><div class="stat3__n">10%</div><div class="stat3__t">of small businesses that use digital tools have fully integrated them across their operations.</div><div class="stat3__s">CFIB, Digital Transformation report, 2025</div></div>
-      <div class="stat3"><div class="stat3__n">66%</div><div class="stat3__t">of small businesses using digital channels say lack of time is their biggest challenge.</div><div class="stat3__s">CFIB, Your Voice survey, Sept. 2025</div></div>
-      <div class="stat3"><div class="stat3__n">33%</div><div class="stat3__t">are exploring AI but have not put it to work yet. Only 21% have adopted it.</div><div class="stat3__s">CFIB, Your Voice survey, Aug. 2026</div></div>
-    </div>
-    <div class="why__grid">
-      <div class="why__col why__col--prob">
-        <h3><span data-globe-dot></span>The problem</h3>
-        <p>A website from one freelancer, social posts from another, an email tool nobody configured, and no one watching security updates. Disconnected effort produces inconsistent inquiries, slow follow-up and sites that quietly fall behind on speed, search and compliance.</p>
+<section class="offers" id="offers" aria-labelledby="offers-title">
+  <div class="wrap">
+    <h2 id="offers-title">Five things we do, at fixed prices.</h2>
+    <p class="offers__sub">Each one has a set scope and a set price, so you know what you're buying before we start. Pick one. Add another when you're ready.</p>
+    <div class="olist">
+      <div class="orow">
+        <div><h3>A one-page website</h3><p class="orow__for">For a new business, or one that has outgrown a social profile.</p></div>
+        <div><p class="orow__what">Home, about and contact on one fast, mobile-friendly page. Includes a contact form set up for Canada's anti-spam law, and two rounds of changes.</p><p class="orow__when">Live in about two weeks.</p></div>
+        <div class="orow__price">$399<small>one time</small></div>
+        <a class="btn btn--secondary btn--sm" href="/services#website">Details</a>
       </div>
-      <div class="why__col why__col--sol">
-        <h3>Our approach</h3>
-        <p>SyncReach works as your outsourced digital team. We build the website, keep it maintained and secure, get it found in search and AI answers, run the marketing, and connect it all with automation, so your website, marketing and follow-up work as one system that you own.</p>
+      <div class="orow">
+        <div><h3>Website care</h3><p class="orow__for">For any site you rely on and don't want to think about.</p></div>
+        <div><p class="orow__what">Hosting, with Canadian hosting available, plus security updates, backups and uptime monitoring.</p><p class="orow__when">Starts the week you sign.</p></div>
+        <div class="orow__price">$139<small>per month</small></div>
+        <a class="btn btn--secondary btn--sm" href="/services#care">Details</a>
+      </div>
+      <div class="orow">
+        <div><h3>Get found locally</h3><p class="orow__for">For businesses whose customers search before they call.</p></div>
+        <div><p class="orow__what">Your Google Business Profile tuned up, your site checked for search problems every month, and a plain report on what changed.</p><p class="orow__when">First report after 30 days.</p></div>
+        <div class="orow__price">$209<small>per month</small></div>
+        <a class="btn btn--secondary btn--sm" href="/services#local">Details</a>
+      </div>
+      <div class="orow">
+        <div><h3>A steady LinkedIn presence</h3><p class="orow__for">For owners who sell to other businesses.</p></div>
+        <div><p class="orow__what">Two written posts and two carousels a month, drafted with you and posted on schedule.</p><p class="orow__when">First posts within two weeks.</p></div>
+        <div class="orow__price">$209<small>per month</small></div>
+        <a class="btn btn--secondary btn--sm" href="/services#linkedin">Details</a>
+      </div>
+      <div class="orow">
+        <div><h3>Never miss an inquiry</h3><p class="orow__for">For teams where leads sit in an inbox for days.</p></div>
+        <div><p class="orow__what">One form that sends every inquiry to the right person with an instant reply, set up in the tools you already use, and taught to your team.</p><p class="orow__when">Running within a week.</p></div>
+        <div class="orow__price">$299<small>one time</small></div>
+        <a class="btn btn--secondary btn--sm" href="/services#inquiries">Details</a>
+      </div>
+    </div>
+    <div class="offers__more">
+      <p>Need something bigger, like a multi-page site, an online store, a bilingual site or a full automation? We quote those in writing, up to about $7,000.</p>
+      <a class="btn btn--secondary" href="/pricing">Build an estimate</a>
+    </div>
+  </div>
+</section>
+
+<section class="work" aria-labelledby="work-title">
+  <div class="wrap">
+    <h2 id="work-title">How we think, in two sites.</h2>
+    <div class="work__grid">
+      <a class="study" href="/design-studies/pilote/">
+        <img src="/design-studies/assets/pilote.jpg" alt="Pilote heating company website with a dial for entering the temperature in the house" width="1600" height="735" loading="lazy">
+        <h3>Pilote</h3>
+        <p>A heating company's site for the night the furnace quits, in English and French. You turn a dial to your house's temperature and it tells you if it can wait until morning.</p>
+      </a>
+      <a class="study" href="/design-studies/kilnbrook/">
+        <img src="/design-studies/assets/kilnbrook.jpg" alt="Kilnbrook School website with an illustration of a school beside a Toronto ravine" width="1600" height="780" loading="lazy">
+        <h3>Kilnbrook School</h3>
+        <p>Admissions for the parent who has four schools open in four tabs. It answers their questions in the order they ask them.</p>
+      </a>
+    </div>
+    <p class="work__note">These are design studies: concept sites we design for invented businesses to show how we approach a brief. They are not client work. <a href="/design-studies/">See all eight studies</a>.</p>
+  </div>
+</section>
+
+<section class="steps" aria-labelledby="steps-title">
+  <div class="wrap">
+    <h2 id="steps-title">How it works</h2>
+    <ol>
+      <li><h3>A free call</h3><p>We look at the tools you already pay for and what you'd like off your plate. No pitch deck.</p></li>
+      <li><h3>A fixed price, in writing</h3><p>One page: what we'll do, what it costs in Canadian dollars, and when it's done.</p></li>
+      <li><h3>We build it, then teach it</h3><p>You get every login, a short guide, and a session with your team. You own what we build.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="team" aria-labelledby="team-title">
+  <div class="wrap">
+    <h2 id="team-title">Two founders, no account managers.</h2>
+    <div class="team__grid">
+      <img class="team__photo" src="/assets/syncreach-about.png" alt="Shadan and Behrad Boroumand, co-founders of SyncReach" width="1366" height="768" loading="lazy">
+      <div class="team__people">
+        <div class="person"><h3>Shadan Boroumand</h3><p class="person__role">Co-founder, client partnerships</p><p>Shadan runs strategy and client relationships, after years of managing client accounts and go-to-market work in the software industry.</p></div>
+        <div class="person"><h3>Behrad Boroumand</h3><p class="person__role">Co-founder, websites and automation</p><p>Behrad builds the websites, search setup and automations, drawing on years of hands-on technical and marketing work.</p></div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ============ GROWTH SYSTEM (animated) ============ -->
-<section class="process" id="system">
-  <div class="process__in">
-    <div class="process__head">
-      <span class="eyebrow">How an engagement runs</span>
-      <h2 class="sec__title">From discovery to done.</h2>
-      <p class="sec__sub">Every SyncReach engagement follows the same disciplined path, so you always know what is happening and what comes next.</p>
+<section class="canada" aria-labelledby="canada-title">
+  <div class="wrap canada__grid">
+    <div>
+      <h2 id="canada-title">A Canadian company, working to Canadian rules.</h2>
+      <p class="canada__fine">SyncReach Solutions Inc. is incorporated in Ontario and works only with businesses based in Canada. We set things up to meet these rules, but we're not a law firm, and this isn't legal advice.</p>
     </div>
-    <div class="flow" id="flow"></div>
-    <div class="process__cap">
-      <span class="process__now" id="flowNow">Step 1</span>
-      <span>
-        <span class="process__capt" id="flowTitle"></span><br>
-        <span class="process__capd" id="flowDesc"></span>
-      </span>
-    </div>
-  </div>
-</section>
-
-<!-- ============ GAINS ============ -->
-<section class="sec" id="gains">
-  <div class="sec__head">
-    <span class="eyebrow">What your business gains</span>
-    <h2 class="sec__title">Not just digital tools — measurable outcomes.</h2>
-    <p class="sec__sub">Our focus is on the business results that directly drive your growth and customer acquisition.</p>
-  </div>
-  <ul class="gains">
-    <li class="gain"><span class="gain__ic" data-check></span><span class="gain__t">More consistent, qualified inquiries from customers in your market</span></li>
-    <li class="gain"><span class="gain__ic" data-check></span><span class="gain__t">Faster response to every lead, call and booking request</span></li>
-    <li class="gain"><span class="gain__ic" data-check></span><span class="gain__t">Reduced administrative workload through automation</span></li>
-    <li class="gain"><span class="gain__ic" data-check></span><span class="gain__t">Higher conversion from website visitors to paying customers</span></li>
-    <li class="gain"><span class="gain__ic" data-check></span><span class="gain__t">Visibility in Google, Google Maps and AI-generated answers</span></li>
-    <li class="gain"><span class="gain__ic" data-check></span><span class="gain__t">A website that stays secure, current and compliant after launch</span></li>
-  </ul>
-</section>
-
-<!-- ============ SERVICES ============ -->
-<section class="services" id="services">
-  <div class="services__in">
-    <div class="sec__head">
-      <span class="eyebrow">What SyncReach offers</span>
-      <h2 class="sec__title">One team for your whole digital presence.</h2>
-      <p class="sec__sub">Hire us for one service or for all of them. Everything is designed to connect, and every engagement is scoped in writing and priced in Canadian dollars. <a href="/services">See all services</a>.</p>
-    </div>
-    <div class="svc-grid">
-      <div class="svc">
-        <span class="svc__tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></span>
-        <span class="svc__t">Websites &amp; E-commerce</span>
-        <span class="svc__d">Fast, mobile-first websites and online stores that earn trust and turn visitors into customers.</span>
-        <span class="svc__from">From $399 CAD</span>
-        <div class="svc__list"><span class="svc__chip">WordPress</span><span class="svc__chip">Shopify</span><span class="svc__chip">Bookings</span><span class="svc__chip">Mobile-first</span></div>
-      </div>
-      <div class="svc">
-        <span class="svc__tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>
-        <span class="svc__t">Website Care &amp; Security</span>
-        <span class="svc__d">Managed hosting, updates, backups, uptime and security monitoring, with Canadian hosting available.</span>
-        <div class="svc__list"><span class="svc__chip">Updates</span><span class="svc__chip">Backups</span><span class="svc__chip">Monitoring</span><span class="svc__chip">Support</span></div>
-      </div>
-      <div class="svc">
-        <span class="svc__tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.35-4.35"/></svg></span>
-        <span class="svc__t">SEO, Local &amp; AI Search</span>
-        <span class="svc__d">Get found on Google, Google Maps and in AI answers from ChatGPT, Gemini and Perplexity.</span>
-        <span class="svc__from">From $209 CAD/mo</span>
-        <div class="svc__list"><span class="svc__chip">Local SEO</span><span class="svc__chip">Google Business</span><span class="svc__chip">AEO</span><span class="svc__chip">Reporting</span></div>
-      </div>
-      <div class="svc">
-        <span class="svc__tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg></span>
-        <span class="svc__t">Email &amp; SMS Marketing</span>
-        <span class="svc__d">Newsletters, reminders and follow-up sequences, set up with CASL-compliant consent.</span>
-        <div class="svc__list"><span class="svc__chip">Newsletters</span><span class="svc__chip">Reminders</span><span class="svc__chip">CASL</span><span class="svc__chip">Automation</span></div>
-      </div>
-      <div class="svc">
-        <span class="svc__tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg></span>
-        <span class="svc__t">Social Media &amp; Content</span>
-        <span class="svc__d">Platform-ready content and articles that build credibility and feed your search visibility.</span>
-        <span class="svc__from">From $209 CAD/mo</span>
-        <div class="svc__list"><span class="svc__chip">Reels</span><span class="svc__chip">LinkedIn</span><span class="svc__chip">Blog</span><span class="svc__chip">Calendar</span></div>
-      </div>
-      <div class="svc">
-        <span class="svc__tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M9 2v6M15 2v6M12 8a5 5 0 0 0-5 5v3h10v-3a5 5 0 0 0-5-5zM12 16v6"/></svg></span>
-        <span class="svc__t">Automation, CRM &amp; AI</span>
-        <span class="svc__d">Online forms, booking, CRM and practical AI assistants that take hours of admin off your week.</span>
-        <span class="svc__from">From $299 CAD</span>
-        <div class="svc__list"><span class="svc__chip">Workflows</span><span class="svc__chip">CRM</span><span class="svc__chip">AI assistants</span><span class="svc__chip">Integrations</span></div>
-      </div>
-      <div class="svc">
-        <span class="svc__tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m12 19 7-7a4 4 0 0 0-5.66-5.66l-7 7a6 6 0 0 0 8.49 8.49"/><circle cx="7.5" cy="14.5" r="1"/></svg></span>
-        <span class="svc__t">Branding &amp; Design</span>
-        <span class="svc__d">A professional identity applied consistently across your website, social, signage and print.</span>
-        <div class="svc__list"><span class="svc__chip">Logo</span><span class="svc__chip">Identity</span><span class="svc__chip">Templates</span><span class="svc__chip">Guidelines</span></div>
-      </div>
-      <div class="svc">
-        <span class="svc__tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span>
-        <span class="svc__t">Compliance-Ready Digital</span>
-        <span class="svc__d">Accessibility, privacy, consent and French-language readiness built into the work, not bolted on.</span>
-        <div class="svc__list"><span class="svc__chip">AODA / WCAG</span><span class="svc__chip">Law 25</span><span class="svc__chip">PIPEDA</span><span class="svc__chip">Bilingual</span></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ WHO (dark band) ============ -->
-<section class="dark" id="who">
-  <span class="dark__motif" data-globe></span>
-  <div class="dark__in">
-    <div class="dark__head">
-      <span class="eyebrow">Who we serve</span>
-      <h2 class="dark__t">Built for Canadian small and medium-sized businesses.</h2>
-      <p class="dark__p">Small and medium-sized businesses make up more than 99% of employer businesses in Canada. We work with owner-led companies and growing teams in every province and territory, and we work only with businesses based in Canada.</p>
-    </div>
-    <ul class="who">
-      <li class="who__item"><span class="who__ic" data-arrow></span><span class="who__t">Professional services: law, accounting, consulting, real estate and insurance</span></li>
-      <li class="who__item"><span class="who__ic" data-arrow></span><span class="who__t">Clinics and wellness: dental, physio, chiropractic, med-spa and fitness</span></li>
-      <li class="who__item"><span class="who__ic" data-arrow></span><span class="who__t">Trades and home services: contractors, HVAC, landscaping and renovation</span></li>
-      <li class="who__item"><span class="who__ic" data-arrow></span><span class="who__t">Retail, e-commerce and Canadian-made brands selling coast to coast</span></li>
-      <li class="who__item"><span class="who__ic" data-arrow></span><span class="who__t">Restaurants, hospitality, tourism and local services</span></li>
-      <li class="who__item"><span class="who__ic" data-arrow></span><span class="who__t">Manufacturers, distributors and B2B firms building their domestic pipeline</span></li>
+    <ul>
+      <li><b>Billing.</b> Quotes and invoices in CAD, with GST/HST or QST shown separately.</li>
+      <li><b>Email and texts.</b> Forms and messages set up for CASL consent and unsubscribes.</li>
+      <li><b>Privacy.</b> Notices and cookie consent for PIPEDA and Quebec's Law 25.</li>
+      <li><b>Accessibility.</b> Sites built toward WCAG 2.2 AA, in line with Ontario's AODA.</li>
+      <li><b>Language.</b> French versions, professionally translated, when you serve Quebec.</li>
     </ul>
-    <p class="dark__note">If your website is outdated, your marketing is inconsistent, or you are spending evenings on admin a system could handle, we should talk.</p>
   </div>
 </section>
 
-<!-- ============ CANADA FIRST ============ -->
-<section class="sec" id="canada">
-  <div class="sec__head">
-    <span class="eyebrow">Canada-first by design</span>
-    <h2 class="sec__title">A Canadian company, working under Canadian rules.</h2>
-    <p class="sec__sub">SyncReach Solutions Inc. is incorporated in Ontario and serves clients in Canada exclusively. That focus shapes how we price, build and protect your work.</p>
-  </div>
-  <div class="cf">
-    <div class="cf__c"><div class="cf__k">Billing</div><div class="cf__t">Canadian dollars, Canadian taxes</div><div class="cf__d">Every proposal and invoice is in CAD, with GST/HST (and QST where applicable) shown separately. No exchange-rate surprises.</div></div>
-    <div class="cf__c"><div class="cf__k">Compliance</div><div class="cf__t">Built around Canadian law</div><div class="cf__d">Forms, email and SMS set up for CASL. Privacy notices and consent for PIPEDA and Quebec&rsquo;s Law 25. Accessibility work aligned to AODA and WCAG.</div></div>
-    <div class="cf__c"><div class="cf__k">Data</div><div class="cf__t">Canadian hosting options</div><div class="cf__d">Where your data lives matters to your customers. We can host your website and choose tools with Canadian data residency when you need it.</div></div>
-    <div class="cf__c"><div class="cf__k">Language</div><div class="cf__t">English and French ready</div><div class="cf__d">Bilingual site structures and professionally translated French content for businesses serving Quebec and francophone communities.</div></div>
-  </div>
-  <p class="cf__note">SyncReach is a digital services company, not a law firm. We build compliance-ready systems, but we do not provide legal advice. Your own legal advisor should confirm your obligations.</p>
-</section>
-
-<!-- ============ ABOUT ============ -->
-<section class="sec" id="about">
-  <div class="sec__head">
-    <span class="eyebrow">About us</span>
-    <h2 class="sec__title">Founded by siblings who build growth systems.</h2>
-    <p class="sec__sub">With over 10 years of combined experience helping businesses scale through technology, marketing and process optimization, SyncReach pairs business development with real technical depth. You work directly with the founders.</p>
-  </div>
-  <div class="founders">
-    <div class="founder">
-      <!-- replace with <img class="photo founder__photo" src="..." alt="Shadan Boroumand"> -->
-      <img class="photo founder__photo" src="/assets/syncreach-shadan-home.png" alt="Shadan Boroumand">
-      <div>
-        <div class="founder__name">Shadan Boroumand</div>
-        <div class="founder__role">Co-Founder</div>
-        <div class="founder__bio">Leads client partnerships and strategy, combining business development with hands-on project delivery to turn attention into customers.</div>
-      </div>
-    </div>
-    <div class="founder">
-      <!-- replace with <img class="photo founder__photo" src="..." alt="Behrad Boroumand"> -->
-      <img class="photo founder__photo" src="/assets/syncreach-behrad-home.png" alt="Behrad Boroumand">
-      <div>
-        <div class="founder__name">Behrad Boroumand</div>
-        <div class="founder__role">Co-Founder</div>
-        <div class="founder__bio">Leads websites, integrations and automation, wiring your site, marketing and follow-up into one system you control.</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ DESIGN STUDIES ============ -->
 <section class="ctasec">
   <div class="band">
-    <span class="band__motif" data-globe></span>
     <div>
-      <h3 class="band__t">See how we think, before you commission anything.</h3>
-      <p class="band__s">Our <a href="/design-studies/">design studies</a> take a real-world brief, work it through to a finished, functioning site, and leave the reasoning on the table.</p>
+      <h2 class="band__t">Tell us what's eating your week.</h2>
+      <p class="band__s">A free call with one of the founders. We'll tell you honestly if we're the right fit.</p>
     </div>
-    <div class="band__r"><a class="btn btn--light" href="/design-studies/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>View design studies</a></div>
+    <a class="btn btn--light" href="/contact">Book a free call</a>
   </div>
 </section>
 
-<!-- ============ CTA ============ -->
-<section class="ctasec">
-  <div class="band">
-    <span class="band__motif" data-globe></span>
-    <div>
-      <h3 class="band__t">Let's build the digital system your business needs.</h3>
-      <p class="band__s">A free consultation for Canadian businesses. No commitment.</p>
-    </div>
-    <div class="band__r"><a class="btn btn--light" href="/contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Book a free consultation</a></div>
-  </div>
-</section>
-
-<!-- ============ FOOTER ============ -->
 </main>
 
 <footer class="foot">
@@ -584,74 +313,15 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
     <span class="brand__name"><b>SYNC</b><span>REACH</span></span>
   </a>
   <div class="foot__links">
-    <a href="/">Home</a><a href="/services">Services</a><a href="/pricing">Pricing</a><a href="/blog">Blog</a><a href="/about">About</a><a href="/contact">Contact</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/security">Security</a><a href="/accessibility">Accessibility</a><a href="#" data-cookie-settings>Cookie settings</a><a href="mailto:admin@syncreach.io">admin@syncreach.io</a><a href="tel:+12892701009">+1 (289) 270-1009</a>
+    <a href="/services">Offers</a><a href="/design-studies/">Work</a><a href="/pricing">Pricing</a><a href="/about">About</a><a href="/blog">Blog</a><a href="/contact">Contact</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/security">Security</a><a href="/accessibility">Accessibility</a><a href="#" data-cookie-settings>Cookie settings</a>
   </div>
-  <span class="foot__c">© 2026 SyncReach Solutions Inc. · Ontario, Canada · Serving Canadian businesses only</span>
+  <span class="foot__c">© 2026 SyncReach Solutions Inc., Ontario, Canada. admin@syncreach.io, +1 (289) 270-1009</span>
 </footer>
 
 <script>
   var MARK = '<svg viewBox="0 0 100 100" fill="none" aria-hidden="true"><g stroke="currentColor" stroke-width="4" stroke-linecap="round"><circle cx="50" cy="50" r="44"/><line x1="50" y1="6" x2="50" y2="94"/><ellipse cx="50" cy="50" rx="22" ry="44"/><line x1="6" y1="50" x2="94" y2="50"/><line x1="11.34" y1="29" x2="88.66" y2="29"/><line x1="11.34" y1="71" x2="88.66" y2="71"/><line x1="19.8" y1="18" x2="80.2" y2="18"/><line x1="19.8" y1="82" x2="80.2" y2="82"/></g></svg>';
-  var GLOBE = '<svg viewBox="0 0 400 400" fill="none" aria-hidden="true"><g stroke="currentColor" stroke-width="1" stroke-linecap="round"><circle cx="200" cy="200" r="190"/><circle cx="200" cy="200" r="150"/><circle cx="200" cy="200" r="100"/><circle cx="200" cy="200" r="50"/><line x1="200" y1="10" x2="200" y2="390"/><line x1="10" y1="200" x2="390" y2="200"/><ellipse cx="200" cy="200" rx="95" ry="190"/><ellipse cx="200" cy="200" rx="160" ry="190"/><ellipse cx="200" cy="200" rx="190" ry="95"/><ellipse cx="200" cy="200" rx="190" ry="160"/><line x1="32" y1="120" x2="368" y2="120"/><line x1="32" y1="280" x2="368" y2="280"/><line x1="58" y1="70" x2="342" y2="70"/><line x1="58" y1="330" x2="342" y2="330"/><line x1="120" y1="32" x2="120" y2="368"/><line x1="280" y1="32" x2="280" y2="368"/></g></svg>';
-  var CHECK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>';
-  var ARROW = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
-  var DOT = '<svg viewBox="0 0 12 12" width="10" height="10"><rect width="12" height="12" rx="2" fill="currentColor" opacity="0.5"/></svg>';
   document.querySelectorAll('[data-globe-mark]').forEach(function(el){el.innerHTML=MARK;});
-  document.querySelectorAll('[data-globe]').forEach(function(el){el.innerHTML=GLOBE;});
-  document.querySelectorAll('[data-check]').forEach(function(el){el.innerHTML=CHECK;});
-  document.querySelectorAll('[data-arrow]').forEach(function(el){el.innerHTML=ARROW;});
-  document.querySelectorAll('[data-globe-dot]').forEach(function(el){el.innerHTML=DOT;});
-
-  // ---- Animated engagement process ----
-  var STAGES = [
-    {label:'Discovery', desc:"Map your workflows, your tools, and the busywork eating the week."},
-    {label:'Inventory', desc:"Catalog every system, integration point, and data source you run on."},
-    {label:'Planning', desc:"Design the automations and the rules they follow — reviewed with you."},
-    {label:'Execution', desc:"Build it and wire it into your existing tools. No rip-and-replace."},
-    {label:'Evaluation', desc:"Test with real customers and real workflows, and tune until it is reliable."},
-    {label:'Launch', desc:"Go live with your team, with guardrails and approvals in place."},
-    {label:'Care', desc:"Maintain, monitor and report: updates, security, results and hours saved."}
-  ];
-  var flow = document.getElementById('flow');
-  STAGES.forEach(function(s,i){
-    if(i>0){var c=document.createElement('span');c.className='flow__conn';flow.appendChild(c);}
-    var step=document.createElement('div');step.className='flow__step idle';
-    step.innerHTML='<span class="flow__node"><span class="num">'+(i+1)+'</span>'+CHECK+'</span><span class="flow__name">'+s.label+'</span>';
-    flow.appendChild(step);
-  });
-  var steps=flow.querySelectorAll('.flow__step');
-  var nowEl=document.getElementById('flowNow'), titleEl=document.getElementById('flowTitle'), descEl=document.getElementById('flowDesc');
-  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  function paint(cur){
-    var done = cur>=STAGES.length;
-    steps.forEach(function(st,i){
-      st.className='flow__step '+(done?'done':(i<cur?'done':i===cur?'active':'idle'));
-    });
-    var idx = done?STAGES.length-1:cur;
-    var a = STAGES[idx];
-    nowEl.textContent = done?'Live':('Step '+(idx+1));
-    titleEl.textContent = a.label; descEl.textContent = a.desc;
-  }
-  if(reduce){ paint(STAGES.length); }
-  else { var cur=0; paint(0); setInterval(function(){cur=(cur+1)%(STAGES.length+1);paint(cur);},1900); }
 </script>
 <script src="/assets/site.js"></script>
-<script>
-(()=>{const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
-const g=document.getElementById('hcsq');
-if(g){const svg=g.ownerSVGElement,S=44,N=26,rects=[];
-const place=r=>{const b=svg.getBoundingClientRect();
-r.setAttribute('x',Math.floor(Math.random()*b.width/S)*S+1);r.setAttribute('y',Math.floor(Math.random()*b.height/S)*S+1)};
-for(let i=0;i<N;i++){const r=document.createElementNS('http://www.w3.org/2000/svg','rect');
-r.setAttribute('width',S-1);r.setAttribute('height',S-1);r.setAttribute('opacity','0');place(r);g.appendChild(r);rects.push(r);
-if(!rm)r.anim=r.animate([{opacity:0},{opacity:.55},{opacity:0}],{duration:4200,delay:i*160,iterations:Infinity})}
-if(!rm){let tick=null;
-const run=on=>{rects.forEach(r=>r.anim&&(on?r.anim.play():r.anim.pause()));
-if(on&&!tick)tick=setInterval(()=>rects.forEach(place),4200);
-if(!on&&tick){clearInterval(tick);tick=null}};
-new IntersectionObserver(([e])=>run(e.isIntersecting),{threshold:0}).observe(svg)}}
-const mq=document.querySelector('.mq__t');
-if(mq&&!rm)new IntersectionObserver(([e])=>{mq.style.animationPlayState=e.isIntersecting?'running':'paused'},{threshold:0}).observe(mq.parentElement);
-})();
-</script>
 </body>
 </html>

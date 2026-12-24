@@ -56,7 +56,7 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css">
 <style>
   /* contact-page specific */
@@ -66,7 +66,7 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
   .form{display:grid;gap:18px;}
   .form__row{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
   .field{display:flex;flex-direction:column;gap:7px;}
-  .field label{font-family:var(--font-mono);font-size:11px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:var(--text-muted);}
+  .field label{font-family:var(--font-mono);font-size:11px;font-weight:500;text-transform:none;color:var(--text-muted);}
   .field label .req{color:var(--brand-red);margin-left:2px;}
   .field input,.field select,.field textarea{
     font-family:var(--font-sans);font-size:15px;color:var(--text-strong);
@@ -90,7 +90,7 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
   .info__item{position:relative;display:flex;gap:14px;align-items:flex-start;padding:16px 0;border-top:1px solid var(--border-soft);}
   .info__ic{flex:none;width:38px;height:38px;border-radius:var(--radius-xs);background:var(--red-50);color:var(--brand-red);display:flex;align-items:center;justify-content:center;}
   .info__ic svg{width:19px;height:19px;}
-  .info__k{font-family:var(--font-mono);font-size:10.5px;letter-spacing:0.1em;text-transform:uppercase;color:var(--text-faint);}
+  .info__k{font-family:var(--font-mono);font-size:10.5px;text-transform:none;color:var(--text-faint);}
   .info__v{font-size:16px;font-weight:600;color:var(--text-strong);margin-top:3px;}
   .info__v a{color:var(--text-strong);}
   .info__v a:hover{color:var(--text-accent);}
@@ -112,11 +112,11 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
     <span class="brand__name"><b>SYNC</b><span>REACH</span></span>
   </a>
   <div class="nav__links">
-    <a href="/#system">Growth System</a><a href="/services">Services</a><a href="/pricing">Pricing</a><a href="/blog">Blog</a><a href="/about">About</a><a href="/contact" aria-current="page">Contact</a>
+    <a href="/services">Offers</a><a href="/design-studies/">Work</a><a href="/pricing">Pricing</a><a href="/about">About</a><a href="/blog">Blog</a>
   </div>
   <span class="nav__sp"></span>
   <div class="nav__right">
-    <a class="btn btn--sm btn--primary" href="/contact">Book a free consultation</a>
+    <a class="btn btn--sm btn--primary" href="/contact">Book a free call</a>
   </div>
 </nav>
 
@@ -226,16 +226,15 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
           <label for="interest">I'm most interested in</label>
           <select id="interest" name="interest">
             <option value="" selected>Select one…</option>
-            <option>A new website or online store</option>
-            <option>Website care, hosting &amp; security</option>
-            <option>SEO, local search &amp; AI visibility</option>
-            <option>Marketing (email / SMS / social)</option>
-            <option>Automation, CRM &amp; AI</option>
-            <option>Branding &amp; design</option>
-            <option>Accessibility, privacy or French-language readiness</option>
-            <option>A full growth system</option>
-            <option>Not sure yet</option>
+            <option value="website">A one-page website ($399)</option>
+            <option value="care">Website care ($139/month)</option>
+            <option value="local">Get found locally ($209/month)</option>
+            <option value="linkedin">A steady LinkedIn presence ($209/month)</option>
+            <option value="inquiries">Never miss an inquiry ($299)</option>
+            <option value="bigger">A bigger project</option>
+            <option value="unsure">Not sure yet</option>
           </select>
+          <script>try{var o=new URLSearchParams(location.search).get('offer');var s=document.getElementById('interest');if(o&&s.querySelector('option[value="'+o+'"]'))s.value=o;}catch(e){}</script>
         </div>
       </div>
 
@@ -286,9 +285,9 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
     <span class="brand__name"><b>SYNC</b><span>REACH</span></span>
   </a>
   <div class="foot__links">
-    <a href="/">Home</a><a href="/services">Services</a><a href="/pricing">Pricing</a><a href="/blog">Blog</a><a href="/about">About</a><a href="/contact">Contact</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/security">Security</a><a href="/accessibility">Accessibility</a><a href="#" data-cookie-settings>Cookie settings</a><a href="mailto:admin@syncreach.io">admin@syncreach.io</a><a href="tel:+12892701009">+1 (289) 270-1009</a>
+    <a href="/services">Offers</a><a href="/design-studies/">Work</a><a href="/pricing">Pricing</a><a href="/about">About</a><a href="/blog">Blog</a><a href="/contact">Contact</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/security">Security</a><a href="/accessibility">Accessibility</a><a href="#" data-cookie-settings>Cookie settings</a>
   </div>
-  <span class="foot__c">© 2026 SyncReach Solutions Inc. · Ontario, Canada · Serving Canadian businesses only</span>
+  <span class="foot__c">© 2026 SyncReach Solutions Inc., Ontario, Canada. admin@syncreach.io, +1 (289) 270-1009</span>
 </footer>
 
 <script src="assets/site.js"></script>

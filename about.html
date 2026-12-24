@@ -59,7 +59,7 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css">
 <style>
   /* about-page specific */
@@ -69,8 +69,8 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
   .prose{max-width:680px;}
   .prose p{font-size:17px;color:var(--text-default);margin:0 0 18px;line-height:1.7;}
   .prose p.muted{color:var(--text-muted);}
-  .pull{font-family:var(--font-serif);font-style:italic;font-size:clamp(22px,3vw,27px);line-height:1.4;color:var(--text-strong);border-left:3px solid var(--brand-red);padding:6px 0 6px 24px;margin:30px 0;}
-  .pull .ac{color:var(--text-accent);}
+  .pull{font-family:var(--font-display);font-weight:600;font-size:clamp(22px,3vw,28px);line-height:1.4;color:var(--text-strong);border-left:3px solid var(--brand-red);padding:6px 0 6px 24px;margin:30px 0;}
+  .pull .ac{color:inherit;}
 
   /* values */
   .values{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:42px;}
@@ -88,10 +88,10 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
   .founder__photo img{width:100%;height:100%;object-fit:cover;display:block;}
   .founder__body{padding:24px 26px;}
   .founder__name{font-family:var(--font-sans);font-weight:700;font-size:22px;color:var(--text-strong);}
-  .founder__role{font-family:var(--font-mono);font-size:12px;letter-spacing:0.06em;text-transform:uppercase;color:var(--text-accent);margin-top:5px;}
+  .founder__role{font-family:var(--font-mono);font-size:12px;text-transform:none;color:var(--text-accent);margin-top:5px;}
   .founder__bio{font-size:15px;color:var(--text-muted);margin-top:14px;line-height:1.6;}
 
-  .achieve-label{font-family:var(--font-mono);font-size:11px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:var(--text-faint);margin:20px 0 10px;}
+  .achieve-label{font-family:var(--font-mono);font-size:11px;font-weight:500;text-transform:none;color:var(--text-faint);margin:20px 0 10px;}
   .achieve-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:11px;}
   .achieve-list li{position:relative;padding-left:24px;font-size:14px;color:var(--text-default);line-height:1.55;}
   .achieve-list li strong{color:var(--text-strong);}
@@ -132,11 +132,11 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
     <span class="brand__name"><b>SYNC</b><span>REACH</span></span>
   </a>
   <div class="nav__links">
-    <a href="/#system">Growth System</a><a href="/services">Services</a><a href="/pricing">Pricing</a><a href="/blog">Blog</a><a href="/about" aria-current="page">About</a><a href="/contact">Contact</a>
+    <a href="/services">Offers</a><a href="/design-studies/">Work</a><a href="/pricing">Pricing</a><a href="/about" aria-current="page">About</a><a href="/blog">Blog</a>
   </div>
   <span class="nav__sp"></span>
   <div class="nav__right">
-    <a class="btn btn--sm btn--primary" href="/contact">Book a free consultation</a>
+    <a class="btn btn--sm btn--primary" href="/contact">Book a free call</a>
   </div>
 </nav>
 
@@ -286,9 +286,9 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
     <span class="brand__name"><b>SYNC</b><span>REACH</span></span>
   </a>
   <div class="foot__links">
-    <a href="/">Home</a><a href="/services">Services</a><a href="/pricing">Pricing</a><a href="/blog">Blog</a><a href="/about">About</a><a href="/contact">Contact</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/security">Security</a><a href="/accessibility">Accessibility</a><a href="#" data-cookie-settings>Cookie settings</a><a href="mailto:admin@syncreach.io">admin@syncreach.io</a><a href="tel:+12892701009">+1 (289) 270-1009</a>
+    <a href="/services">Offers</a><a href="/design-studies/">Work</a><a href="/pricing">Pricing</a><a href="/about">About</a><a href="/blog">Blog</a><a href="/contact">Contact</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/security">Security</a><a href="/accessibility">Accessibility</a><a href="#" data-cookie-settings>Cookie settings</a>
   </div>
-  <span class="foot__c">© 2026 SyncReach Solutions Inc. · Ontario, Canada · Serving Canadian businesses only</span>
+  <span class="foot__c">© 2026 SyncReach Solutions Inc., Ontario, Canada. admin@syncreach.io, +1 (289) 270-1009</span>
 </footer>
 
 <script src="assets/site.js"></script>

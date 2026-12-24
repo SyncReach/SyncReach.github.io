@@ -41,7 +41,7 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css">
 <style>
   /* pricing-page specific */
@@ -58,11 +58,11 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
   .cat.open .cat__body{display:block;}
   .field{margin-top:18px;}
   .field:first-child{margin-top:20px;}
-  .field__label{font-family:var(--font-mono);font-size:11px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:var(--text-faint);margin-bottom:8px;display:block;}
+  .field__label{font-family:var(--font-mono);font-size:11px;font-weight:500;text-transform:none;color:var(--text-faint);margin-bottom:8px;display:block;}
   .field select{width:100%;font-family:var(--font-sans);font-size:14.5px;color:var(--text-default);background:var(--surface-raised);border:1px solid var(--border-default);border-radius:var(--radius-xs);padding:11px 14px;cursor:pointer;}
   .field__desc{font-size:13.5px;color:var(--text-muted);margin-top:9px;line-height:1.55;}
   .field__desc ul{margin:6px 0 0 18px;padding:0;}
-  .field__badge{display:inline-block;font-family:var(--font-mono);font-size:10.5px;letter-spacing:0.06em;text-transform:uppercase;color:var(--text-accent);background:var(--red-50);border:1px solid var(--red-100);border-radius:var(--radius-xs);padding:2px 8px;margin-top:8px;}
+  .field__badge{display:inline-block;font-family:var(--font-mono);font-size:10.5px;text-transform:none;color:var(--text-accent);background:var(--red-50);border:1px solid var(--red-100);border-radius:var(--radius-xs);padding:2px 8px;margin-top:8px;}
   .addons{display:grid;grid-template-columns:1fr 1fr;gap:9px;}
   .addon{display:flex;align-items:flex-start;gap:10px;padding:11px 12px;border:1px solid var(--border-soft);border-radius:var(--radius-xs);cursor:pointer;}
   .addon input{margin-top:2px;flex:none;}
@@ -94,8 +94,8 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
   .lead__d{font-size:12.5px;color:var(--text-on-inverse-muted);margin-top:5px;line-height:1.5;}
   .lead input{width:100%;font-family:var(--font-sans);font-size:14px;color:var(--text-on-inverse);background:rgba(255,255,255,0.06);border:1px solid var(--border-inverse-strong);border-radius:var(--radius-xs);padding:10px 12px;margin-top:10px;}
   .lead input::placeholder{color:var(--text-on-inverse-muted);}
-  .lead button{width:100%;margin-top:14px;font-family:var(--font-sans);font-weight:600;font-size:14px;color:var(--text-on-accent);background:var(--brand-red);border:1px solid var(--brand-red);border-radius:var(--radius-xs);padding:12px;cursor:pointer;}
-  .lead button:hover{background:var(--red-600);}
+  .lead button{width:100%;margin-top:14px;font-family:var(--font-sans);font-weight:600;font-size:15px;color:var(--brand-red);background:#fff;border:1px solid #fff;border-radius:var(--radius-xs);padding:12px;cursor:pointer;}
+  .lead button:hover{background:var(--red-50);}
   .lead button:disabled{opacity:0.6;cursor:default;}
   #lead-success{display:none;text-align:center;padding:10px 0;}
   #lead-success .ic{width:36px;height:36px;margin:0 auto 10px;color:var(--success);}
@@ -119,11 +119,11 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
     <span class="brand__name"><b>SYNC</b><span>REACH</span></span>
   </a>
   <div class="nav__links">
-    <a href="/#system">Growth System</a><a href="/services">Services</a><a href="/pricing" aria-current="page">Pricing</a><a href="/blog">Blog</a><a href="/about">About</a><a href="/contact">Contact</a>
+    <a href="/services">Offers</a><a href="/design-studies/">Work</a><a href="/pricing" aria-current="page">Pricing</a><a href="/about">About</a><a href="/blog">Blog</a>
   </div>
   <span class="nav__sp"></span>
   <div class="nav__right">
-    <a class="btn btn--sm btn--primary" href="/contact">Book a free consultation</a>
+    <a class="btn btn--sm btn--primary" href="/contact">Book a free call</a>
   </div>
 </nav>
 
@@ -202,9 +202,9 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
     <span class="brand__name"><b>SYNC</b><span>REACH</span></span>
   </a>
   <div class="foot__links">
-    <a href="/">Home</a><a href="/services">Services</a><a href="/pricing">Pricing</a><a href="/blog">Blog</a><a href="/about">About</a><a href="/contact">Contact</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/security">Security</a><a href="/accessibility">Accessibility</a><a href="#" data-cookie-settings>Cookie settings</a><a href="mailto:admin@syncreach.io">admin@syncreach.io</a><a href="tel:+12892701009">+1 (289) 270-1009</a>
+    <a href="/services">Offers</a><a href="/design-studies/">Work</a><a href="/pricing">Pricing</a><a href="/about">About</a><a href="/blog">Blog</a><a href="/contact">Contact</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/security">Security</a><a href="/accessibility">Accessibility</a><a href="#" data-cookie-settings>Cookie settings</a>
   </div>
-  <span class="foot__c">© 2026 SyncReach Solutions Inc. · Ontario, Canada · Serving Canadian businesses only</span>
+  <span class="foot__c">© 2026 SyncReach Solutions Inc., Ontario, Canada. admin@syncreach.io, +1 (289) 270-1009</span>
 </footer>
 
 <script>
