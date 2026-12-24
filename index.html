@@ -62,31 +62,58 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
   .wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px;}
 
   /* hero */
-  .hero{padding:64px 0 80px;border-bottom:1px solid var(--border-soft);}
-  .hero__grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:56px;align-items:start;}
-  .hero h1{font-family:var(--font-display);font-weight:700;font-size:clamp(46px,6.6vw,88px);line-height:.95;letter-spacing:-0.025em;margin:0;max-width:11ch;}
+  .hero{padding:48px 0 72px;border-bottom:1px solid var(--border-soft);}
+  .hero__grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:center;}
+  .hero h1{font-family:var(--font-display);font-weight:700;font-size:clamp(46px,5.6vw,80px);line-height:.95;letter-spacing:-0.025em;margin:0;max-width:11ch;}
   .hero__lede{font-size:clamp(17px,1.5vw,20px);line-height:1.55;color:var(--gray-700);max-width:32em;margin:28px 0 0;}
   .hero__act{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;}
   .hero__note{font-size:15px;color:var(--gray-600);margin:16px 0 0;}
 
-  /* finder: the one interactive moment in the first screen */
-  .finder{border:1px solid var(--gray-200);border-radius:12px;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.05),0 12px 32px -16px rgba(0,0,0,.18);overflow:hidden;}
-  .finder__q{font-family:var(--font-display);font-weight:700;font-size:26px;line-height:1.1;margin:0;padding:22px 22px 0;}
-  .finder__opts{display:flex;flex-wrap:wrap;gap:8px;padding:16px 22px 22px;}
-  .finder__opt{font:inherit;font-size:14.5px;font-weight:500;line-height:1.3;text-align:left;color:var(--text-strong);background:#fff;border:1px solid var(--gray-300);border-radius:8px;padding:9px 12px;cursor:pointer;transition:background .12s var(--ease),border-color .12s var(--ease),color .12s var(--ease);}
-  .finder__opt:hover{border-color:var(--text-strong);}
-  .finder__opt[aria-pressed="true"]{background:var(--brand-red);border-color:var(--brand-red);color:#fff;}
-  .finder__ans{background:var(--gray-50);border-top:1px solid var(--gray-200);padding:20px 22px 22px;}
-  .finder__tool{font-size:20px;font-weight:600;color:var(--text-strong);margin:0;}
-  .finder__price{font-family:var(--font-display);font-weight:700;font-size:34px;line-height:1;color:var(--text-strong);margin:8px 0 0;}
-  .finder__price span{font-family:var(--font-sans);font-weight:400;font-size:14px;color:var(--gray-600);}
-  .finder__dl{margin:16px 0 18px;display:grid;gap:10px;}
-  .finder__dl div{display:grid;grid-template-columns:112px 1fr;gap:12px;}
-  .finder__dl dt{font-size:14px;font-weight:600;color:var(--text-strong);}
-  .finder__dl dd{margin:0;font-size:15px;line-height:1.5;color:var(--gray-700);}
-  .finder__more{font-size:14.5px;font-weight:500;margin-left:14px;}
-  .finder__ans.is-new .finder__tool,.finder__ans.is-new .finder__price{animation:finderIn .22s var(--ease);}
-  @keyframes finderIn{from{opacity:.25;transform:translateY(3px)}to{opacity:1;transform:none}}
+  /* week board: the interactive first screen */
+  .wk{border:1px solid var(--gray-200);border-radius:14px;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.04),0 24px 48px -24px rgba(60,10,5,.28);padding:22px 22px 18px;}
+  .wk__top{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;}
+  .wk__title{font-family:var(--font-display);font-weight:700;font-size:24px;line-height:1.1;margin:0;}
+  .wk__hint{font-size:14px;color:var(--gray-600);margin:4px 0 0;}
+  .wk__meter{margin:0;text-align:right;line-height:1;white-space:nowrap;}
+  .wk__hrs{display:block;font-family:var(--font-display);font-weight:700;font-size:46px;letter-spacing:-.02em;color:var(--text-strong);transition:color .3s var(--ease);}
+  .wk__unit{font-size:13px;color:var(--gray-600);}
+  .wk.is-light .wk__hrs{color:var(--brand-red);}
+  .wk__bar{height:6px;border-radius:3px;background:var(--gray-100);margin:14px 0 16px;overflow:hidden;}
+  .wk__bar span{display:block;height:100%;width:100%;background:var(--gray-900);border-radius:3px;transform-origin:left;transition:transform .6s var(--ease),background .3s;}
+  .wk.is-light .wk__bar span{background:var(--brand-red);}
+  .wk__board{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;}
+  .wk__day{display:flex;flex-direction:column;gap:6px;min-width:0;}
+  .wk__dname{font-size:12.5px;font-weight:600;color:var(--gray-600);padding:0 2px 2px;}
+  .wk__t{position:relative;border-radius:8px;background:var(--gray-100);border:1px solid var(--gray-200);padding:7px 8px 8px;font-size:12.5px;line-height:1.3;color:var(--text-strong);overflow:hidden;
+        transition:background .35s var(--ease),border-color .35s var(--ease),color .35s var(--ease),opacity .35s var(--ease),padding .35s var(--ease);}
+  .wk__t b{display:block;font-weight:600;}
+  .wk__t i{display:block;font-style:normal;color:var(--gray-600);font-size:11.5px;margin-top:2px;}
+  .wk__t s{display:none;}
+  .wk__t.is-done{background:var(--red-50);border-color:#F1CFC8;color:var(--brand-red);}
+  .wk__t.is-done b{text-decoration:line-through;text-decoration-thickness:1.5px;opacity:.75;}
+  .wk__t.is-done i{display:none;}
+  .wk__t.is-done s{display:block;text-decoration:none;font-size:11.5px;font-weight:600;margin-top:2px;color:var(--brand-red);}
+  .wk__t.is-done::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(255,255,255,.8),transparent);transform:translateX(-100%);animation:wkSweep .6s var(--ease) 1;}
+  @keyframes wkSweep{to{transform:translateX(100%)}}
+  .wk__fixes{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;padding-top:16px;border-top:1px solid var(--gray-100);}
+  .wk__fix{display:inline-flex;align-items:center;gap:9px;font:inherit;font-size:14px;font-weight:500;color:var(--text-strong);background:#fff;border:1px solid var(--gray-300);border-radius:999px;padding:7px 13px 7px 8px;cursor:pointer;transition:border-color .15s,background .15s;}
+  .wk__fix:hover{border-color:var(--text-strong);}
+  .wk__fix em{font-style:normal;font-size:12.5px;color:var(--gray-600);}
+  .wk__sw{position:relative;width:28px;height:16px;border-radius:999px;background:var(--gray-300);flex:none;transition:background .2s var(--ease);}
+  .wk__sw::after{content:"";position:absolute;top:2px;left:2px;width:12px;height:12px;border-radius:50%;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.25);transition:transform .2s var(--ease);}
+  .wk__fix[aria-pressed="true"]{border-color:var(--brand-red);background:var(--red-50);}
+  .wk__fix[aria-pressed="true"] .wk__sw{background:var(--brand-red);}
+  .wk__fix[aria-pressed="true"] .wk__sw::after{transform:translateX(12px);}
+  .wk__fix[aria-pressed="true"] em{color:var(--brand-red);}
+  .wk__out{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:14px;}
+  .wk__setup{margin:0;font-size:14.5px;color:var(--gray-700);}
+  .wk__setup b{color:var(--text-strong);}
+  .wk__fine{font-size:12px;color:var(--gray-500);margin:12px 0 0;}
+  .wk__fix:first-child:not([aria-pressed="true"]) .wk__sw{animation:wkNudge 1.8s var(--ease) 1.2s 2;}
+  @keyframes wkNudge{0%,100%{box-shadow:0 0 0 0 rgba(132,9,2,0)}50%{box-shadow:0 0 0 5px rgba(132,9,2,.18)}}
+  @media (prefers-reduced-motion:reduce){.wk__t.is-done::after,.wk__fix .wk__sw{animation:none!important}}
+  @media (max-width:1100px){.wk__board{grid-template-columns:repeat(3,minmax(0,1fr))}.wk__day:nth-child(n+4){display:none}}
+  @media (max-width:560px){.wk{padding:18px 16px 14px}.wk__hrs{font-size:38px}.wk__board{grid-template-columns:repeat(2,minmax(0,1fr))}.wk__day:nth-child(n+3){display:none}.wk__out{flex-direction:column;align-items:flex-start}}
 
   /* beliefs (the one loud section) */
   .belief{background:var(--brand-red);color:#fff;}
@@ -153,7 +180,6 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
   @media (max-width:900px){
     .hero{padding:40px 0 56px;}
     .hero__grid{grid-template-columns:1fr;gap:36px;}
-    .finder__dl div{grid-template-columns:1fr;gap:2px;}
     .belief__list,.steps ol{grid-template-columns:1fr;gap:28px;}
     .orow{grid-template-columns:1fr;gap:12px;padding:24px 0;}
     .orow .btn{margin-top:8px;justify-self:start;}
@@ -185,7 +211,7 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
   <div class="wrap hero__grid">
     <div class="hero__main">
       <h1>Find the right tools. Then actually use them.</h1>
-      <p class="hero__lede">Most businesses don't need more software. They need the few tools that fit how they work, set up properly, and a team that knows how to use them. SyncReach does that for small and medium-sized businesses across Canada: websites, marketing and AI.</p>
+      <p class="hero__lede">Most businesses don't need more software. They need a few tools that fit how they work, set up properly, and a team that knows how to use them. SyncReach does that for businesses across Canada.</p>
       <div class="hero__act">
         <a class="btn btn--primary" href="/contact">Book a free call</a>
         <a class="btn btn--secondary" href="#offers">See what we offer</a>
@@ -193,25 +219,28 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
       <p class="hero__note">Fixed prices in Canadian dollars. Websites start at $399.</p>
     </div>
 
-    <div class="finder" aria-labelledby="finder-q">
-      <h2 class="finder__q" id="finder-q">What's eating your week?</h2>
-      <div class="finder__opts" role="group" aria-labelledby="finder-q">
-        <button type="button" class="finder__opt" data-k="inquiries" aria-pressed="true">Inquiries sit unanswered for days</button>
-        <button type="button" class="finder__opt" data-k="local" aria-pressed="false">People can't find us on Google</button>
-        <button type="button" class="finder__opt" data-k="website" aria-pressed="false">We have no website, or it's embarrassing</button>
-        <button type="button" class="finder__opt" data-k="care" aria-pressed="false">Our site breaks and nobody fixes it</button>
-        <button type="button" class="finder__opt" data-k="linkedin" aria-pressed="false">We should post on LinkedIn, but don't</button>
+    <div class="wk" aria-labelledby="wk-title">
+      <div class="wk__top">
+        <div>
+          <h2 class="wk__title" id="wk-title">A typical week of busywork</h2>
+          <p class="wk__hint">Switch on a fix and watch the week change.</p>
+        </div>
+        <p class="wk__meter" aria-live="polite"><span class="wk__hrs" id="wk-hrs">12.5</span><span class="wk__unit">hours left</span></p>
       </div>
-      <div class="finder__ans" aria-live="polite">
-        <p class="finder__tool" id="finder-tool">Never miss an inquiry</p>
-        <p class="finder__price" id="finder-price">$299 <span>one time</span></p>
-        <dl class="finder__dl">
-          <div><dt>We set up</dt><dd id="finder-set">One form that sends every inquiry to the right person, with an instant reply to the customer.</dd></div>
-          <div><dt>Your team learns</dt><dd id="finder-learn">How to answer, hand off and close an inquiry inside the tools you already use.</dd></div>
-        </dl>
-        <a class="btn btn--primary btn--sm" id="finder-cta" href="/contact?offer=inquiries">Ask about this</a>
-        <a class="finder__more" id="finder-more" href="/services#inquiries">What's included</a>
+      <div class="wk__bar" aria-hidden="true"><span id="wk-bar"></span></div>
+      <div class="wk__board" id="wk-board"></div>
+      <div class="wk__fixes" role="group" aria-label="Fixes">
+        <button type="button" class="wk__fix" data-k="inquiries" aria-pressed="false"><span class="wk__sw" aria-hidden="true"></span>Answer every inquiry<em>$299</em></button>
+        <button type="button" class="wk__fix" data-k="website" aria-pressed="false"><span class="wk__sw" aria-hidden="true"></span>A real website<em>$399</em></button>
+        <button type="button" class="wk__fix" data-k="local" aria-pressed="false"><span class="wk__sw" aria-hidden="true"></span>Get found on Google<em>$209/mo</em></button>
+        <button type="button" class="wk__fix" data-k="care" aria-pressed="false"><span class="wk__sw" aria-hidden="true"></span>Someone minds the site<em>$139/mo</em></button>
+        <button type="button" class="wk__fix" data-k="linkedin" aria-pressed="false"><span class="wk__sw" aria-hidden="true"></span>LinkedIn, done<em>$209/mo</em></button>
       </div>
+      <div class="wk__out">
+        <p class="wk__setup" id="wk-setup">Your setup: nothing yet.</p>
+        <a class="btn btn--primary btn--sm" id="wk-cta" href="/contact">Ask about this setup</a>
+      </div>
+      <p class="wk__fine">An illustrative week for a small service business, not client data.</p>
     </div>
   </div>
 </section>
@@ -369,26 +398,59 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
 </script>
 <script>
 (function(){
-  var D={
-    inquiries:['Never miss an inquiry','$299','one time','One form that sends every inquiry to the right person, with an instant reply to the customer.','How to answer, hand off and close an inquiry inside the tools you already use.'],
-    local:['Get found locally','$209','per month','Your Google Business Profile completed and kept current, plus monthly checks of your site for search problems.','What to post on your profile, and how to ask happy customers for reviews.'],
-    website:['A one-page website','$399','one time','One fast, mobile-friendly page with your home, about and contact sections, and a contact form that follows CASL.','How to update your own text and photos without calling anyone.'],
-    care:['Website care','$139','per month','Hosting, security updates, backups and uptime monitoring, with a fix when something breaks.','Nothing, and that is the point. You get a plain note when something needed attention.'],
-    linkedin:['A steady LinkedIn presence','$209','per month','Two written posts and two carousels a month, drafted with you and posted on schedule.','How to turn a client question into a post in ten minutes.']
-  };
-  var box=document.querySelector('.finder'); if(!box) return;
-  var ans=box.querySelector('.finder__ans'), btns=box.querySelectorAll('.finder__opt');
-  function $(id){return document.getElementById(id);}
-  btns.forEach(function(b){
-    b.addEventListener('click',function(){
-      var k=b.getAttribute('data-k'), d=D[k];
-      btns.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});
-      $('finder-tool').textContent=d[0];
-      $('finder-price').innerHTML=d[1]+' <span>'+d[2]+'</span>';
-      $('finder-set').textContent=d[3]; $('finder-learn').textContent=d[4];
-      $('finder-cta').href='/contact?offer='+k; $('finder-more').href='/services#'+k;
-      ans.classList.remove('is-new'); void ans.offsetWidth; ans.classList.add('is-new');
+  var OFFERS={inquiries:['Never miss an inquiry',299,0,'inquiry setup'],website:['A one-page website',399,0,'your website'],local:['Get found locally',0,209,'local search'],care:['Website care',0,139,'website care'],linkedin:['A steady LinkedIn presence',0,209,'LinkedIn plan']};
+  var WEEK=[
+    ['Mon',[['inquiries','Dig through the inbox for missed leads',1.5],['care','Site is down. Call the host',1],['local','Fix the wrong hours on Google',0.5]]],
+    ['Tue',[['website','Explain what we do on the phone, again',1],['inquiries','Copy form entries into a spreadsheet',1],['linkedin','Stare at a blank LinkedIn post',1]]],
+    ['Wed',[['local','"Where are you?" calls',1],['care','An update broke the contact page',1.5]]],
+    ['Thu',[['inquiries','Call back a lead from last week',0.5],['website','Email photos of past work to a client',1],['linkedin','Skip LinkedIn. Feel bad',0.5]]],
+    ['Fri',[['website','Ask a nephew to change the site',1],['local','Reply to a review three weeks late',1]]]
+  ];
+  var board=document.getElementById('wk-board'); if(!board) return;
+  var total=0;
+  WEEK.forEach(function(d){
+    var col=document.createElement('div'); col.className='wk__day';
+    col.innerHTML='<div class="wk__dname">'+d[0]+'</div>';
+    d[1].forEach(function(t){
+      total+=t[2];
+      var el=document.createElement('div'); el.className='wk__t'; el.dataset.k=t[0]; el.dataset.h=t[2];
+      el.innerHTML='<b>'+t[1]+'</b><i>'+(t[2]<1?t[2]*60+' min':t[2]+' h')+'</i><s>Handled</s>';
+      col.appendChild(el);
     });
+    board.appendChild(col);
+  });
+  var box=board.closest('.wk'), hrs=document.getElementById('wk-hrs'), bar=document.getElementById('wk-bar');
+  var setup=document.getElementById('wk-setup'), cta=document.getElementById('wk-cta'), hint=box.querySelector('.wk__hint');
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches, shown=total, raf=null;
+  function fmt(v){return (Math.round(v*2)/2).toFixed(1).replace(/\.0$/,'');}
+  hrs.textContent=fmt(total);
+  function animateTo(target){
+    if(raf) cancelAnimationFrame(raf);
+    if(reduce){shown=target;hrs.textContent=fmt(target);return;}
+    var from=shown, t0=performance.now();
+    (function step(now){var p=Math.min(1,(now-t0)/600), e=1-Math.pow(1-p,3); shown=from+(target-from)*e; hrs.textContent=fmt(shown); if(p<1) raf=requestAnimationFrame(step);})(t0);
+  }
+  function update(){
+    var on=[].slice.call(box.querySelectorAll('.wk__fix[aria-pressed="true"]')).map(function(b){return b.dataset.k;});
+    var left=0;
+    box.querySelectorAll('.wk__t').forEach(function(t){
+      var done=on.indexOf(t.dataset.k)>-1;
+      if(done&&!t.classList.contains('is-done')){t.classList.add('is-done');}
+      if(!done){t.classList.remove('is-done');left+=+t.dataset.h;}
+      t.querySelector('s').textContent='Handled by '+OFFERS[t.dataset.k][3];
+    });
+    animateTo(left);
+    bar.style.transform='scaleX('+(left/total)+')';
+    box.classList.toggle('is-light',on.length>0);
+    hint.textContent=left===0?'That\'s the whole week back. Now let\'s make it real.':'Switch on a fix and watch the week change.';
+    if(!on.length){setup.textContent='Your setup: nothing yet.';cta.href='/contact';return;}
+    var once=0,mo=0,names=on.map(function(k){once+=OFFERS[k][1];mo+=OFFERS[k][2];return OFFERS[k][0];});
+    var price=[once?'$'+once+' once':'',mo?'$'+mo+'/month':''].filter(Boolean).join(' + ');
+    setup.innerHTML='Your setup: <b>'+price+'</b>, '+(total-left)+' hours back';
+    cta.href='/contact?offer='+on[0];
+  }
+  box.querySelectorAll('.wk__fix').forEach(function(b){
+    b.addEventListener('click',function(){b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')==='true'?'false':'true');update();});
   });
 })();
 </script>
