@@ -91,3 +91,50 @@
     });
   })();
 })();
+
+/* Ambient background: fills every [data-ambient] with drifting light and
+   slow flowing lines. Pauses when off screen; static with reduced motion. */
+(function(){
+  function wave(i, n, W, H){
+    // smooth closed-period curve: each sine period divides W so the path tiles seamlessly
+    var base = H * (0.12 + 0.8 * i / (n - 1)), a1 = 14 + (i % 3) * 9, a2 = 6 + (i % 4) * 4;
+    var k1 = 1 + (i % 2), k2 = 3 + (i % 3), ph = i * 0.9, d = '';
+    for (var x = 0; x <= W * 2; x += 20){
+      var t = x / W * Math.PI * 2;
+      var y = base + a1 * Math.sin(k1 * t + ph) + a2 * Math.sin(k2 * t - ph * 1.7);
+      d += (x ? 'L' : 'M') + x + ' ' + y.toFixed(1);
+    }
+    return d;
+  }
+  function build(el){
+    var W = 1200, H = 600, n = +el.getAttribute('data-ambient') || 9, ns = 'http://www.w3.org/2000/svg';
+    el.classList.add('ambient');
+    el.setAttribute('aria-hidden', 'true');
+    for (var b = 0; b < 3; b++){ var s = document.createElement('span'); s.className = 'ambient__blob'; el.appendChild(s); }
+    var svg = document.createElementNS(ns, 'svg');
+    svg.setAttribute('class', 'ambient__lines');
+    svg.setAttribute('viewBox', '0 0 ' + (W * 2) + ' ' + H);
+    svg.setAttribute('preserveAspectRatio', 'none');
+    for (var i = 0; i < n; i++){
+      var bob = document.createElementNS(ns, 'g'), row = document.createElementNS(ns, 'g'), p = document.createElementNS(ns, 'path');
+      bob.setAttribute('class', 'ambient__bob'); bob.style.setProperty('--b', (11 + (i * 3) % 9) + 's'); bob.style.animationDelay = (-i * 1.7) + 's';
+      row.setAttribute('class', 'ambient__row'); row.style.setProperty('--d', (60 + (i * 17) % 50) + 's'); row.style.animationDelay = (-i * 7) + 's';
+      p.setAttribute('d', wave(i, n, W, H));
+      p.setAttribute('stroke-width', i % 3 === 0 ? 1.4 : 1);
+      p.setAttribute('stroke-opacity', (0.13 + (i % 4) * 0.045).toFixed(2));
+      row.appendChild(p);
+      if (i % 3 === 1){ // a brighter streak travelling along some lines
+        var q = p.cloneNode(); q.setAttribute('class', 'ambient__streak'); q.setAttribute('stroke-opacity', '0.55'); q.setAttribute('stroke-width', '1.8');
+        q.style.animationDuration = (9 + i) + 's'; q.style.animationDelay = (-i * 2.3) + 's';
+        row.appendChild(q);
+      } bob.appendChild(row); svg.appendChild(bob);
+    }
+    el.appendChild(svg);
+    if ('IntersectionObserver' in window){
+      new IntersectionObserver(function(es){ es.forEach(function(e){ el.classList.toggle('is-paused', !e.isIntersecting); }); }).observe(el);
+    }
+    document.addEventListener('visibilitychange', function(){ el.classList.toggle('is-paused', document.hidden); });
+  }
+  function init(){ document.querySelectorAll('[data-ambient]').forEach(build); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+})();

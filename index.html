@@ -62,7 +62,8 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
   .wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px;}
 
   /* hero */
-  .hero{padding:48px 0 72px;border-bottom:1px solid var(--border-soft);}
+  .hero{position:relative;isolation:isolate;overflow:hidden;padding:48px 0 72px;border-bottom:1px solid var(--border-soft);}
+  .hero > .wrap{position:relative;z-index:1;}
   .hero__grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:center;}
   .hero h1{font-family:var(--font-display);font-weight:700;font-size:clamp(46px,5.6vw,80px);line-height:.95;letter-spacing:-0.025em;margin:0;max-width:11ch;}
   .hero__lede{font-size:clamp(17px,1.5vw,20px);line-height:1.55;color:var(--gray-700);max-width:32em;margin:28px 0 0;}
@@ -202,7 +203,7 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
   /* team */
   .team{padding:96px 0;}
   .team__grid{display:grid;grid-template-columns:6fr 5fr;gap:48px;margin-top:44px;align-items:center;}
-  .team__photo{width:100%;height:auto;border-radius:12px;border:1px solid var(--border-default);background:#fff;}
+  .team__photo{width:100%;height:auto;max-width:560px;}
   .team__people{display:grid;gap:32px;}
   .person h3{font-size:20px;font-weight:600;margin:0;}
   .person__role{font-size:15px;color:var(--gray-600);margin:2px 0 0;}
@@ -248,6 +249,7 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
 <main id="main">
 
 <section class="hero">
+  <div data-ambient="9"></div>
   <div class="wrap hero__grid">
     <div class="hero__main">
       <h1>Find the right tools. Then actually use them.</h1>
@@ -403,7 +405,7 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
   <div class="wrap">
     <h2 id="team-title">Two founders, no account managers.</h2>
     <div class="team__grid">
-      <img class="team__photo" src="/assets/syncreach-about.png" alt="Shadan and Behrad Boroumand, co-founders of SyncReach" width="1366" height="768" loading="lazy">
+      <picture><source srcset="/assets/founders-duo.webp" type="image/webp"><img class="team__photo" src="/assets/founders-duo.jpg" alt="Shadan and Behrad Boroumand, co-founders of SyncReach" width="890" height="728" loading="lazy"></picture>
       <div class="team__people">
         <div class="person"><h3>Shadan Boroumand</h3><p class="person__role">Co-founder, client partnerships</p><p>Shadan runs strategy and client relationships, after years of managing client accounts and go-to-market work in the software industry.</p></div>
         <div class="person"><h3>Behrad Boroumand</h3><p class="person__role">Co-founder, websites and automation</p><p>Behrad builds the websites, search setup and automations, drawing on years of hands-on technical and marketing work.</p></div>
