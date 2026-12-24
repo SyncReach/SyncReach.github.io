@@ -62,11 +62,31 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
   .wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px;}
 
   /* hero */
-  .hero{padding:72px 0 88px;border-bottom:1px solid var(--border-soft);}
-  .hero h1{font-family:var(--font-display);font-weight:700;font-size:clamp(46px,8.2vw,104px);line-height:.95;letter-spacing:-0.025em;margin:0;max-width:12.5ch;}
-  .hero__lede{font-size:clamp(18px,1.6vw,21px);line-height:1.55;color:var(--gray-700);max-width:34em;margin:32px 0 0;}
-  .hero__act{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px;}
-  .hero__note{font-size:15px;color:var(--gray-600);margin:18px 0 0;}
+  .hero{padding:64px 0 80px;border-bottom:1px solid var(--border-soft);}
+  .hero__grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:56px;align-items:start;}
+  .hero h1{font-family:var(--font-display);font-weight:700;font-size:clamp(46px,6.6vw,88px);line-height:.95;letter-spacing:-0.025em;margin:0;max-width:11ch;}
+  .hero__lede{font-size:clamp(17px,1.5vw,20px);line-height:1.55;color:var(--gray-700);max-width:32em;margin:28px 0 0;}
+  .hero__act{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;}
+  .hero__note{font-size:15px;color:var(--gray-600);margin:16px 0 0;}
+
+  /* finder: the one interactive moment in the first screen */
+  .finder{border:1px solid var(--gray-200);border-radius:12px;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.05),0 12px 32px -16px rgba(0,0,0,.18);overflow:hidden;}
+  .finder__q{font-family:var(--font-display);font-weight:700;font-size:26px;line-height:1.1;margin:0;padding:22px 22px 0;}
+  .finder__opts{display:flex;flex-wrap:wrap;gap:8px;padding:16px 22px 22px;}
+  .finder__opt{font:inherit;font-size:14.5px;font-weight:500;line-height:1.3;text-align:left;color:var(--text-strong);background:#fff;border:1px solid var(--gray-300);border-radius:8px;padding:9px 12px;cursor:pointer;transition:background .12s var(--ease),border-color .12s var(--ease),color .12s var(--ease);}
+  .finder__opt:hover{border-color:var(--text-strong);}
+  .finder__opt[aria-pressed="true"]{background:var(--brand-red);border-color:var(--brand-red);color:#fff;}
+  .finder__ans{background:var(--gray-50);border-top:1px solid var(--gray-200);padding:20px 22px 22px;}
+  .finder__tool{font-size:20px;font-weight:600;color:var(--text-strong);margin:0;}
+  .finder__price{font-family:var(--font-display);font-weight:700;font-size:34px;line-height:1;color:var(--text-strong);margin:8px 0 0;}
+  .finder__price span{font-family:var(--font-sans);font-weight:400;font-size:14px;color:var(--gray-600);}
+  .finder__dl{margin:16px 0 18px;display:grid;gap:10px;}
+  .finder__dl div{display:grid;grid-template-columns:112px 1fr;gap:12px;}
+  .finder__dl dt{font-size:14px;font-weight:600;color:var(--text-strong);}
+  .finder__dl dd{margin:0;font-size:15px;line-height:1.5;color:var(--gray-700);}
+  .finder__more{font-size:14.5px;font-weight:500;margin-left:14px;}
+  .finder__ans.is-new .finder__tool,.finder__ans.is-new .finder__price{animation:finderIn .22s var(--ease);}
+  @keyframes finderIn{from{opacity:.25;transform:translateY(3px)}to{opacity:1;transform:none}}
 
   /* beliefs (the one loud section) */
   .belief{background:var(--brand-red);color:#fff;}
@@ -131,7 +151,9 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
   .canada__fine{font-size:14.5px;color:var(--gray-600);margin:20px 0 0;}
 
   @media (max-width:900px){
-    .hero{padding:48px 0 64px;}
+    .hero{padding:40px 0 56px;}
+    .hero__grid{grid-template-columns:1fr;gap:36px;}
+    .finder__dl div{grid-template-columns:1fr;gap:2px;}
     .belief__list,.steps ol{grid-template-columns:1fr;gap:28px;}
     .orow{grid-template-columns:1fr;gap:12px;padding:24px 0;}
     .orow .btn{margin-top:8px;justify-self:start;}
@@ -160,14 +182,37 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
 <main id="main">
 
 <section class="hero">
-  <div class="wrap">
-    <h1>Find the right tools. Then actually use them.</h1>
-    <p class="hero__lede">Most businesses don't need more software. They need the few tools that fit how they work, set up properly, and a team that knows how to use them. SyncReach does that for small and medium-sized businesses across Canada: websites, marketing and AI.</p>
-    <div class="hero__act">
-      <a class="btn btn--primary" href="/contact">Book a free call</a>
-      <a class="btn btn--secondary" href="#offers">See what we offer</a>
+  <div class="wrap hero__grid">
+    <div class="hero__main">
+      <h1>Find the right tools. Then actually use them.</h1>
+      <p class="hero__lede">Most businesses don't need more software. They need the few tools that fit how they work, set up properly, and a team that knows how to use them. SyncReach does that for small and medium-sized businesses across Canada: websites, marketing and AI.</p>
+      <div class="hero__act">
+        <a class="btn btn--primary" href="/contact">Book a free call</a>
+        <a class="btn btn--secondary" href="#offers">See what we offer</a>
+      </div>
+      <p class="hero__note">Fixed prices in Canadian dollars. Websites start at $399.</p>
     </div>
-    <p class="hero__note">Fixed prices in Canadian dollars. Websites start at $399.</p>
+
+    <div class="finder" aria-labelledby="finder-q">
+      <h2 class="finder__q" id="finder-q">What's eating your week?</h2>
+      <div class="finder__opts" role="group" aria-labelledby="finder-q">
+        <button type="button" class="finder__opt" data-k="inquiries" aria-pressed="true">Inquiries sit unanswered for days</button>
+        <button type="button" class="finder__opt" data-k="local" aria-pressed="false">People can't find us on Google</button>
+        <button type="button" class="finder__opt" data-k="website" aria-pressed="false">We have no website, or it's embarrassing</button>
+        <button type="button" class="finder__opt" data-k="care" aria-pressed="false">Our site breaks and nobody fixes it</button>
+        <button type="button" class="finder__opt" data-k="linkedin" aria-pressed="false">We should post on LinkedIn, but don't</button>
+      </div>
+      <div class="finder__ans" aria-live="polite">
+        <p class="finder__tool" id="finder-tool">Never miss an inquiry</p>
+        <p class="finder__price" id="finder-price">$299 <span>one time</span></p>
+        <dl class="finder__dl">
+          <div><dt>We set up</dt><dd id="finder-set">One form that sends every inquiry to the right person, with an instant reply to the customer.</dd></div>
+          <div><dt>Your team learns</dt><dd id="finder-learn">How to answer, hand off and close an inquiry inside the tools you already use.</dd></div>
+        </dl>
+        <a class="btn btn--primary btn--sm" id="finder-cta" href="/contact?offer=inquiries">Ask about this</a>
+        <a class="finder__more" id="finder-more" href="/services#inquiries">What's included</a>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -321,6 +366,31 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
 <script>
   var MARK = '<svg viewBox="0 0 100 100" fill="none" aria-hidden="true"><g stroke="currentColor" stroke-width="4" stroke-linecap="round"><circle cx="50" cy="50" r="44"/><line x1="50" y1="6" x2="50" y2="94"/><ellipse cx="50" cy="50" rx="22" ry="44"/><line x1="6" y1="50" x2="94" y2="50"/><line x1="11.34" y1="29" x2="88.66" y2="29"/><line x1="11.34" y1="71" x2="88.66" y2="71"/><line x1="19.8" y1="18" x2="80.2" y2="18"/><line x1="19.8" y1="82" x2="80.2" y2="82"/></g></svg>';
   document.querySelectorAll('[data-globe-mark]').forEach(function(el){el.innerHTML=MARK;});
+</script>
+<script>
+(function(){
+  var D={
+    inquiries:['Never miss an inquiry','$299','one time','One form that sends every inquiry to the right person, with an instant reply to the customer.','How to answer, hand off and close an inquiry inside the tools you already use.'],
+    local:['Get found locally','$209','per month','Your Google Business Profile completed and kept current, plus monthly checks of your site for search problems.','What to post on your profile, and how to ask happy customers for reviews.'],
+    website:['A one-page website','$399','one time','One fast, mobile-friendly page with your home, about and contact sections, and a contact form that follows CASL.','How to update your own text and photos without calling anyone.'],
+    care:['Website care','$139','per month','Hosting, security updates, backups and uptime monitoring, with a fix when something breaks.','Nothing, and that is the point. You get a plain note when something needed attention.'],
+    linkedin:['A steady LinkedIn presence','$209','per month','Two written posts and two carousels a month, drafted with you and posted on schedule.','How to turn a client question into a post in ten minutes.']
+  };
+  var box=document.querySelector('.finder'); if(!box) return;
+  var ans=box.querySelector('.finder__ans'), btns=box.querySelectorAll('.finder__opt');
+  function $(id){return document.getElementById(id);}
+  btns.forEach(function(b){
+    b.addEventListener('click',function(){
+      var k=b.getAttribute('data-k'), d=D[k];
+      btns.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});
+      $('finder-tool').textContent=d[0];
+      $('finder-price').innerHTML=d[1]+' <span>'+d[2]+'</span>';
+      $('finder-set').textContent=d[3]; $('finder-learn').textContent=d[4];
+      $('finder-cta').href='/contact?offer='+k; $('finder-more').href='/services#'+k;
+      ans.classList.remove('is-new'); void ans.offsetWidth; ans.classList.add('is-new');
+    });
+  });
+})();
 </script>
 <script src="/assets/site.js"></script>
 </body>
