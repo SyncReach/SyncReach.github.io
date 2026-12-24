@@ -25,7 +25,7 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
 <meta name="twitter:card" content="{{ 'summary_large_image' if cover else 'summary' }}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/site.css">
 <style>
 /* ===== Blog-specific styles (built on the SyncReach design system) ===== */
@@ -57,11 +57,11 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
 .pcard:hover{border-color:var(--border-strong);box-shadow:var(--shadow-raised);}
 .pcard__img{aspect-ratio:16/9;background:var(--surface-sunken);object-fit:cover;width:100%;}
 .pcard__body{padding:20px 20px 22px;display:flex;flex-direction:column;flex:1;}
-.pcard__meta{font-family:var(--font-mono);font-size:11.5px;letter-spacing:.04em;text-transform:uppercase;color:var(--text-muted);}
+.pcard__meta{font-family:var(--font-mono);font-size:11.5px;text-transform:none;color:var(--text-muted);}
 .pcard__title{font-family:var(--font-sans);font-weight:700;font-size:19px;line-height:1.25;letter-spacing:-.015em;color:var(--text-strong);margin:10px 0 8px;}
 .pcard__excerpt{font-size:14.5px;line-height:1.6;color:var(--text-muted);margin:0 0 16px;}
 .pcard__more{margin-top:auto;display:inline-flex;align-items:center;gap:7px;font-size:14px;font-weight:600;color:var(--text-accent);}
-.tag{display:inline-block;font-family:var(--font-mono);font-size:11px;letter-spacing:.03em;text-transform:uppercase;color:var(--text-accent);}
+.tag{display:inline-block;font-family:var(--font-mono);font-size:11px;text-transform:none;color:var(--text-accent);}
 .empty{color:var(--text-muted);font-size:16px;padding:20px 0 60px;}
 </style>
 </head>
@@ -81,11 +81,11 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
     <span class="brand__name"><b>SYNC</b><span>REACH</span></span>
   </a>
   <div class="nav__links">
-    <a href="/#system" {% if isHome %}aria-current="page"{% endif %}>Growth System</a><a href="/services" {% if isServices %}aria-current="page"{% endif %}>Services</a><a href="/pricing" {% if isPricing %}aria-current="page"{% endif %}>Pricing</a><a href="/blog" {% if isBlog %}aria-current="page"{% endif %}>Blog</a><a href="/about" {% if isAbout %}aria-current="page"{% endif %}>About</a><a href="/contact" {% if isContact %}aria-current="page"{% endif %}>Contact</a>
+    <a href="/services">Offers</a><a href="/design-studies/">Work</a><a href="/pricing">Pricing</a><a href="/about">About</a><a href="/blog" aria-current="page">Blog</a>
   </div>
   <span class="nav__sp"></span>
   <div class="nav__right">
-    <a class="btn btn--sm btn--primary" href="/contact">Book a free consultation</a>
+    <a class="btn btn--sm btn--primary" href="/contact">Book a free call</a>
   </div>
 </nav>
 
@@ -100,9 +100,9 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
     <span class="brand__name"><b>SYNC</b><span>REACH</span></span>
   </a>
   <div class="foot__links">
-    <a href="/">Home</a><a href="/services">Services</a><a href="/pricing">Pricing</a><a href="/blog">Blog</a><a href="/about">About</a><a href="/contact">Contact</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/security">Security</a><a href="/accessibility">Accessibility</a><a href="#" data-cookie-settings>Cookie settings</a><a href="mailto:admin@syncreach.io">admin@syncreach.io</a><a href="tel:+12892701009">+1 (289) 270-1009</a>
+    <a href="/services">Offers</a><a href="/design-studies/">Work</a><a href="/pricing">Pricing</a><a href="/about">About</a><a href="/blog">Blog</a><a href="/contact">Contact</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/security">Security</a><a href="/accessibility">Accessibility</a><a href="#" data-cookie-settings>Cookie settings</a>
   </div>
-  <span class="foot__c">© 2026 SyncReach Solutions Inc. · Ontario, Canada · Serving Canadian businesses only</span>
+  <span class="foot__c">© 2026 SyncReach Solutions Inc., Ontario, Canada. admin@syncreach.io, +1 (289) 270-1009</span>
 </footer>
 
 <script src="/assets/site.js"></script>

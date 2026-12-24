@@ -7,7 +7,7 @@
 <meta name="description" content="Concept design studies by SyncReach: full website builds for fictional Canadian organizations, from a Toronto school and an Ottawa heating company to six law firms, with the reasoning behind each one.">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/site.css">
 <style>
 .note{display:flex;gap:12px;align-items:flex-start;max-width:740px;margin:24px 0 0;padding:14px 16px;background:var(--red-50);border:1px solid var(--red-100);border-radius:var(--radius-xs);}
@@ -23,11 +23,11 @@
 .shot__motif{position:absolute;inset:0;color:var(--slate-400);opacity:0.26;display:flex;align-items:center;justify-content:center;}
 .shot__motif svg{width:120%;height:120%;}
 .shot__tint{position:absolute;inset:0;background:var(--brand-red);opacity:0.14;mix-blend-mode:multiply;}
-.shot__cap{position:absolute;inset:0;justify-content:center;display:flex;flex-direction:column;align-items:center;gap:7px;color:var(--slate-300);font-family:var(--font-mono);font-size:11px;letter-spacing:0.08em;text-transform:uppercase;text-align:center;padding:0 16px;}
+.shot__cap{position:absolute;inset:0;justify-content:center;display:flex;flex-direction:column;align-items:center;gap:7px;color:var(--slate-300);font-family:var(--font-mono);font-size:11px;text-transform:none;text-align:center;padding:0 16px;}
 .shot__cap svg{width:22px;height:22px;}
 
 .card__body{padding:26px 28px 28px;display:flex;flex-direction:column;flex:1;}
-.card__meta{display:flex;gap:9px;align-items:center;flex-wrap:wrap;font-family:var(--font-mono);font-size:11.5px;letter-spacing:0.1em;text-transform:uppercase;color:var(--text-faint);}
+.card__meta{display:flex;gap:9px;align-items:center;flex-wrap:wrap;font-family:var(--font-mono);font-size:11.5px;text-transform:none;color:var(--text-faint);}
 .card__meta b{color:var(--text-accent);font-weight:500;}
 .card__meta i{font-style:normal;color:var(--border-strong);}
 .card__t{font-family:var(--font-sans);font-weight:700;letter-spacing:-0.022em;color:var(--text-strong);line-height:1.12;margin:13px 0 0;}
@@ -46,10 +46,10 @@
 .brief:first-of-type{border-top:0;padding-top:8px;}
 .brief__l .card__meta{margin-bottom:12px;}
 .brief__name{font-family:var(--font-sans);font-weight:700;font-size:26px;letter-spacing:-0.02em;color:var(--text-strong);margin:0;line-height:1.14;}
-.brief__sub{font-family:var(--font-mono);font-size:12px;letter-spacing:0.1em;text-transform:uppercase;color:var(--text-faint);margin:10px 0 0;}
-.brief__live{display:inline-flex;align-items:center;gap:7px;margin-top:18px;font-family:var(--font-mono);font-size:12px;letter-spacing:0.08em;text-transform:uppercase;color:var(--text-accent);}
+.brief__sub{font-family:var(--font-mono);font-size:12px;text-transform:none;color:var(--text-faint);margin:10px 0 0;}
+.brief__live{display:inline-flex;align-items:center;gap:7px;margin-top:18px;font-family:var(--font-mono);font-size:12px;text-transform:none;color:var(--text-accent);}
 .brief__live svg{width:13px;height:13px;}
-.brief h4{font-family:var(--font-mono);font-size:11.5px;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;color:var(--text-accent);margin:0 0 10px;}
+.brief h4{font-family:var(--font-mono);font-size:11.5px;font-weight:500;text-transform:none;color:var(--text-accent);margin:0 0 10px;}
 .brief h4+p{margin:0;}
 .brief p{font-size:16px;color:var(--text-default);}
 .brief__grp+.brief__grp{margin-top:30px;padding-top:30px;border-top:1px solid var(--border-soft);}
@@ -80,7 +80,7 @@
 .hero__t{font-family:var(--font-sans);font-weight:700;font-size:clamp(36px,4.7vw,58px);line-height:1.02;letter-spacing:-.03em;color:var(--brand-cream);margin:20px 0 0;max-width:15ch;}
 .hero__t em{font-family:var(--font-serif);font-style:italic;font-weight:400;color:#E8B4AC;}
 .hero__p{font-size:17.5px;line-height:1.62;color:var(--slate-300);margin:22px 0 0;max-width:50ch;}
-.hero__rot{display:flex;align-items:baseline;gap:12px;margin:26px 0 0;font-family:var(--font-mono);font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--slate-400);}
+.hero__rot{display:flex;align-items:baseline;gap:12px;margin:26px 0 0;font-family:var(--font-mono);font-size:12.5px;text-transform:none;color:var(--slate-400);}
 .hero__rot b{font-weight:500;color:var(--brand-cream);}
 .hero__rotw{position:relative;display:inline-block;min-width:24ch;height:1.3em;overflow:hidden;}
 .hero__rotw span{position:absolute;inset:0;color:#E8B4AC;opacity:0;transform:translateY(90%);transition:opacity .5s var(--ease,ease),transform .5s cubic-bezier(.16,.84,.3,1);white-space:nowrap;}
@@ -99,7 +99,7 @@
 .mtile{position:relative;flex:none;border:1px solid rgba(232,180,172,.22);border-radius:var(--radius-sm);overflow:hidden;background:var(--brand-navy);box-shadow:0 18px 40px rgba(2,2,14,.55);}
 .mtile img{width:100%;height:auto;display:block;filter:saturate(.72) contrast(1.04);}
 .mtile::after{content:"";position:absolute;inset:0;background:linear-gradient(160deg,rgba(132,9,2,.26),rgba(2,2,14,.5));}
-.hero__mosfoot{position:absolute;left:24px;right:24px;bottom:22px;display:flex;gap:10px;align-items:center;font-family:var(--font-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--slate-400);}
+.hero__mosfoot{position:absolute;left:24px;right:24px;bottom:22px;display:flex;gap:10px;align-items:center;font-family:var(--font-mono);font-size:11px;text-transform:none;color:var(--slate-400);}
 .hero__mosfoot i{flex:1;height:1px;background:var(--border-inverse-strong);font-style:normal;}
 @media (max-width:980px){
   .hero__in{grid-template-columns:1fr;min-height:0;padding:56px 24px 62px;}
@@ -121,11 +121,11 @@
     <span class="brand__name"><b>SYNC</b><span>REACH</span></span>
   </a>
   <div class="nav__links">
-    <a href="/#system">Growth System</a><a href="/services">Services</a><a href="/pricing">Pricing</a><a href="/blog">Blog</a><a href="/about">About</a><a href="/contact">Contact</a>
+    <a href="/services">Offers</a><a href="/design-studies/" aria-current="page">Work</a><a href="/pricing">Pricing</a><a href="/about">About</a><a href="/blog">Blog</a>
   </div>
   <span class="nav__sp"></span>
   <div class="nav__right">
-    <a class="btn btn--sm btn--primary" href="/contact">Book a free consultation</a>
+    <a class="btn btn--sm btn--primary" href="/contact">Book a free call</a>
   </div>
 </nav>
 
@@ -530,9 +530,9 @@
     <span class="brand__name"><b>SYNC</b><span>REACH</span></span>
   </a>
   <div class="foot__links">
-    <a href="/">Home</a><a href="/services">Services</a><a href="/pricing">Pricing</a><a href="/blog">Blog</a><a href="/about">About</a><a href="/contact">Contact</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/security">Security</a><a href="/accessibility">Accessibility</a><a href="mailto:admin@syncreach.io">admin@syncreach.io</a><a href="tel:+12892701009">+1 (289) 270-1009</a>
+    <a href="/services">Offers</a><a href="/design-studies/">Work</a><a href="/pricing">Pricing</a><a href="/about">About</a><a href="/blog">Blog</a><a href="/contact">Contact</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/security">Security</a><a href="/accessibility">Accessibility</a><a href="#" data-cookie-settings>Cookie settings</a>
   </div>
-  <span class="foot__c">&copy; 2026 SyncReach Solutions Inc.</span>
+  <span class="foot__c">© 2026 SyncReach Solutions Inc., Ontario, Canada. admin@syncreach.io, +1 (289) 270-1009</span>
 </footer>
 
 <template id="__bundler_thumbnail"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" fill="#1b2432"/><rect x="30" y="34" width="40" height="32" rx="3" fill="none" stroke="#c8402f" stroke-width="3"/><circle cx="41" cy="45" r="3.4" fill="#c8402f"/><path d="M32 62l12-11 10 9 8-7 6 6" fill="none" stroke="#f2f2f0" stroke-width="3" stroke-linejoin="round"/></svg></template>
