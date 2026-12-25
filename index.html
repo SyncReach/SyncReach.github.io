@@ -62,7 +62,8 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
   .wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px;}
 
   /* hero */
-  .hero{padding:48px 0 72px;border-bottom:1px solid var(--border-soft);}
+  .hero{position:relative;isolation:isolate;overflow:hidden;padding:48px 0 72px;border-bottom:1px solid var(--border-soft);}
+  .hero > .wrap{position:relative;z-index:1;}
   .hero__grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:center;}
   .hero h1{font-family:var(--font-display);font-weight:700;font-size:clamp(46px,5.6vw,80px);line-height:.95;letter-spacing:-0.025em;margin:0;max-width:11ch;}
   .hero__lede{font-size:clamp(17px,1.5vw,20px);line-height:1.55;color:var(--gray-700);max-width:32em;margin:28px 0 0;}
@@ -202,7 +203,7 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
   /* team */
   .team{padding:96px 0;}
   .team__grid{display:grid;grid-template-columns:6fr 5fr;gap:48px;margin-top:44px;align-items:center;}
-  .team__photo{width:100%;height:auto;border-radius:12px;border:1px solid var(--border-default);background:#fff;}
+  .team__photo{width:100%;height:auto;max-width:560px;}
   .team__people{display:grid;gap:32px;}
   .person h3{font-size:20px;font-weight:600;margin:0;}
   .person__role{font-size:15px;color:var(--gray-600);margin:2px 0 0;}
@@ -248,6 +249,7 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
 <main id="main">
 
 <section class="hero">
+  <div data-ambient="9"></div>
   <div class="wrap hero__grid">
     <div class="hero__main">
       <h1>Find the right tools. Then actually use them.</h1>
@@ -272,8 +274,8 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
       <div class="wk__fixes" role="group" aria-label="Fixes">
         <button type="button" class="wk__fix" data-k="inquiries" aria-pressed="false"><span class="wk__sw" aria-hidden="true"></span>Answer every inquiry<em>$299</em></button>
         <button type="button" class="wk__fix" data-k="website" aria-pressed="false"><span class="wk__sw" aria-hidden="true"></span>A real website<em>$399</em></button>
-        <button type="button" class="wk__fix" data-k="local" aria-pressed="false"><span class="wk__sw" aria-hidden="true"></span>Get found on Google<em>$209/mo</em></button>
-        <button type="button" class="wk__fix" data-k="care" aria-pressed="false"><span class="wk__sw" aria-hidden="true"></span>Someone minds the site<em>$139/mo</em></button>
+        <button type="button" class="wk__fix" data-k="local" aria-pressed="false"><span class="wk__sw" aria-hidden="true"></span>Get found on Google<em>$249/mo</em></button>
+        <button type="button" class="wk__fix" data-k="care" aria-pressed="false"><span class="wk__sw" aria-hidden="true"></span>Someone minds the site<em>$129/mo</em></button>
         <button type="button" class="wk__fix" data-k="linkedin" aria-pressed="false"><span class="wk__sw" aria-hidden="true"></span>LinkedIn, done<em>$209/mo</em></button>
       </div>
       <div class="wk__out">
@@ -340,13 +342,13 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
       <div class="orow">
         <div><h3>Website care</h3><p class="orow__for">For any site you rely on and don't want to think about.</p></div>
         <div><p class="orow__what">Hosting, with Canadian hosting available, plus security updates, backups and uptime monitoring.</p><p class="orow__when">Starts the week you sign.</p></div>
-        <div class="orow__price">$139<small>per month</small></div>
+        <div class="orow__price">$129<small>per month</small></div>
         <a class="btn btn--secondary btn--sm" href="/services#care">Details</a>
       </div>
       <div class="orow">
         <div><h3>Get found locally</h3><p class="orow__for">For businesses whose customers search before they call.</p></div>
         <div><p class="orow__what">Your Google Business Profile tuned up, your site checked for search problems every month, and a plain report on what changed.</p><p class="orow__when">First report after 30 days.</p></div>
-        <div class="orow__price">$209<small>per month</small></div>
+        <div class="orow__price">$249<small>per month, plus $249 onboarding</small></div>
         <a class="btn btn--secondary btn--sm" href="/services#local">Details</a>
       </div>
       <div class="orow">
@@ -363,7 +365,7 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
       </div>
     </div>
     <div class="offers__more">
-      <p>Need something bigger, like a multi-page site, an online store, a bilingual site or a full automation? We quote those in writing, up to about $7,000.</p>
+      <p>Need more, like a multi-page site, a bilingual site, content every month or a full automation? Multi-page sites start at $1,799 and growth plans at $249 a month. Every price is on the pricing page.</p>
       <a class="btn btn--secondary" href="/pricing">Build an estimate</a>
     </div>
   </div>
@@ -403,7 +405,7 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
   <div class="wrap">
     <h2 id="team-title">Two founders, no account managers.</h2>
     <div class="team__grid">
-      <img class="team__photo" src="/assets/syncreach-about.png" alt="Shadan and Behrad Boroumand, co-founders of SyncReach" width="1366" height="768" loading="lazy">
+      <picture><source srcset="/assets/founders-duo.webp" type="image/webp"><img class="team__photo" src="/assets/founders-duo.jpg" alt="Shadan and Behrad Boroumand, co-founders of SyncReach" width="890" height="728" loading="lazy"></picture>
       <div class="team__people">
         <div class="person"><h3>Shadan Boroumand</h3><p class="person__role">Co-founder, client partnerships</p><p>Shadan runs strategy and client relationships, after years of managing client accounts and go-to-market work in the software industry.</p></div>
         <div class="person"><h3>Behrad Boroumand</h3><p class="person__role">Co-founder, websites and automation</p><p>Behrad builds the websites, search setup and automations, drawing on years of hands-on technical and marketing work.</p></div>
@@ -466,7 +468,7 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
 </script>
 <script>
 (function(){
-  var OFFERS={inquiries:['Never miss an inquiry',299,0,'inquiry setup'],website:['A one-page website',399,0,'your website'],local:['Get found locally',0,209,'local search'],care:['Website care',0,139,'website care'],linkedin:['A steady LinkedIn presence',0,209,'LinkedIn plan']};
+  var OFFERS={inquiries:['Never miss an inquiry',299,0,'inquiry setup'],website:['A one-page website',399,0,'your website'],local:['Get found locally',249,249,'local search'],care:['Website care',0,129,'website care'],linkedin:['A steady LinkedIn presence',0,209,'LinkedIn plan']};
   var WEEK=[
     ['Mon',[['inquiries','Dig through the inbox for missed leads',1.5],['care','Site is down. Call the host',1],['local','Fix the wrong hours on Google',0.5]]],
     ['Tue',[['website','Explain what we do on the phone, again',1],['inquiries','Copy form entries into a spreadsheet',1],['linkedin','Stare at a blank LinkedIn post',1]]],

@@ -13,7 +13,7 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
 <!-- End Google Tag Manager -->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>About — SyncReach</title>
+<title>About | SyncReach, two founders working with Canadian businesses</title>
 <meta name="description" content="SyncReach Solutions Inc. is an Ontario-based digital team founded by siblings with over 10 years of combined experience, serving small and medium-sized businesses across Canada.">
 <link rel="canonical" href="https://www.syncreach.io/about">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
@@ -25,7 +25,7 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
 "@type": "AboutPage",
 "@id": "https://www.syncreach.io/about#webpage",
 "url": "https://www.syncreach.io/about",
-"name": "About — SyncReach",
+"name": "About SyncReach",
 "description": "SyncReach was founded by siblings with over 10 years of combined experience helping businesses scale through technology, marketing, and process optimization.",
 "isPartOf": {"@id": "https://www.syncreach.io/#website"},
 "about": {"@id": "https://www.syncreach.io/#organization"}
@@ -41,7 +41,7 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
 "@type": "Person",
 "@id": "https://www.syncreach.io/about#behrad-boroumand",
 "name": "Behrad Boroumand",
-"jobTitle": "Co-Founder",
+"jobTitle": "Co-Founder and Technical Manager",
 "worksFor": {"@id": "https://www.syncreach.io/#organization"}
 }
 ]
@@ -59,67 +59,67 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css">
 <style>
-  /* about-page specific */
-  .lead-grid{display:grid;grid-template-columns:1.1fr 0.9fr;gap:48px;align-items:center;}
-  .lead-grid__media{height:380px;}
-  .lead-grid__media .photo{height:100%;border:1px solid var(--border-default);box-shadow:var(--shadow-overlay);}
-  .prose{max-width:680px;}
-  .prose p{font-size:17px;color:var(--text-default);margin:0 0 18px;line-height:1.7;}
-  .prose p.muted{color:var(--text-muted);}
-  .pull{font-family:var(--font-display);font-weight:600;font-size:clamp(22px,3vw,28px);line-height:1.4;color:var(--text-strong);border-left:3px solid var(--brand-red);padding:6px 0 6px 24px;margin:30px 0;}
-  .pull .ac{color:inherit;}
-
-  /* values */
-  .values{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:42px;}
-  .value{background:var(--surface-default);border:1px solid var(--border-default);border-radius:var(--radius-sm);padding:26px 24px;}
-  .value__tile{width:42px;height:42px;border-radius:var(--radius-xs);background:var(--brand-red);color:var(--brand-cream);display:flex;align-items:center;justify-content:center;}
-  .value__tile svg{width:21px;height:21px;}
-  .value__t{font-family:var(--font-sans);font-weight:600;font-size:18px;color:var(--text-strong);margin:16px 0 0;}
-  .value__d{font-size:14px;color:var(--text-muted);margin:9px 0 0;line-height:1.55;}
-
+  .wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px;}
+  /* hero */
+  .ahero{position:relative;isolation:isolate;overflow:hidden;background:var(--gray-25);border-bottom:1px solid var(--border-soft);}
+  .ahero > .ambient{z-index:-1;}
+  .ahero > .wrap{position:relative;display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:40px;align-items:end;padding-top:64px;}
+  .ahero h1{font-family:var(--font-display);font-weight:700;font-size:clamp(40px,5.8vw,72px);line-height:1;letter-spacing:-0.022em;margin:0;max-width:13ch;}
+  .ahero__lede{font-size:clamp(17px,1.5vw,20px);line-height:1.55;color:var(--gray-700);margin:24px 0 0;max-width:34em;}
+  .ahero__facts{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 64px;padding:0;}
+  .ahero__facts li{font-size:14.5px;color:var(--gray-700);background:rgba(255,255,255,.75);border:1px solid var(--gray-200);border-radius:999px;padding:6px 14px;}
+  .ahero__photo{margin:0;align-self:end;}
+  .ahero__photo img{width:100%;max-width:520px;height:auto;margin-left:auto;mix-blend-mode:multiply;}
+  /* story */
+  .story{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:56px;padding:88px 0;}
+  .story h2{font-family:var(--font-display);font-weight:700;font-size:clamp(30px,4vw,42px);line-height:1.06;letter-spacing:-0.015em;margin:0;}
+  .story p{font-size:17.5px;color:var(--gray-700);margin:0 0 18px;max-width:36em;}
+  .story blockquote{margin:28px 0 0;padding:0 0 0 22px;border-left:3px solid var(--brand-red);font-family:var(--font-display);font-weight:600;font-size:clamp(22px,2.4vw,28px);line-height:1.25;color:var(--text-strong);}
+  /* principles */
+  .hold{padding:0 0 88px;}
+  .hold h2{font-family:var(--font-display);font-weight:700;font-size:clamp(30px,4vw,42px);line-height:1.06;letter-spacing:-0.015em;margin:0;}
+  .hold__list{margin-top:36px;}
+  .hold__row{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:32px;padding:24px 0;position:relative;}
+  .hold__row::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:var(--gray-200);}
+  .hold__row::after{content:"";position:absolute;left:0;top:0;height:2px;width:100%;background:var(--brand-red);transform:scaleX(0);transform-origin:left;transition:transform 1.1s cubic-bezier(.16,1,.3,1);}
+  .hold__row.in::after{transform:scaleX(.18);}
+  .hold__row:nth-child(2).in::after{transition-delay:.12s;}
+  .hold__row:nth-child(3).in::after{transition-delay:.24s;}
+  .hold__row:nth-child(4).in::after{transition-delay:.36s;}
+  .hold__row h3{font-size:20px;margin:0;}
+  .hold__row p{font-size:17px;color:var(--gray-700);margin:0;max-width:38em;}
   /* founders */
-  .founders{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:42px;}
-  .founder{background:var(--surface-default);border:1px solid var(--border-default);border-radius:var(--radius-sm);overflow:hidden;}
-  .founder__photo{height:280px;}
-  .founder__photo .photo{height:100%;border-radius:0;}
-  .founder__photo img{width:100%;height:100%;object-fit:cover;display:block;}
-  .founder__body{padding:24px 26px;}
-  .founder__name{font-family:var(--font-sans);font-weight:700;font-size:22px;color:var(--text-strong);}
-  .founder__role{font-family:var(--font-mono);font-size:12px;text-transform:none;color:var(--text-accent);margin-top:5px;}
-  .founder__bio{font-size:15px;color:var(--text-muted);margin-top:14px;line-height:1.6;}
-
-  .achieve-label{font-family:var(--font-mono);font-size:11px;font-weight:500;text-transform:none;color:var(--text-faint);margin:20px 0 10px;}
-  .achieve-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:11px;}
-  .achieve-list li{position:relative;padding-left:24px;font-size:14px;color:var(--text-default);line-height:1.55;}
-  .achieve-list li strong{color:var(--text-strong);}
-  .achieve-list li::before{content:"";position:absolute;left:0;top:3px;width:15px;height:15px;border-radius:var(--radius-xs);background:var(--red-50);border:1px solid var(--red-100);}
-  .achieve-list li::after{content:"";position:absolute;left:4.5px;top:6px;width:6px;height:9px;border-bottom:1.6px solid var(--brand-red);border-right:1.6px solid var(--brand-red);transform:rotate(45deg);}
-
-  .founders-note{margin-top:28px;text-align:center;background:var(--red-50);border:1px solid var(--red-100);border-radius:var(--radius-sm);padding:20px 26px;font-size:15px;color:var(--text-default);max-width:820px;margin-left:auto;margin-right:auto;line-height:1.6;}
-  .founders-note strong{color:var(--text-accent);}
-
-  .stats-row{display:flex;gap:20px;justify-content:center;margin-top:32px;flex-wrap:wrap;}
-  .stat{text-align:center;min-width:150px;}
-  .stat .num{font-family:var(--font-mono);font-weight:600;font-size:28px;color:var(--text-accent);letter-spacing:-0.01em;}
-  .stat .label{font-family:var(--font-mono);font-size:11.5px;letter-spacing:0.04em;color:var(--text-faint);margin-top:4px;}
-
-  /* difference list */
-  .diff{display:grid;grid-template-columns:1fr 1fr;gap:12px 32px;margin-top:36px;}
-  .diff__item{display:flex;gap:12px;align-items:flex-start;padding:15px 0;border-top:1px solid var(--border-inverse-strong);}
-  .diff__ic{flex:none;width:22px;height:22px;color:var(--text-on-inverse-accent);margin-top:1px;}
-  .diff__ic svg{width:18px;height:18px;}
-  .diff__t{font-size:15.5px;color:var(--text-on-inverse);}
-
-  @media (max-width:860px){
-    .lead-grid{grid-template-columns:1fr;gap:28px;}
-    .lead-grid__media{height:260px;}
-    .values{grid-template-columns:1fr;}
-    .founders{grid-template-columns:1fr;}
-    .diff{grid-template-columns:1fr;}
+  .people{padding:88px 0;border-top:1px solid var(--border-soft);}
+  .people__head h2{font-family:var(--font-display);font-weight:700;font-size:clamp(30px,4vw,42px);line-height:1.06;letter-spacing:-0.015em;margin:0;max-width:18ch;}
+  .people__head p{font-size:17px;color:var(--gray-600);margin:16px 0 0;max-width:40em;}
+  .people__grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:44px;}
+  .person{display:grid;grid-template-columns:150px minmax(0,1fr);gap:24px;align-items:start;}
+  .person__ph{position:relative;width:150px;aspect-ratio:1;border-radius:12px;overflow:hidden;background:var(--red-50);}
+  .person__ph img{width:100%;height:100%;object-fit:cover;mix-blend-mode:multiply;transition:transform 6s cubic-bezier(.2,0,0,1);}
+  .person:hover .person__ph img{transform:scale(1.04);}
+  .person h3{font-size:22px;margin:0;}
+  .person__role{font-size:15px;color:var(--brand-red);font-weight:600;margin:4px 0 0;}
+  .person__bio{font-size:16.5px;color:var(--gray-700);margin:12px 0 0;}
+  .person__done{margin-top:16px;display:grid;gap:8px;font-size:15.5px;color:var(--gray-700);}
+  .person__done li{position:relative;padding-left:18px;}
+  .person__done li::before{content:"";position:absolute;left:1px;top:.6em;width:7px;height:7px;border-radius:2px;background:var(--brand-red);}
+  .people__note{margin:44px 0 0;font-size:17px;color:var(--gray-700);max-width:44em;}
+  /* who */
+  .who{display:grid;grid-template-columns:1fr 1fr;gap:0 40px;margin-top:36px;}
+  .who li{border-top:1px solid rgba(255,255,255,.28);padding:16px 0;font-size:17px;color:#fff;}
+  @media (max-width:900px){
+    .ahero > .wrap,.story,.hold__row,.people__grid{grid-template-columns:1fr;}
+    .ahero__facts{margin-bottom:8px;}
+    .ahero__photo img{margin:0 auto;max-width:440px;}
+    .story{gap:24px;padding:64px 0;}
+    .hold__row{gap:8px;}
+    .who{grid-template-columns:1fr;}
   }
+  @media (max-width:520px){ .person{grid-template-columns:1fr;} .person__ph{width:120px;} }
+  @media (prefers-reduced-motion:reduce){ .hold__row::after{transition:none;} .person__ph img{transition:none;} }
 </style>
 </head>
 <body>
@@ -142,142 +142,104 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
 
 <main id="main">
 
-
-<!-- HEADER -->
-<header class="phead">
-  <span class="phead__motif" data-globe></span>
-  <div class="phead__in">
-    <span class="eyebrow">About SyncReach</span>
-    <h1>A Canadian digital team, built by people who build growth systems.</h1>
-    <p>SyncReach Solutions Inc. is an Ontario corporation founded by siblings with over 10 years of combined experience helping businesses scale through technology, marketing and process optimization. We serve businesses in Canada, and only in Canada.</p>
+<header class="ahero">
+  <div data-ambient="8"></div>
+  <div class="wrap">
+    <div>
+      <h1>The people you talk to are the people doing the work.</h1>
+      <p class="ahero__lede">SyncReach Solutions Inc. is an Ontario corporation run by two siblings, Shadan and Behrad Boroumand. We help Canadian businesses find the right tools, set them up properly, and build the habits that make them stick.</p>
+      <ul class="ahero__facts"><li>Founded by siblings</li><li>10+ years combined experience</li><li>Canadian businesses only</li></ul>
+    </div>
+    <figure class="ahero__photo">
+      <picture>
+        <source srcset="/assets/founders-duo.webp" type="image/webp">
+        <img src="/assets/founders-duo.jpg" width="890" height="728" alt="Shadan and Behrad Boroumand, co-founders of SyncReach, standing back to back">
+      </picture>
+    </figure>
   </div>
 </header>
 
-<!-- STORY -->
-<section class="sec">
-  <div class="lead-grid">
-    <div class="prose">
-      <p>We started SyncReach in the legal sector, building websites, intake systems and marketing for law firms. The same problem showed up everywhere we looked: capable businesses relying on referrals, outdated websites or inconsistent advertising, with no clear system to turn attention into paying customers.</p>
-      <p class="muted">It was never only a law-firm problem. Clinics, contractors, retailers and professional firms across Canada have the same gap. The effort is there, but it is scattered across disconnected tools and vendors, so traffic gets wasted, leads go cold and admin eats hours that should go to customers.</p>
-      <div class="pull">So we broadened our focus to Canadian small and medium-sized businesses, and we build complete systems: <span class="ac">website, care, search, marketing and automation</span>, working together as one structure you control.</div>
-      <p>We are a Canadian company, focused entirely on the Canadian market. That means pricing in Canadian dollars, working in your time zone, and building around Canadian rules for privacy, anti-spam, accessibility and language from the start.</p>
-    </div>
-    <div class="lead-grid__media">
-      <img class="photo" src="/assets/syncreach-about.png" alt="The SyncReach team">
-    </div>
+<section class="wrap story" aria-labelledby="story-t">
+  <h2 id="story-t">We started with law firms. The problem was everywhere.</h2>
+  <div>
+    <p>SyncReach began in the legal sector, building websites, intake and marketing for law firms. The same pattern kept showing up: capable people, good work, and a pile of tools that didn’t talk to each other, so inquiries went cold and admin ate the week.</p>
+    <p>Clinics, contractors, retailers and professional firms across Canada have the same gap. It is rarely a software problem. It is a setup problem, and a habit problem.</p>
+    <blockquote>So we opened the door to Canadian small and medium-sized businesses, and kept the same job: pick the right tools, set them up well, and teach your team to use them.</blockquote>
   </div>
 </section>
 
-<!-- VALUES -->
-<section class="sec" style="padding-top:0;">
-  <div class="sec__head">
-    <span class="eyebrow">How we work</span>
-    <h2 class="sec__title">Principles behind every system we build.</h2>
-  </div>
-  <div class="values">
-    <div class="value">
-      <div class="value__tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg></div>
-      <div class="value__t">Systems, not pieces</div>
-      <div class="value__d">We connect website, marketing, follow-up and ongoing care into one structure instead of selling isolated services.</div>
-    </div>
-    <div class="value">
-      <div class="value__tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div>
-      <div class="value__t">Outcomes, not vanity</div>
-      <div class="value__d">Success is measured in qualified inquiries, bookings, sales and hours saved, not likes or impressions.</div>
-    </div>
-    <div class="value">
-      <div class="value__tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div>
-      <div class="value__t">You stay in control</div>
-      <div class="value__d">We build systems your business owns and understands, not a black box you have to keep paying to access.</div>
-    </div>
+<section class="wrap hold" aria-labelledby="hold-t">
+  <h2 id="hold-t">What we hold to.</h2>
+  <div class="hold__list">
+    <div class="hold__row"><h3>The job comes first, then the tool.</h3><p>We start with what is eating your week, and pick the smallest tool that fixes it. Often that is something you already pay for.</p></div>
+    <div class="hold__row"><h3>A person checks the work.</h3><p>AI helps us research, draft and monitor. Someone on our team reviews everything before it reaches you or your customers.</p></div>
+    <div class="hold__row"><h3>You own everything.</h3><p>Once paid for, your website, content, accounts and data are yours, set up in your business’s name. If you leave, it all goes with you.</p></div>
+    <div class="hold__row"><h3>Plain prices, in writing.</h3><p>Prices are in Canadian dollars, scopes are written down before work starts, and anything extra is quoted first.</p></div>
   </div>
 </section>
 
-<!-- FOUNDERS -->
-<section class="sec" style="padding-top:0;">
-  <div class="sec__head">
-    <span class="eyebrow">The founders</span>
-    <h2 class="sec__title">A sibling team — business and technology.</h2>
-    <p class="sec__sub">Both founders spent years on opposite sides of the same software industry, one client-facing and one technical, before combining that experience to build SyncReach. When you hire us, you work with them directly.</p>
-  </div>
-  <div class="founders">
-    <div class="founder">
-      <div class="founder__photo">
-        <img src="/assets/syncreach-shadan.png" alt="Shadan Boroumand">
-      </div>
-      <div class="founder__body">
-        <div class="founder__name">Shadan Boroumand</div>
-        <div class="founder__role">Co-Founder</div>
-        <div class="founder__bio">Shadan leads client partnerships, content strategy and business development at SyncReach, drawing on years of managing client relationships and go-to-market strategy.</div>
-        <div class="achieve-label">Achievements</div>
-        <ul class="achieve-list">
-          <li>Managed the full client relationship for <strong>60+ law firms</strong>, including hands-on ownership of nearly 50 individual projects</li>
-          <li>Helped drive a <strong>40% improvement</strong> in performance and communication within her division</li>
-          <li>Built go-to-market and investor-pitch strategy for early-stage founders as a business development lead</li>
-          <li>Promoted within seven months for performance and business impact</li>
-        </ul>
-      </div>
+<section class="people" aria-labelledby="people-t">
+  <div class="wrap">
+    <div class="people__head">
+      <h2 id="people-t">Two founders, two sides of the same industry.</h2>
+      <p>Before SyncReach, one of us worked with clients and one worked on the systems, both inside legal technology. When you hire us, you work with both of us directly.</p>
     </div>
-    <div class="founder">
-      <div class="founder__photo">
-        <img src="/assets/syncreach-behrad.png" alt="Behrad Boroumand">
-      </div>
-      <div class="founder__body">
-        <div class="founder__name">Behrad Boroumand</div>
-        <div class="founder__role">Co-Founder &amp; Technical Manager</div>
-        <div class="founder__bio">Behrad leads website development, automation, SEO and AI visibility, and technical strategy at SyncReach, built on years of hands-on technical and marketing work.</div>
-        <div class="achieve-label">Achievements</div>
-        <ul class="achieve-list">
-          <li>Spent nearly <strong>five years</strong> as a technical account manager for a legal software provider, configuring and supporting systems law firms relied on daily</li>
-          <li>Built a technical foundation in web strategy, IT support, and digital media prior to entering legal tech</li>
-          <li>Now leads SyncReach&rsquo;s website design, marketing automation, search visibility and technical infrastructure for Canadian clients</li>
-        </ul>
-      </div>
+    <div class="people__grid">
+      <article class="person" id="shadan-boroumand">
+        <div class="person__ph"><picture><source srcset="/assets/portrait-shadan.webp" type="image/webp"><img src="/assets/portrait-shadan.jpg" width="440" height="440" alt="Shadan Boroumand" loading="lazy"></picture></div>
+        <div>
+          <h3>Shadan Boroumand</h3>
+          <p class="person__role">Co-Founder</p>
+          <p class="person__bio">Shadan leads client partnerships, content strategy and business development, drawing on years of managing client relationships and go-to-market strategy.</p>
+          <ul class="person__done">
+            <li>Managed the full client relationship for 60+ law firms, with hands-on ownership of nearly 50 projects</li>
+            <li>Helped drive a 40% improvement in performance and communication within her division</li>
+            <li>Built go-to-market and investor-pitch strategy for early-stage founders</li>
+            <li>Promoted within seven months for performance and business impact</li>
+          </ul>
+        </div>
+      </article>
+      <article class="person" id="behrad-boroumand">
+        <div class="person__ph"><picture><source srcset="/assets/portrait-behrad.webp" type="image/webp"><img src="/assets/portrait-behrad.jpg" width="440" height="440" alt="Behrad Boroumand" loading="lazy"></picture></div>
+        <div>
+          <h3>Behrad Boroumand</h3>
+          <p class="person__role">Co-Founder and Technical Manager</p>
+          <p class="person__bio">Behrad leads website development, automation, search and AI visibility, and technical strategy, built on years of hands-on technical and marketing work.</p>
+          <ul class="person__done">
+            <li>Spent nearly five years as a technical account manager for a legal software provider, configuring systems law firms relied on daily</li>
+            <li>Built a foundation in web strategy, IT infrastructure and digital media before moving into legal tech</li>
+            <li>Leads SyncReach’s website, automation, search and technical work</li>
+          </ul>
+        </div>
+      </article>
     </div>
+    <p class="people__note">Much of our experience was earned in legal technology, where confidentiality and precision are not optional. We bring the same standards to every business we work with.</p>
   </div>
-
-  <p class="founders-note"><strong>Together, Shadan and Behrad bring 10+ years of combined experience</strong>, much of it earned inside the legal-technology industry, where client trust, confidentiality and precision are non-negotiable. We bring the same standards to every Canadian business we work with.</p>
-
-  <div class="stats-row">
-    <div class="stat"><div class="num">10+</div><div class="label">Years combined experience</div></div>
-    <div class="stat"><div class="num">60+</div><div class="label">Client relationships managed</div></div>
-    <div class="stat"><div class="num">100%</div><div class="label">Canadian clients</div></div>
-  </div>
-
-
 </section>
 
-<!-- WHO WE SERVE (dark) -->
-<section class="dark">
-  <span class="dark__motif" data-globe></span>
+<section class="dark" aria-labelledby="who-t">
   <div class="dark__in">
-    <div class="sec__head">
-      <span class="eyebrow">Who we serve</span>
-      <h2 class="dark__t">Built for Canadian businesses ready to grow predictably.</h2>
-      <p class="dark__p">We work with owner-led companies and growing teams in every province and territory, and only with businesses based in Canada.</p>
-    </div>
-    <div class="diff">
-      <div class="diff__item"><span class="diff__ic" data-arrow></span><span class="diff__t">New and growing businesses building their first consistent customer pipeline</span></div>
-      <div class="diff__item"><span class="diff__ic" data-arrow></span><span class="diff__t">Established SMEs ready to grow beyond referrals and word of mouth</span></div>
-      <div class="diff__item"><span class="diff__ic" data-arrow></span><span class="diff__t">Owner-operators who need a dependable digital team without hiring one in-house</span></div>
-      <div class="diff__item"><span class="diff__ic" data-arrow></span><span class="diff__t">Businesses replacing outdated websites, scattered vendors and manual admin</span></div>
-    </div>
+    <h2 class="dark__t" id="who-t">Who we work with.</h2>
+    <p class="dark__p">Owner-led companies and small teams in every province and territory, and only businesses based in Canada.</p>
+    <ul class="who">
+      <li>New businesses that need a proper website and a way to be found</li>
+      <li>Established firms that have outgrown referrals alone</li>
+      <li>Owner-operators who want a digital team without hiring one</li>
+      <li>Teams buried in scattered tools and manual admin</li>
+    </ul>
   </div>
 </section>
 
-<!-- CTA -->
 <section class="ctasec">
   <div class="band">
-    <span class="band__motif" data-globe></span>
     <div>
-      <h3 class="band__t">Let's build the digital system your business needs.</h3>
-      <p class="band__s">A free consultation for Canadian businesses. No commitment.</p>
+      <h3 class="band__t">Tell us what's eating your week.</h3>
+      <p class="band__s">A free call with a founder. No commitment.</p>
     </div>
-    <div class="band__r"><a class="btn btn--light" href="/contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Book a free consultation</a></div>
+    <div class="band__r"><a class="btn btn--light" href="/contact">Book a free call</a></div>
   </div>
 </section>
 
-<!-- FOOTER -->
 </main>
 
 <footer class="foot">
@@ -291,6 +253,14 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
   <span class="foot__c">© 2026 SyncReach Solutions Inc., Ontario, Canada. admin@syncreach.io, +1 (289) 270-1009</span>
 </footer>
 
+<script>
+(function(){
+  var rows=document.querySelectorAll('.hold__row');
+  if(!('IntersectionObserver' in window)){rows.forEach(function(r){r.classList.add('in');});return;}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.6});
+  rows.forEach(function(r){io.observe(r);});
+})();
+</script>
 <script src="assets/site.js"></script>
 </body>
 </html>

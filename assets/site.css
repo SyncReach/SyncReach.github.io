@@ -125,3 +125,21 @@ h1,h2,h3{color:var(--text-strong);}
   .sec{padding:60px 22px;}
   .dark__in{padding:60px 22px;}
 }
+
+/* ===== Ambient background: slow drifting light and lines (filled by site.js) ===== */
+.ambient{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0;contain:strict;-webkit-mask-image:linear-gradient(to bottom,transparent,#000 14%,#000 86%,transparent);mask-image:linear-gradient(to bottom,transparent,#000 14%,#000 86%,transparent);}
+.ambient__blob{position:absolute;border-radius:50%;will-change:transform;background:radial-gradient(closest-side,rgba(132,9,2,.18),rgba(132,9,2,.07) 55%,rgba(132,9,2,0));animation:ambDrift var(--d,40s) ease-in-out infinite alternate;}
+.ambient__blob:nth-child(1){width:720px;height:720px;left:-180px;top:-260px;--d:38s;}
+.ambient__blob:nth-child(2){width:640px;height:640px;right:-160px;top:10%;--d:46s;animation-delay:-12s;background:radial-gradient(closest-side,rgba(214,96,64,.20),rgba(214,96,64,.07) 55%,rgba(220,120,90,0));}
+.ambient__blob:nth-child(3){width:560px;height:560px;left:35%;bottom:-320px;--d:52s;animation-delay:-24s;}
+.ambient__lines{position:absolute;left:0;top:0;width:200%;height:100%;}
+.ambient__lines path{fill:none;stroke:var(--brand-red);vector-effect:non-scaling-stroke;}
+.ambient__row{animation:ambSlide var(--d,70s) linear infinite;will-change:transform;}
+.ambient__bob{animation:ambBob var(--b,14s) ease-in-out infinite alternate;}
+.ambient.is-paused *{animation-play-state:paused!important;}
+.ambient__streak{stroke-dasharray:140 2260;animation:ambStreak 11s linear infinite;}
+@keyframes ambStreak{from{stroke-dashoffset:2400}to{stroke-dashoffset:0}}
+@keyframes ambDrift{0%{transform:translate3d(0,0,0) scale(1)}50%{transform:translate3d(60px,40px,0) scale(1.08)}100%{transform:translate3d(-40px,70px,0) scale(.96)}}
+@keyframes ambSlide{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
+@keyframes ambBob{from{transform:translateY(-10px)}to{transform:translateY(10px)}}
+@media (prefers-reduced-motion:reduce){.ambient *{animation:none!important;}}

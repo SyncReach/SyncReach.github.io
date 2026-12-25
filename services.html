@@ -14,7 +14,7 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Offers | SyncReach, fixed-price websites, marketing and AI for Canadian businesses</title>
-<meta name="description" content="Five fixed-price offers for Canadian businesses: a one-page website for $399, website care for $139 a month, local search for $209 a month, LinkedIn for $209 a month, and inquiry automation for $299. Prices in CAD.">
+<meta name="description" content="Five fixed-price offers for Canadian businesses: a one-page website for $399, website care for $129 a month, local search (the Visibility plan) for $249 a month, LinkedIn for $209 a month, and inquiry automation for $299. Prices in CAD.">
 <link rel="canonical" href="https://www.syncreach.io/services">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <script type="application/ld+json">
@@ -68,7 +68,7 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
     },
     "offers": {
      "@type": "Offer",
-     "price": "139",
+     "price": "129",
      "priceCurrency": "CAD",
      "eligibleRegion": {
       "@type": "Country",
@@ -76,7 +76,7 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
      },
      "priceSpecification": {
       "@type": "UnitPriceSpecification",
-      "price": "139",
+      "price": "129",
       "priceCurrency": "CAD",
       "unitText": "MONTH"
      }
@@ -85,7 +85,7 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
    {
     "@type": "Service",
     "position": 3,
-    "name": "Get found locally",
+    "name": "Get found locally (Visibility plan)",
     "provider": {
      "@id": "https://www.syncreach.io/#organization"
     },
@@ -95,7 +95,7 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
     },
     "offers": {
      "@type": "Offer",
-     "price": "209",
+     "price": "249",
      "priceCurrency": "CAD",
      "eligibleRegion": {
       "@type": "Country",
@@ -103,7 +103,7 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
      },
      "priceSpecification": {
       "@type": "UnitPriceSpecification",
-      "price": "209",
+      "price": "249",
       "priceCurrency": "CAD",
       "unitText": "MONTH"
      }
@@ -186,6 +186,7 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
   .offers>.offer:first-child{border-top:1px solid #000;}
   .offer{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr) minmax(0,2.4fr);gap:40px;padding:48px 0;border-bottom:1px solid var(--border-default);scroll-margin-top:24px;}
   .offer h2{font-family:var(--font-display);font-weight:700;font-size:clamp(28px,3vw,36px);line-height:1.04;letter-spacing:-0.012em;margin:0;}
+  .offer__plan{font-size:14.5px;font-weight:600;color:var(--brand-red);margin:6px 0 0;}
   .offer__who{font-size:16.5px;color:var(--gray-600);margin:12px 0 0;}
   .offer h3{font-size:15px;font-weight:600;color:var(--text-strong);margin:0 0 10px;}
   .offer__list{display:grid;gap:8px;}
@@ -247,7 +248,7 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
     <h1>Five offers. Fixed scope, fixed price.</h1>
     <p>Each offer does one job. You know what you get, what it costs and when it's done before we start. Prices are in Canadian dollars, and we only work with businesses based in Canada.</p>
     <nav class="ojump" aria-label="Offers on this page">
-      <a href="#website">One-page website, $399</a><a href="#care">Website care, $139/mo</a><a href="#local">Get found locally, $209/mo</a><a href="#linkedin">LinkedIn, $209/mo</a><a href="#inquiries">Never miss an inquiry, $299</a>
+      <a href="#website">One-page website, $399</a><a href="#care">Website care, $129/mo</a><a href="#local">Get found locally, $249/mo</a><a href="#linkedin">LinkedIn, $209/mo</a><a href="#inquiries">Never miss an inquiry, $299</a>
     </nav>
   </div>
 </section>
@@ -279,34 +280,35 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
   </div>
   <div class="offer__body">
     <h3>What you get</h3>
-    <ul class="offer__list"><li>Managed hosting, with Canadian hosting available</li><li>Security and software updates</li><li>Regular backups you can restore from</li><li>Uptime monitoring, and a fix when something breaks</li></ul>
+    <ul class="offer__list"><li>Managed hosting, with Canadian hosting available</li><li>Security and software updates</li><li>Regular backups you can restore from</li><li>Uptime checks every 5 minutes and a monthly security scan</li><li>Replies within 2 business days</li></ul>
     <dl class="offer__facts">
       <div><dt>What we need from you</dt><dd>Access to your current site and hosting, or nothing if we built it.</dd></div>
       <div><dt>How long</dt><dd>Starts the week you sign.</dd></div>
-      <div><dt>When you outgrow it</dt><dd>Higher care plans add monthly content changes and priority support.</dd></div>
+      <div><dt>When you outgrow it</dt><dd>Growth Care and Priority Care add content-change time and faster responses.</dd></div>
     </dl>
   </div>
   <div class="offer__buy">
-    <p class="offer__price">$139<small>per month, plus tax</small></p>
+    <p class="offer__price">$129<small>per month, plus tax. This is Essential Care; Growth Care ($249) and Priority Care ($449) add faster replies and monthly changes. <a href="/pricing#monthly">Compare care plans</a></small></p>
     <a class="btn btn--primary" href="/contact?offer=care">Ask about this</a>
   </div>
 </section>
 <section class="offer" id="local" aria-labelledby="local-t">
   <div class="offer__head">
     <h2 id="local-t">Get found locally</h2>
+    <p class="offer__plan">The Visibility plan</p>
     <p class="offer__who">For businesses whose customers search on Google before they call.</p>
   </div>
   <div class="offer__body">
     <h3>What you get</h3>
-    <ul class="offer__list"><li>Your Google Business Profile completed and kept up to date</li><li>Monthly checks of your website for search problems</li><li>Fixes for the problems we find on your site</li><li>A plain monthly report: what changed and what we did</li></ul>
+    <ul class="offer__list"><li>Your Google Business Profile optimized and monitored, for one location and up to three core services</li><li>Your listings and reviews monitored, with a simple way to ask customers for reviews</li><li>Checks of how you show up on Google, Maps and AI answers</li><li>Basic website and technical search checks, with minor corrections</li><li>A plain-language monthly report, and email support</li></ul>
     <dl class="offer__facts">
       <div><dt>What we need from you</dt><dd>Owner access to your Google Business Profile, or help verifying one.</dd></div>
       <div><dt>How long</dt><dd>First report after 30 days. Search results usually take several months to move.</dd></div>
-      <div><dt>When you outgrow it</dt><dd>Add more locations, written service pages or competitive search work.</dd></div>
+      <div><dt>Not included</dt><dd>Writing articles or service pages, or ongoing SEO work on your site. That starts with the Growth plan at $799 a month.</dd></div>
     </dl>
   </div>
   <div class="offer__buy">
-    <p class="offer__price">$209<small>per month, plus tax</small></p>
+    <p class="offer__price">$249<small>per month, plus tax, with a $249 onboarding and audit fee. Month-to-month. <a href="/pricing#plans">Compare plans</a></small></p>
     <a class="btn btn--primary" href="/contact?offer=local">Ask about this</a>
   </div>
 </section>
@@ -354,7 +356,7 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
   <div class="wrap bigger__grid">
     <div>
       <h2 id="bigger-t">Bigger projects</h2>
-      <p>Some jobs don't fit a fixed offer. We scope those on a call and send a written quote in CAD, up to about $7,000.</p>
+      <p>Some jobs don't fit a fixed offer. Multi-page websites run from $1,799 to $5,999, and growth plans from $249 to $1,599 a month. Anything else we scope on a call and quote in writing, in CAD, before work starts. <a href="/pricing">See every price</a>.</p>
       <a class="btn btn--secondary" href="/pricing">Build an estimate</a>
     </div>
     <ul>
@@ -376,7 +378,7 @@ try{if(localStorage.getItem('sr-cookie-consent')==='accepted')window.srLoadGTM()
     <div class="faq__list">
       <details><summary>Do I own what you build?</summary><p>Yes. Once it's paid for, the website, the content and the accounts are yours, and we hand over every login.</p></details>
       <details><summary>Do the prices include tax?</summary><p>No. Prices are in Canadian dollars before GST/HST, QST or PST, which we show separately on every invoice.</p></details>
-      <details><summary>Can I start with one offer and add more later?</summary><p>Yes. That's how most clients start. Each offer stands on its own.</p></details>
+      <details><summary>Can I start with one offer and add more later?</summary><p>Yes. Each offer stands on its own, and anything you add later is priced the same as on our <a href="/pricing">pricing page</a>.</p></details>
       <details><summary>Do you use AI in the work?</summary><p>Yes, for drafting and checking. A person on our team reviews everything before it reaches you, and anything we set up for you keeps a person in charge too.</p></details>
       <details><summary>Do you work with businesses outside Canada?</summary><p>No. SyncReach works only with businesses and organizations based in Canada.</p></details>
     </div>
